@@ -1,12 +1,15 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "fecha": "2024-12-01",
   "modulo": "SIDOC",
   "cambios": [
-    "Generador de Formato Comercial para SIDOC (Abastyc)",
-    "Generación desde texto o Excel",
-    "Programación automática de hora 10:00:00 a. m.",
-    "Control de fecha límite para Auditoría",
-    "Integración con interfaz matriz"
+    "🎨 Interfaz completamente rediseñada con diseño moderno",
+    "📦 Header blanco con logo y título corporativo",
+    "🎨 Colores corporativos naranjas (#B84308)",
+    "📋 Secciones organizadas con frames y títulos claros",
+    "✨ Botón principal 'GENERAR FORMATOS' más visible",
+    "📊 Tabla mejorada con estados visuales (nuevo/ya generado)",
+    "📝 Área de logs con scroll y mejor formato",
+    "🔍 Iconos en botones para mejor UX"
   ]
 }

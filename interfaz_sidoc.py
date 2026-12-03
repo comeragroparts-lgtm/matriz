@@ -43,7 +43,7 @@ class App(tk.Tk):
         except (OSError, AttributeError):
             pass
         super().__init__()
-        self.title("Lector de planos SIDOC")
+        self.title("SIDOC - Generador de Formatos Comerciales")
         try:
             ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("agroparts.planos.sidoc")
         except (OSError, AttributeError):
@@ -56,73 +56,182 @@ class App(tk.Tk):
                 self.iconphoto(True, self._app_icon)
             except (OSError, tk.TclError):
                 pass
-        self.geometry("1150x720")
-        self.minsize(900, 560)
-        ttk.Style(self).theme_use("clam")
-
+        self.geometry("1200x750")
+        self.minsize(1000, 600)
+        
+        # Estilo moderno
+        style = ttk.Style(self)
+        style.theme_use("clam")
+        
+        # Colores corporativos SIDOC (naranjas)
+        color_principal = "#B84308"
+        color_secundario = "#EA580C"
+        color_hover = "#B04500"
+        color_fondo = "#FFFFFF"
+        
+        # Configurar estilos personalizados
+        style.configure("Header.TFrame", background=color_fondo)
+        style.configure("HeaderTitle.TLabel", background=color_fondo, foreground=color_principal, 
+                       font=("Segoe UI", 16, "bold"))
+        style.configure("HeaderSub.TLabel", background=color_fondo, foreground="#666666", 
+                       font=("Segoe UI", 9))
+        style.configure("Section.TLabelframe", background=color_fondo, foreground=color_principal,
+                       font=("Segoe UI", 10, "bold"))
+        style.configure("Section.TLabelframe.Label", foreground=color_principal, 
+                       font=("Segoe UI", 10, "bold"))
+        style.configure("Primary.TButton", font=("Segoe UI", 10, "bold"))
+        style.map("Primary.TButton",
+                 foreground=[("active", "white")],
+                 background=[("active", color_hover)])
+        
+        self.configure(bg=color_fondo)
+        
         sd.asegurar_carpeta_sidoc()
         self.planos = []
         self.plantilla = None
         self.ultimo_reporte = None
 
-        barra = ttk.Frame(self, padding=10)
-        barra.pack(fill="x")
-        ttk.Label(barra, text="Plantilla:", font=("Segoe UI", 10, "bold")).pack(side="left")
-        self.lbl_plantilla = ttk.Label(barra, text="(ninguna)", foreground="#555")
-        self.lbl_plantilla.pack(side="left", padx=6)
-        ttk.Button(barra, text="Cambiar plantilla...", command=self.elegir_plantilla).pack(side="left", padx=4)
-        ttk.Button(barra, text="Abrir carpeta de formatos", command=self.abrir_formatos).pack(side="right")
-
-        acciones = ttk.Frame(self, padding=(10, 0))
-        acciones.pack(fill="x")
-        ttk.Button(acciones, text="Cargar plano (Word)...", command=self.cargar_planos).pack(side="left")
-        ttk.Button(acciones, text="Quitar planos", command=self.limpiar).pack(side="left", padx=6)
-        self.btn_generar = ttk.Button(acciones, text="Generar formato", command=self.generar, state="disabled")
-        self.btn_generar.pack(side="left", padx=6)
-        ttk.Button(acciones, text="Abrir último reporte", command=self.abrir_reporte).pack(side="right")
-
-        pegar = ttk.LabelFrame(
-            self,
-            text=" O pegue aquí el correo / contenido del plano de SIDOC (se asignará hora 10:00:00 am a la fecha límite) ",
-            padding=6,
-        )
-        pegar.pack(fill="x", padx=10, pady=(8, 0))
-        self.txt_pegado = tk.Text(pegar, height=6, font=("Consolas", 9), wrap="none")
-        self.txt_pegado.pack(side="left", fill="x", expand=True)
-        botones = ttk.Frame(pegar)
-        botones.pack(side="left", fill="y", padx=(6, 0))
-        ttk.Button(botones, text="Cargar texto pegado", command=self.cargar_texto).pack(fill="x")
-        ttk.Button(botones, text="Borrar texto", command=lambda: self.txt_pegado.delete("1.0", "end")).pack(
-            fill="x", pady=4
-        )
+        # ===== HEADER MODERNO =====
+        header = ttk.Frame(self, style="Header.TFrame", padding=(20, 15, 20, 15))
+        header.pack(fill="x")
+        
+        # Logo y título
+        titulo_frame = tk.Frame(header, bg=color_fondo)
+        titulo_frame.pack(fill="x")
+        
+        ttk.Label(titulo_frame, text="📦 SIDOC", style="HeaderTitle.TLabel").pack(anchor="w")
+        ttk.Label(titulo_frame, text="Generador de Formatos Comerciales - Abastyc", 
+                 style="HeaderSub.TLabel").pack(anchor="w", pady=(2, 0))
+        
+        # Línea separadora
+        tk.Frame(self, bg="#E5E7EB", height=2).pack(fill="x")
+        
+        # ===== CONTENEDOR PRINCIPAL =====
+        contenedor = tk.Frame(self, bg=color_fondo)
+        contenedor.pack(fill="both", expand=True, padx=20, pady=15)
+        
+        # ===== SECCIÓN 1: PLANTILLA =====
+        plantilla_frame = ttk.LabelFrame(contenedor, text=" 📄 Plantilla del Formato ",
+                                        style="Section.TLabelframe", padding=15)
+        plantilla_frame.pack(fill="x", pady=(0, 10))
+        
+        plantilla_info = tk.Frame(plantilla_frame, bg=color_fondo)
+        plantilla_info.pack(fill="x")
+        
+        tk.Label(plantilla_info, text="Plantilla actual:", font=("Segoe UI", 9, "bold"),
+                bg=color_fondo, fg="#374151").pack(side="left", padx=(0, 10))
+        
+        self.lbl_plantilla = tk.Label(plantilla_info, text="(ninguna)", font=("Segoe UI", 9),
+                                     bg=color_fondo, fg="#6B7280", anchor="w")
+        self.lbl_plantilla.pack(side="left", fill="x", expand=True)
+        
+        btn_frame = tk.Frame(plantilla_frame, bg=color_fondo)
+        btn_frame.pack(fill="x", pady=(10, 0))
+        
+        ttk.Button(btn_frame, text="📁 Cambiar Plantilla", command=self.elegir_plantilla,
+                  style="Primary.TButton").pack(side="left", padx=(0, 10))
+        ttk.Button(btn_frame, text="📂 Abrir Carpeta Formatos", 
+                  command=self.abrir_formatos).pack(side="left")
+        
+        # ===== SECCIÓN 2: CARGAR PLANOS =====
+        planos_frame = ttk.LabelFrame(contenedor, text=" 📋 Cargar Planos ",
+                                     style="Section.TLabelframe", padding=15)
+        planos_frame.pack(fill="x", pady=(0, 10))
+        
+        # Botones de carga
+        btns_carga = tk.Frame(planos_frame, bg=color_fondo)
+        btns_carga.pack(fill="x", pady=(0, 10))
+        
+        ttk.Button(btns_carga, text="📄 Cargar desde Word", command=self.cargar_planos,
+                  style="Primary.TButton").pack(side="left", padx=(0, 10))
+        ttk.Button(btns_carga, text="🗑️ Quitar Planos", command=self.limpiar).pack(side="left", padx=(0, 10))
+        self.btn_generar = tk.Button(btns_carga, text="⚡ GENERAR FORMATOS", command=self.generar,
+                                    font=("Segoe UI", 10, "bold"), bg=color_secundario, fg="white",
+                                    activebackground=color_hover, activeforeground="white",
+                                    cursor="hand2", padx=20, pady=8, relief="flat", state="disabled")
+        self.btn_generar.pack(side="left")
+        
+        ttk.Button(btns_carga, text="📊 Abrir Último Reporte", command=self.abrir_reporte).pack(side="right")
+        
+        # Área de texto pegado
+        pegar = ttk.LabelFrame(planos_frame, 
+            text=" O pegue aquí el correo / contenido del plano (hora 10:00 AM automática) ",
+            padding=10)
+        pegar.pack(fill="x", pady=(10, 0))
+        
+        txt_frame = tk.Frame(pegar, bg=color_fondo)
+        txt_frame.pack(fill="both", expand=True)
+        
+        self.txt_pegado = tk.Text(txt_frame, height=5, font=("Consolas", 9), wrap="none",
+                                 bg="#F9FAFB", relief="solid", bd=1)
+        scroll_peg = tk.Scrollbar(txt_frame, command=self.txt_pegado.yview)
+        self.txt_pegado.config(yscrollcommand=scroll_peg.set)
+        self.txt_pegado.pack(side="left", fill="both", expand=True)
+        scroll_peg.pack(side="right", fill="y")
+        
+        btns_pegar = tk.Frame(pegar, bg=color_fondo)
+        btns_pegar.pack(fill="x", pady=(10, 0))
+        
+        ttk.Button(btns_pegar, text="✅ Cargar Texto Pegado", command=self.cargar_texto,
+                  style="Primary.TButton").pack(side="left", padx=(0, 10))
+        ttk.Button(btns_pegar, text="🗑️ Borrar Texto", 
+                  command=lambda: self.txt_pegado.delete("1.0", "end")).pack(side="left")
+        
         self.pegados = 0
-
-        tabla = ttk.Frame(self, padding=10)
-        tabla.pack(fill="both", expand=True)
-        self.tree = ttk.Treeview(tabla, columns=[c[0] for c in COLUMNAS], show="headings", height=8)
+        
+        # ===== SECCIÓN 3: TABLA DE PROCESOS =====
+        tabla_frame = ttk.LabelFrame(contenedor, text=" 📊 Procesos Cargados ",
+                                    style="Section.TLabelframe", padding=15)
+        tabla_frame.pack(fill="both", expand=True, pady=(0, 10))
+        
+        self.tree = ttk.Treeview(tabla_frame, columns=[c[0] for c in COLUMNAS], show="headings", height=10)
         for clave, titulo, ancho in COLUMNAS:
             self.tree.heading(clave, text=titulo)
             self.tree.column(clave, width=ancho, anchor="w" if clave == "nombre" else "center")
-        self.tree.tag_configure("existe", foreground="#999")
+        
+        # Colores para diferenciar estados
+        self.tree.tag_configure("existe", foreground="#9CA3AF")
+        self.tree.tag_configure("nuevo", foreground=color_principal, font=("Segoe UI", 9, "bold"))
         self.tree.bind("<Double-1>", self.abrir_formato)
-        barra_y = ttk.Scrollbar(tabla, orient="vertical", command=self.tree.yview)
-        self.tree.configure(yscrollcommand=barra_y.set)
-        self.tree.pack(side="left", fill="both", expand=True)
-        barra_y.pack(side="right", fill="y")
-
-        cab = ttk.Frame(self, padding=(10, 0, 10, 2))
-        cab.pack(fill="x")
-        ttk.Label(
-            cab,
-            text="Resultado (doble clic en un proceso generado para abrir su formato):",
-            font=("Segoe UI", 10, "bold"),
-        ).pack(side="left")
+        
+        scrollbar_y = ttk.Scrollbar(tabla_frame, orient="vertical", command=self.tree.yview)
+        scrollbar_x = ttk.Scrollbar(tabla_frame, orient="horizontal", command=self.tree.xview)
+        self.tree.configure(yscrollcommand=scrollbar_y.set, xscrollcommand=scrollbar_x.set)
+        
+        self.tree.grid(row=0, column=0, sticky="nsew")
+        scrollbar_y.grid(row=0, column=1, sticky="ns")
+        scrollbar_x.grid(row=1, column=0, sticky="ew")
+        
+        tabla_frame.grid_rowconfigure(0, weight=1)
+        tabla_frame.grid_columnconfigure(0, weight=1)
+        
+        # ===== SECCIÓN 4: LOG Y RESULTADO =====
+        log_frame = ttk.LabelFrame(contenedor, text=" 📝 Resultado y Logs ",
+                                  style="Section.TLabelframe", padding=15)
+        log_frame.pack(fill="both", expand=True)
+        
+        # Controles de log
+        ctrl_log = tk.Frame(log_frame, bg=color_fondo)
+        ctrl_log.pack(fill="x", pady=(0, 10))
+        
         self.debug_visible = tk.BooleanVar(value=False)
-        ttk.Checkbutton(cab, text="Mostrar debug", variable=self.debug_visible).pack(side="left", padx=12)
-        ttk.Button(cab, text="Abrir log de debug", command=lambda: os.startfile(self.archivo_log)).pack(side="right")
-        ttk.Button(cab, text="Limpiar resultado", command=self.limpiar_log).pack(side="right", padx=6)
-        self.txt = tk.Text(self, height=9, font=("Consolas", 9), state="disabled", background="#f7f7f7")
-        self.txt.pack(fill="both", padx=10, pady=(0, 10))
+        ttk.Checkbutton(ctrl_log, text="🔍 Mostrar Debug", variable=self.debug_visible).pack(side="left")
+        
+        ttk.Button(ctrl_log, text="🗑️ Limpiar", command=self.limpiar_log).pack(side="right", padx=(10, 0))
+        ttk.Button(ctrl_log, text="📄 Abrir Log Debug", 
+                  command=lambda: os.startfile(self.archivo_log)).pack(side="right")
+        
+        # Área de texto del log
+        txt_container = tk.Frame(log_frame, bg=color_fondo)
+        txt_container.pack(fill="both", expand=True)
+        
+        self.txt = tk.Text(txt_container, height=8, font=("Consolas", 9), state="disabled", 
+                          bg="#F9FAFB", relief="solid", bd=1, wrap="word")
+        scroll_txt = tk.Scrollbar(txt_container, command=self.txt.yview)
+        self.txt.config(yscrollcommand=scroll_txt.set)
+        
+        self.txt.pack(side="left", fill="both", expand=True)
+        scroll_txt.pack(side="right", fill="y")
 
         self.archivo_log = configurar_debug("interfaz_sidoc")
         log_debug.addHandler(HandlerTexto(self))
@@ -230,17 +339,21 @@ class App(tk.Tk):
                 self.tree.insert(
                     "",
                     "end",
-                    tags=("existe",) if existe else (),
+                    tags=("existe",) if existe else ("nuevo",),
                     values=(
                         p["proceso"],
-                        "Ya generado" if existe else "Nuevo",
+                        "✓ Ya generado" if existe else "🆕 Nuevo",
                         p["nombre"],
                         p["cliente"],
                         p["comprador"],
                         p["fecha_limite"],
                     ),
                 )
-        self.btn_generar.configure(state="normal" if nuevos and self.plantilla else "disabled")
+        # Actualizar estado del botón generar
+        if nuevos and self.plantilla:
+            self.btn_generar.configure(state="normal")
+        else:
+            self.btn_generar.configure(state="disabled")
 
     def generar(self):
         self.configure(cursor="watch")
