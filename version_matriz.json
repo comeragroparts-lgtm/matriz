@@ -1,14 +1,13 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "fecha": "2024-12-01",
   "modulo": "Interfaz Matriz",
   "cambios": [
-    "🎨 Sistema de ayuda mejorado con señalización más visible",
-    "👆 Cursor/mano más grande y clara en indicadores",
-    "➡️ Flecha animada grande apuntando a botones",
-    "✨ Mejor visibilidad de elementos en el modo tutorial",
-    "🔄 Integración del sistema de actualización centralizado",
-    "📱 Mejoras en responsividad y diseño"
+    "🔧 Corregido sistema de actualización (rutas de archivos)",
+    "📊 Mensaje de actualización muestra versiones (v1.0.0 → v1.1.0)",
+    "✅ Mensaje 'Sin actualizaciones' muestra versiones actuales",
+    "🐛 Fix en detección de módulos con rutas relativas",
+    "📝 Mejor manejo de errores con traceback en consola"
   ],
   "dependencias": {
     "exiros": "1.0.0",

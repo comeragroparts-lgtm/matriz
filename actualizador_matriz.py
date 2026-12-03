@@ -80,8 +80,8 @@ MODULOS = {
         "nombre": "MANUELITA",
         "path": Path(r"c:\Users\gestion.ti\Desktop\MANUELITA AUTOMATITACION"),
         "archivos": [
-            "interfaz_manuelita_azul_blanco.py",
-            "version.json"
+            "MANUELITA AUTOMATITACION/interfaz_manuelita_azul_blanco.py",
+            "MANUELITA AUTOMATITACION/version.json"
         ],
         "icono": "🌾",
         "color": "#0F766E"
@@ -450,10 +450,15 @@ class VentanaActualizacion(tk.Toplevel):
     def _proceso_actualizacion(self):
         total_modulos = len(self.modulos_seleccionados)
         exito = True
+        modulos_actualizados = []
         
         for i, modulo in enumerate(self.modulos_seleccionados):
             self.progreso_label.config(text=f"Actualizando {MODULOS[modulo]['nombre']}...")
             self.progreso_bar['value'] = (i / total_modulos) * 100
+            
+            # Obtener versiones
+            v_actual = self.actualizador.versiones_locales[modulo]["version"]
+            v_nueva = self.actualizador.versiones_remotas[modulo]["version"]
             
             # Descargar
             if not self.actualizador.descargar_modulo(modulo):
@@ -464,15 +469,28 @@ class VentanaActualizacion(tk.Toplevel):
             if not self.actualizador.aplicar_actualizacion(modulo):
                 exito = False
                 break
+            
+            # Guardar info de actualización exitosa
+            modulos_actualizados.append({
+                "nombre": MODULOS[modulo]["nombre"],
+                "icono": MODULOS[modulo]["icono"],
+                "v_actual": v_actual,
+                "v_nueva": v_nueva
+            })
         
         self.progreso_bar['value'] = 100
         self.ventana_progreso.after(500, self.ventana_progreso.destroy)
         
-        if exito:
+        if exito and modulos_actualizados:
+            # Crear mensaje detallado con versiones
+            mensaje = f"✅ Se actualizaron {total_modulos} módulo(s) correctamente:\n\n"
+            for mod in modulos_actualizados:
+                mensaje += f"{mod['icono']} {mod['nombre']}: v{mod['v_actual']} → v{mod['v_nueva']}\n"
+            mensaje += "\n💡 Se recomienda reiniciar la aplicación para aplicar los cambios."
+            
             self.after(600, lambda: messagebox.showinfo(
                 "Actualización Completa", 
-                f"✓ Se actualizaron {total_modulos} módulos correctamente.\n\n"
-                "Se recomienda reiniciar la aplicación."
+                mensaje
             ))
             self.after(700, self.destroy)
         else:
@@ -488,16 +506,20 @@ def verificar_y_actualizar(parent):
     try:
         actualizador = ActualizadorMatriz()
         
-        # Mostrar mensaje de verificación
-        messagebox.showinfo("Verificando", "Verificando actualizaciones...\nEsto puede tardar unos segundos.")
-        
-        # Verificar
+        # Verificar sin mensaje previo
         hay_actualizaciones = actualizador.verificar_actualizaciones()
         
         if not hay_actualizaciones:
+            # Crear mensaje con versiones actuales
+            mensaje = "✅ Todos los módulos están actualizados\n\nVersiones actuales:\n\n"
+            for modulo_id, modulo_info in MODULOS.items():
+                if modulo_id in actualizador.versiones_locales:
+                    version = actualizador.versiones_locales[modulo_id]["version"]
+                    mensaje += f"{modulo_info['icono']} {modulo_info['nombre']}: v{version}\n"
+            
             messagebox.showinfo(
                 "Sin Actualizaciones", 
-                "✓ Todos los módulos están actualizados"
+                mensaje
             )
             return
         
@@ -506,7 +528,10 @@ def verificar_y_actualizar(parent):
         ventana.wait_window()
         
     except Exception as e:
-        messagebox.showerror("Error", f"Error al verificar actualizaciones:\n{e}")
+        import traceback
+        error_detail = traceback.format_exc()
+        print(f"Error completo:\n{error_detail}")
+        messagebox.showerror("Error", f"Error al verificar actualizaciones:\n{e}\n\nVer consola para más detalles.")
 
 
 if __name__ == "__main__":
