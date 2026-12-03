@@ -657,6 +657,9 @@ class InterfazMatriz(tk.Tk):
         self.bind("<Escape>", lambda _e: self.cerrar_ayuda() if self._ayuda_activa else None)
         self.bind("<Right>", lambda _e: self._mover_ayuda(1) if self._ayuda_activa else None)
         self.bind("<Left>", lambda _e: self._mover_ayuda(-1) if self._ayuda_activa else None)
+        
+        # Verificar actualizaciones automáticamente al iniciar (después de 2 segundos)
+        self.after(2000, self._verificar_actualizacion_automatica)
 
     def _centrar_ventana(self, ancho, alto):
         self.update_idletasks()
@@ -809,13 +812,61 @@ class InterfazMatriz(tk.Tk):
         self._ayuda_borde = None
         self._ayuda_ind_img = None
 
+    def _verificar_actualizacion_automatica(self):
+        """Verifica silenciosamente si hay una nueva versión y muestra aviso simple"""
+        if actualizador_matriz is None:
+            return
+        
+        try:
+            import requests
+            import json
+            from pathlib import Path
+            
+            # Leer versión actual
+            version_file = Path(__file__).parent / "version_matriz.json"
+            if not version_file.exists():
+                return
+            
+            with open(version_file, "r", encoding="utf-8") as f:
+                local_data = json.load(f)
+            
+            version_local = local_data.get("version", "0.0.0")
+            
+            # Consultar GitHub
+            url = "https://raw.githubusercontent.com/comeragroparts-lgtm/matriz/main/version_matriz.json"
+            response = requests.get(url, timeout=5)
+            
+            if response.status_code != 200:
+                return
+            
+            remote_data = response.json()
+            version_remota = remote_data.get("version", "0.0.0")
+            
+            # Comparar versiones
+            if version_remota > version_local:
+                # Mostrar aviso simple
+                respuesta = messagebox.askyesno(
+                    "Nueva Actualización Disponible",
+                    f"Nueva actualización disponible.\n\n"
+                    f"Versión actual: {version_local}\n"
+                    f"Versión nueva: {version_remota}\n\n"
+                    f"¿Desea actualizar ahora?",
+                    icon="info"
+                )
+                
+                if respuesta:
+                    self.verificar_actualizaciones()
+        except Exception:
+            # Fallo silencioso, no molestar al usuario
+            pass
+    
     def verificar_actualizaciones(self):
         """Verificar y aplicar actualizaciones de todo el sistema"""
         if actualizador_matriz is None:
             messagebox.showerror(
                 "Error",
-                "No se encontr├│ el m├│dulo de actualizaci├│n.\n"
-                "Verifica que el archivo actualizador_matriz.py est├® presente."
+                "No se encontró el módulo de actualización.\n"
+                "Verifica que el archivo actualizador_matriz.py esté presente."
             )
             return
         
@@ -824,7 +875,7 @@ class InterfazMatriz(tk.Tk):
         except Exception as e:
             messagebox.showerror(
                 "Error",
-                f"Ocurri├│ un error al verificar actualizaciones:\n{e}"
+                f"Ocurrió un error al verificar actualizaciones:\n{e}"
             )
 
     def _mover_ayuda(self, delta: int):

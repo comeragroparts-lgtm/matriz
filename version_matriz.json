@@ -1,12 +1,12 @@
 {
-  "version": "1.5.2",
+  "version": "1.5.3",
   "fecha": "2024-12-03",
   "modulo": "Interfaz Matriz",
   "cambios": [
-    "✅ Sistema de ayuda copiado EXACTAMENTE de EXIROS",
-    "👉 Indicador 3D animado señalando elementos",
-    "🔵 Borde azul resaltando elemento objetivo",
-    "🎯 Botones: ← Anterior | Siguiente → | Finalizar ✔",
+    "🔔 Verificación automática de actualizaciones al iniciar",
+    "📢 Aviso simple: 'Nueva actualización disponible'",
+    "✅ Popup pregunta si desea actualizar ahora",
+    "🔄 Sistema de ayuda copiado de EXIROS funcionando",
     "📦 Actualizador funcional preservado (v1.2.0)"
   ],
   "dependencias": {
