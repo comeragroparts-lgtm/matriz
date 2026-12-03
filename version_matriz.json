@@ -1,11 +1,12 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "fecha": "2024-12-03",
   "modulo": "Interfaz Matriz",
   "cambios": [
-    "✅ Restaurado sistema de ayuda ORIGINAL del usuario",
-    "🔄 Vuelto a la versión que funcionaba bien antes",
-    "📦 Actualizador funcional preservado (v1.2.0)"
+    "✅ Sistema de ayuda SIMPLE restaurado (ventana centrada con header azul)",
+    "🗑️ Eliminados indicadores 3D, animaciones y overlays complejos",
+    "📦 Popup simple: título + dots + texto + botones prev/next",
+    "🔄 Actualizador funcional preservado (v1.2.0)"
   ],
   "dependencias": {
     "exiros": "1.0.0",
