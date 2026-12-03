@@ -1,17 +1,19 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "fecha": "2024-12-01",
   "modulo": "Interfaz Matriz",
   "cambios": [
-    "Sistema de actualización centralizado",
-    "Integración de todos los módulos (EXIROS, SUPLOS, SIDOC, RIOPAILA, MANUELITA)",
-    "Botón de actualización automática",
-    "Mejoras de rendimiento y optimización de carga"
+    "🎨 Sistema de ayuda mejorado con señalización más visible",
+    "👆 Cursor/mano más grande y clara en indicadores",
+    "➡️ Flecha animada grande apuntando a botones",
+    "✨ Mejor visibilidad de elementos en el modo tutorial",
+    "🔄 Integración del sistema de actualización centralizado",
+    "📱 Mejoras en responsividad y diseño"
   ],
   "dependencias": {
     "exiros": "1.0.0",
     "suplos": "1.0.0",
-    "sidoc": "1.0.0",
+    "sidoc": "1.1.0",
     "riopaila": "1.0.0",
     "manuelita": "1.0.0"
   }

@@ -503,41 +503,48 @@ def crear_boton_secundario_img(gen: dict, ancho: int, alto: int, hover: bool = F
 
 
 def crear_indicador_3d_img(texto: str, apunta: str = "abajo", bg_fondo: str = "#FFFFFF") -> Image.Image:
-    """Dibuja un badge 3D moderno con sombra, bisel brillante y un dedito 3D señalando."""
-    s = 2
-    f_txt = fuente_sistema(14 * s, bold=True)
+    """Dibuja un badge 3D moderno con sombra, flecha grande y cursor/mano señalando."""
+    s = 3  # Aumentar escala para mejor visibilidad
+    f_txt = fuente_sistema(13 * s, bold=True)
     tmp = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
     bbox = tmp.textbbox((0, 0), texto, font=f_txt)
     tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
 
-    pad_x = 18 * s
-    hand_area = 44 * s
+    pad_x = 20 * s
+    hand_area = 50 * s
     pill_w = hand_area + tw + pad_x * 2
-    pill_h = 46 * s
-    margen = 12 * s
+    pill_h = 50 * s
+    margen = 15 * s
+    
+    # Espacio extra para la flecha
+    arrow_space = 40 * s if apunta in ("arriba", "abajo") else 0
+    
     w = pill_w + margen * 2
-    h = pill_h + margen * 2
+    h = pill_h + margen * 2 + arrow_space
 
     fondo_rgb = hex_rgb(bg_fondo)
-    lienzo = Image.new("RGBA", (w, h), (*fondo_rgb, 255))
+    lienzo = Image.new("RGBA", (w, h), (*fondo_rgb, 0))
 
-    # 1. Sombra 3D simplificada (menos blur)
+    # Posición del pill
+    pill_y = arrow_space if apunta == "abajo" else margen
+    
+    # 1. Sombra del pill
     sombra = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     sd = ImageDraw.Draw(sombra)
     sd.rounded_rectangle(
-        [margen, margen + 3 * s, margen + pill_w, margen + pill_h + 3 * s],
-        radius=23 * s,
-        fill=(15, 23, 42, 90),
+        [margen, pill_y + 4 * s, margen + pill_w, pill_y + pill_h + 4 * s],
+        radius=25 * s,
+        fill=(15, 23, 42, 100),
     )
-    sombra = sombra.filter(ImageFilter.GaussianBlur(radius=3 * s))  # Reducido de 5 a 3
+    sombra = sombra.filter(ImageFilter.GaussianBlur(radius=4 * s))
     lienzo = Image.alpha_composite(lienzo, sombra)
 
-    # 2. Cuerpo del pill con degradado 3D (azul eléctrico a azul profundo)
+    # 2. Cuerpo del pill azul con degradado
     pill = Image.new("RGBA", (pill_w, pill_h), (0, 0, 0, 0))
     grad = Image.new("RGBA", (pill_w, pill_h), (0, 0, 0, 0))
     gd = ImageDraw.Draw(grad)
-    c_top = (37, 99, 235)     # #2563EB
-    c_bot = (29, 78, 216)     # #1D4ED8
+    c_top = (37, 99, 235)     # #2563EB - Azul brillante
+    c_bot = (29, 78, 216)     # #1D4ED8 - Azul oscuro
     for y in range(pill_h):
         t = y / max(pill_h - 1, 1)
         r = int(c_top[0] + (c_bot[0] - c_top[0]) * t)
@@ -546,45 +553,90 @@ def crear_indicador_3d_img(texto: str, apunta: str = "abajo", bg_fondo: str = "#
         gd.line([(0, y), (pill_w, y)], fill=(r, g, b, 255))
 
     mask = Image.new("L", (pill_w, pill_h), 0)
-    ImageDraw.Draw(mask).rounded_rectangle([0, 0, pill_w - 1, pill_h - 1], radius=23 * s, fill=255)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, pill_w - 1, pill_h - 1], radius=25 * s, fill=255)
     pill.paste(grad, (0, 0), mask)
 
     pd = ImageDraw.Draw(pill)
-    # Borde 3D superior brillante (highlight) e inferior oscuro (bevel)
-    pd.rounded_rectangle([1, 1, pill_w - 2, pill_h - 2], radius=23 * s, outline=(147, 197, 253, 210), width=2)
-    pd.arc([4, 2, pill_w - 5, pill_h // 2], start=190, end=350, fill=(255, 255, 255, 110), width=2)
+    # Borde brillante
+    pd.rounded_rectangle([2, 2, pill_w - 3, pill_h - 3], radius=24 * s, outline=(147, 197, 253, 220), width=3)
+    # Brillo superior
+    pd.arc([6, 3, pill_w - 7, pill_h // 2], start=180, end=360, fill=(255, 255, 255, 120), width=3)
 
-    # 3. Dedito 3D estilizado (mano con volumen, sombra y brillo)
-    hx = 18 * s
+    # 3. CURSOR/MANO señalando (más grande y visible)
+    hx = 22 * s
     hy = pill_h // 2
-    # Esfera/círculo brillante de acento detrás del dedito
-    pd.ellipse([hx - 10 * s, hy - 15 * s, hx + 20 * s, hy + 15 * s],
-               fill=(250, 204, 21, 255), outline=(254, 240, 138, 255), width=2)
-    # Brillo 3D en la esfera
-    pd.ellipse([hx - 6 * s, hy - 12 * s, hx + 8 * s, hy - 2 * s], fill=(254, 249, 195, 180))
+    
+    # Círculo amarillo brillante detrás (efecto de clic)
+    pd.ellipse([hx - 14 * s, hy - 14 * s, hx + 14 * s, hy + 14 * s],
+               fill=(250, 204, 21, 255), outline=(254, 240, 138, 255), width=3)
+    # Brillo en el círculo
+    pd.ellipse([hx - 10 * s, hy - 11 * s, hx + 4 * s, hy - 3 * s], fill=(254, 249, 195, 200))
 
-    # Silueta 3D de mano/dedo apuntando arriba o abajo
-    cx = hx + 5 * s
+    # CURSOR/MANO más grande y clara
+    cx = hx + 2 * s
+    cy = hy
+    
+    # Mano blanca con borde oscuro (estilo cursor)
     if apunta == "arriba":
-        # Palma abajo, dedo índice apuntando arriba
-        pd.rounded_rectangle([cx - 6 * s, hy - 2 * s, cx + 6 * s, hy + 9 * s], radius=4 * s,
-                             fill=(255, 255, 255, 255), outline=(180, 83, 9, 255), width=2)
-        pd.rounded_rectangle([cx - 3 * s, hy - 12 * s, cx + 3 * s, hy + 2 * s], radius=3 * s,
-                             fill=(255, 255, 255, 255), outline=(180, 83, 9, 255), width=2)
+        # Palma
+        pd.rounded_rectangle([cx - 8 * s, cy - 3 * s, cx + 8 * s, cy + 12 * s], radius=5 * s,
+                             fill=(255, 255, 255, 255), outline=(30, 41, 59, 255), width=3)
+        # Dedo índice apuntando arriba
+        pd.rounded_rectangle([cx - 4 * s, cy - 16 * s, cx + 4 * s, cy + 3 * s], radius=4 * s,
+                             fill=(255, 255, 255, 255), outline=(30, 41, 59, 255), width=3)
+        # Brillo en el dedo
+        pd.ellipse([cx - 2 * s, cy - 12 * s, cx + 2 * s, cy - 8 * s], fill=(220, 220, 220, 180))
     else:
-        # Palma arriba, dedo índice apuntando abajo
-        pd.rounded_rectangle([cx - 6 * s, hy - 9 * s, cx + 6 * s, hy + 2 * s], radius=4 * s,
-                             fill=(255, 255, 255, 255), outline=(180, 83, 9, 255), width=2)
-        pd.rounded_rectangle([cx - 3 * s, hy - 2 * s, cx + 3 * s, hy + 12 * s], radius=3 * s,
-                             fill=(255, 255, 255, 255), outline=(180, 83, 9, 255), width=2)
+        # Palma
+        pd.rounded_rectangle([cx - 8 * s, cy - 12 * s, cx + 8 * s, cy + 3 * s], radius=5 * s,
+                             fill=(255, 255, 255, 255), outline=(30, 41, 59, 255), width=3)
+        # Dedo índice apuntando abajo
+        pd.rounded_rectangle([cx - 4 * s, cy - 3 * s, cx + 4 * s, cy + 16 * s], radius=4 * s,
+                             fill=(255, 255, 255, 255), outline=(30, 41, 59, 255), width=3)
+        # Brillo en el dedo
+        pd.ellipse([cx - 2 * s, cy + 8 * s, cx + 2 * s, cy + 12 * s], fill=(220, 220, 220, 180))
 
-    # 4. Texto moderno con ligera sombra para profundidad
+    # 4. Texto con sombra
     tx = hand_area + pad_x // 2
     ty = (pill_h - th) // 2 - 2 * s
-    pd.text((tx + 1, ty + 2), texto, font=f_txt, fill=(15, 23, 42, 120))
+    # Sombra del texto
+    pd.text((tx + 2, ty + 2), texto, font=f_txt, fill=(15, 23, 42, 140))
+    # Texto principal
     pd.text((tx, ty), texto, font=f_txt, fill=(255, 255, 255, 255))
 
-    lienzo.paste(pill, (margen, margen), pill)
+    lienzo.paste(pill, (margen, pill_y), pill)
+    
+    # 5. FLECHA GRANDE apuntando al botón (más visible que la mano)
+    arrow_draw = ImageDraw.Draw(lienzo)
+    arrow_x = margen + pill_w // 2
+    
+    if apunta == "abajo":
+        # Flecha apuntando abajo (desde el pill hacia el botón)
+        arrow_y = pill_y + pill_h + 5 * s
+        # Línea vertical gruesa
+        arrow_draw.line([(arrow_x, arrow_y), (arrow_x, arrow_y + 25 * s)], 
+                       fill=(37, 99, 235, 255), width=8)
+        # Punta de flecha (triángulo)
+        points = [
+            (arrow_x, arrow_y + 30 * s),  # Punta
+            (arrow_x - 12 * s, arrow_y + 15 * s),  # Izquierda
+            (arrow_x + 12 * s, arrow_y + 15 * s)   # Derecha
+        ]
+        arrow_draw.polygon(points, fill=(37, 99, 235, 255), outline=(29, 78, 216, 255), width=2)
+    else:
+        # Flecha apuntando arriba (desde el pill hacia arriba)
+        arrow_y = pill_y - 5 * s
+        # Línea vertical gruesa
+        arrow_draw.line([(arrow_x, arrow_y), (arrow_x, arrow_y - 25 * s)], 
+                       fill=(37, 99, 235, 255), width=8)
+        # Punta de flecha (triángulo)
+        points = [
+            (arrow_x, arrow_y - 30 * s),  # Punta
+            (arrow_x - 12 * s, arrow_y - 15 * s),  # Izquierda
+            (arrow_x + 12 * s, arrow_y - 15 * s)   # Derecha
+        ]
+        arrow_draw.polygon(points, fill=(37, 99, 235, 255), outline=(29, 78, 216, 255), width=2)
+
     return lienzo.resize((w // s, h // s), Image.LANCZOS).convert("RGB")
 
 
