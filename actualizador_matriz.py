@@ -1,7 +1,7 @@
 """
 Sistema de Actualización Centralizado - Interfaz Matriz
 Actualiza todo el ecosistema: Matriz + EXIROS + SUPLOS + SIDOC + RIOPAILA + MANUELITA
-Versión: 1.0.0
+Versión: 1.1.0
 """
 
 import os
@@ -164,10 +164,22 @@ class ActualizadorMatriz:
         """Verificar actualizaciones para todos los módulos"""
         self.actualizaciones_disponibles = []
         
+        print("\n" + "=" * 70)
+        print("🔍 VERIFICANDO ACTUALIZACIONES")
+        print("=" * 70)
+        
         for modulo_id, modulo_info in MODULOS.items():
+            print(f"\n📦 Módulo: {modulo_info['nombre']}")
+            
             # Obtener versiones
             v_local, fecha_local = self.obtener_version_local(modulo_id)
+            print(f"   Local:  v{v_local} (Fecha: {fecha_local})")
+            
             v_remota, fecha_remota, cambios = self.obtener_version_remota(modulo_id)
+            if v_remota:
+                print(f"   Remota: v{v_remota} (Fecha: {fecha_remota})")
+            else:
+                print(f"   ⚠️  No se pudo obtener versión remota")
             
             self.versiones_locales[modulo_id] = {
                 "version": v_local,
@@ -182,7 +194,9 @@ class ActualizadorMatriz:
                 }
                 
                 # Verificar si hay actualización
-                if self.comparar_versiones(v_local, v_remota):
+                hay_actualizacion = self.comparar_versiones(v_local, v_remota)
+                if hay_actualizacion:
+                    print(f"   ✨ ACTUALIZACIÓN DISPONIBLE: v{v_local} → v{v_remota}")
                     self.actualizaciones_disponibles.append({
                         "modulo": modulo_id,
                         "nombre": modulo_info["nombre"],
@@ -192,6 +206,12 @@ class ActualizadorMatriz:
                         "icono": modulo_info["icono"],
                         "color": modulo_info["color"]
                     })
+                else:
+                    print(f"   ✓ Versión actualizada")
+        
+        print("\n" + "=" * 70)
+        print(f"📊 RESUMEN: {len(self.actualizaciones_disponibles)} actualización(es) disponible(s)")
+        print("=" * 70 + "\n")
         
         return len(self.actualizaciones_disponibles) > 0
     
@@ -208,11 +228,16 @@ class ActualizadorMatriz:
                     progress_callback(i + 1, total, f"Descargando {archivo}...")
                 
                 url = f"{GITHUB_RAW_URL}{archivo}"
+                print(f"🌐 Descargando: {url}")
                 response = requests.get(url, timeout=30)
                 
                 if response.status_code == 200:
-                    # Crear estructura de carpetas
-                    archivo_local = update_dir / Path(archivo).name
+                    # Mantener estructura de carpetas completa
+                    archivo_path = Path(archivo)
+                    archivo_local = update_dir / archivo_path
+                    
+                    # Crear todas las carpetas necesarias
+                    archivo_local.parent.mkdir(parents=True, exist_ok=True)
                     
                     # Guardar archivo
                     if archivo.endswith(('.png', '.jpg', '.ico', '.exe')):
@@ -222,14 +247,16 @@ class ActualizadorMatriz:
                         with open(archivo_local, 'w', encoding='utf-8') as f:
                             f.write(response.text)
                     
-                    print(f"✓ Descargado: {archivo}")
+                    print(f"✓ Descargado: {archivo} → {archivo_local}")
                 else:
-                    print(f"✗ Error al descargar: {archivo}")
+                    print(f"✗ Error {response.status_code} al descargar: {archivo}")
                     return False
             
             return True
         except Exception as e:
-            print(f"Error en descarga de {modulo_id}: {e}")
+            import traceback
+            print(f"❌ Error en descarga de {modulo_id}:")
+            print(traceback.format_exc())
             return False
     
     def aplicar_actualizacion(self, modulo_id):
@@ -239,39 +266,53 @@ class ActualizadorMatriz:
             update_dir = BASE_DIR / "actualizaciones" / modulo_id
             
             if not update_dir.exists():
+                print(f"❌ No existe carpeta de actualización: {update_dir}")
                 return False
             
             # Crear respaldo
             version_local = self.versiones_locales[modulo_id]["version"]
-            backup_dir = BASE_DIR / f"respaldo_{modulo_id}_{version_local}"
+            timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
+            backup_dir = BASE_DIR / f"respaldo_{modulo_id}_{version_local}_{timestamp}"
             backup_dir.mkdir(parents=True, exist_ok=True)
+            
+            print(f"📦 Creando respaldo en: {backup_dir}")
             
             # Aplicar archivos
             for archivo in modulo_info["archivos"]:
-                archivo_name = Path(archivo).name
-                origen = update_dir / archivo_name
-                destino = BASE_DIR / archivo
+                archivo_path = Path(archivo)
+                origen = update_dir / archivo_path
+                destino = BASE_DIR / archivo_path
+                
+                print(f"📄 Procesando: {archivo}")
+                print(f"   Origen: {origen}")
+                print(f"   Destino: {destino}")
                 
                 if not origen.exists():
+                    print(f"⚠️  No se encontró archivo descargado: {origen}")
                     continue
                 
-                # Hacer respaldo
+                # Hacer respaldo del archivo actual
                 if destino.exists():
-                    shutil.copy2(destino, backup_dir / archivo_name)
+                    backup_file = backup_dir / archivo_path.name
+                    shutil.copy2(destino, backup_file)
+                    print(f"💾 Respaldo creado: {backup_file}")
                 
-                # Crear carpetas si no existen
+                # Crear carpetas de destino si no existen
                 destino.parent.mkdir(parents=True, exist_ok=True)
                 
                 # Copiar archivo actualizado
                 shutil.copy2(origen, destino)
-                print(f"✓ Actualizado: {archivo}")
+                print(f"✅ Actualizado: {destino}")
             
             # Limpiar carpeta de actualizaciones
             shutil.rmtree(update_dir)
+            print(f"🗑️  Limpieza completada: {update_dir}")
             
             return True
         except Exception as e:
-            print(f"Error al aplicar actualización de {modulo_id}: {e}")
+            import traceback
+            print(f"❌ Error al aplicar actualización de {modulo_id}:")
+            print(traceback.format_exc())
             return False
 
 
@@ -452,23 +493,36 @@ class VentanaActualizacion(tk.Toplevel):
         exito = True
         modulos_actualizados = []
         
+        print("\n" + "=" * 70)
+        print("🚀 INICIANDO PROCESO DE ACTUALIZACIÓN")
+        print("=" * 70)
+        
         for i, modulo in enumerate(self.modulos_seleccionados):
+            print(f"\n📦 [{i+1}/{total_modulos}] Procesando: {MODULOS[modulo]['nombre']}")
+            
             self.progreso_label.config(text=f"Actualizando {MODULOS[modulo]['nombre']}...")
             self.progreso_bar['value'] = (i / total_modulos) * 100
             
             # Obtener versiones
             v_actual = self.actualizador.versiones_locales[modulo]["version"]
             v_nueva = self.actualizador.versiones_remotas[modulo]["version"]
+            print(f"   v{v_actual} → v{v_nueva}")
             
             # Descargar
+            print(f"   📥 Descargando archivos...")
             if not self.actualizador.descargar_modulo(modulo):
+                print(f"   ❌ Error en descarga de {modulo}")
                 exito = False
                 break
+            print(f"   ✅ Descarga completada")
             
             # Aplicar
+            print(f"   🔧 Aplicando actualización...")
             if not self.actualizador.aplicar_actualizacion(modulo):
+                print(f"   ❌ Error al aplicar actualización de {modulo}")
                 exito = False
                 break
+            print(f"   ✅ Actualización aplicada")
             
             # Guardar info de actualización exitosa
             modulos_actualizados.append({
@@ -481,11 +535,14 @@ class VentanaActualizacion(tk.Toplevel):
         self.progreso_bar['value'] = 100
         self.ventana_progreso.after(500, self.ventana_progreso.destroy)
         
+        print("\n" + "=" * 70)
         if exito and modulos_actualizados:
+            print(f"✅ ACTUALIZACIÓN COMPLETA - {len(modulos_actualizados)} módulo(s)")
             # Crear mensaje detallado con versiones
             mensaje = f"✅ Se actualizaron {total_modulos} módulo(s) correctamente:\n\n"
             for mod in modulos_actualizados:
                 mensaje += f"{mod['icono']} {mod['nombre']}: v{mod['v_actual']} → v{mod['v_nueva']}\n"
+                print(f"   {mod['icono']} {mod['nombre']}: v{mod['v_actual']} → v{mod['v_nueva']}")
             mensaje += "\n💡 Se recomienda reiniciar la aplicación para aplicar los cambios."
             
             self.after(600, lambda: messagebox.showinfo(
@@ -494,11 +551,14 @@ class VentanaActualizacion(tk.Toplevel):
             ))
             self.after(700, self.destroy)
         else:
+            print(f"❌ ERROR EN ACTUALIZACIÓN")
             self.after(600, lambda: messagebox.showerror(
                 "Error", 
                 "Ocurrió un error durante la actualización.\n"
-                "Revisa los respaldos en caso de problemas."
+                "Revisa los respaldos en caso de problemas.\n"
+                "Consulta la consola para más detalles."
             ))
+        print("=" * 70 + "\n")
 
 
 def verificar_y_actualizar(parent):
