@@ -633,7 +633,7 @@ class InterfazMatriz(tk.Tk):
 
         self.btn_actualizar = tk.Button(
             self.header_lbl,
-            text="­ƒöä  Actualizar Sistema",
+            text="🔄  Actualizar Sistema",
             font=("Segoe UI", 10, "bold"),
             fg="#FFFFFF",
             bg="#15803D",
@@ -724,6 +724,9 @@ class InterfazMatriz(tk.Tk):
         self.header_lbl.configure(image=foto)
         self.btn_ayuda.place(x=max(ancho - 165, 260), y=26)
         self.btn_actualizar.place(x=max(ancho - 360, 65), y=26)
+        # Asegurar que los botones estén siempre al frente
+        self.btn_ayuda.lift()
+        self.btn_actualizar.lift()
 
     def _construir_cuerpo(self, ancho: int, alto: int):
         area_w = max(ancho - 36, 980)
@@ -731,12 +734,13 @@ class InterfazMatriz(tk.Tk):
 
         n = len(GENERADORES)
         gap = 8
-        card_w = max(195, (area_w - gap * (n + 1)) // n)
-        card_h = max(340, area_h - 10)
-        btn1_w = max(165, card_w - 30)
-        btn1_h = max(50, min(68, int(card_h * 0.14)))
+        # Fijar tamaños más consistentes para evitar cambios bruscos
+        card_w = max(220, (area_w - gap * (n + 1)) // n)
+        card_h = max(380, area_h - 10)
+        btn1_w = max(180, card_w - 30)
+        btn1_h = max(55, min(68, int(card_h * 0.14)))
         btn2_w = btn1_w
-        btn2_h = max(34, min(44, int(card_h * 0.09)))
+        btn2_h = max(38, min(44, int(card_h * 0.09)))
 
         y_btn1 = int(card_h * 0.70)
         y_btn2 = y_btn1 + btn1_h + max(8, int(card_h * 0.022))
@@ -936,10 +940,10 @@ class InterfazMatriz(tk.Tk):
             self._ayuda_borde = tk.Frame(self, bg="#2563EB")
             self._ayuda_borde.place(x=max(0, tx - 3), y=max(0, ty - 3), width=tw + 6, height=4)
 
-            ind_pil = crear_indicador_3d_img(paso["etiqueta"], apunta=paso["apunta"], bg_fondo="#FFFFFF")
+            ind_pil = crear_indicador_3d_img(paso["etiqueta"], apunta=paso["apunta"], bg_fondo="#002A66")
             self._ayuda_ind_img = ImageTk.PhotoImage(ind_pil)
             self._ayuda_indicador = tk.Label(
-                self, image=self._ayuda_ind_img, bg="#FFFFFF", bd=0, highlightthickness=0
+                self, image=self._ayuda_ind_img, bg="#002A66", bd=0, highlightthickness=0
             )
             ind_x = max(12, min(tx + 4, win_w - ind_pil.width - 12))
             if paso["apunta"] == "arriba":

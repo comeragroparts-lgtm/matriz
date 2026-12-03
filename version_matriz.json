@@ -1,13 +1,13 @@
 {
-  "version": "1.5.4",
+  "version": "1.5.5",
   "fecha": "2024-12-03",
   "modulo": "Interfaz Matriz",
   "cambios": [
-    "🔔 Sistema de notificaciones automáticas funcionando",
-    "📢 Aviso al iniciar si hay nueva versión disponible",
-    "✅ Popup: 'Nueva actualización disponible. ¿Desea actualizar ahora?'",
-    "🔄 Sistema de ayuda copiado de EXIROS",
-    "📦 Actualizador funcional (v1.2.0)"
+    "✅ Corregido fondo indicador ayuda (azul en lugar de blanco)",
+    "🔧 Botón 'Actualizar Sistema' siempre visible (lift al frente)",
+    "📐 Tamaños iconos más consistentes (mínimos aumentados)",
+    "🔤 Corregido carácter extraño en botón actualizar (🔄)",
+    "🔔 Sistema notificaciones automáticas funcionando"
   ],
   "dependencias": {
     "exiros": "1.0.0",
