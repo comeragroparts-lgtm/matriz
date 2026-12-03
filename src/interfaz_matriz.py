@@ -128,7 +128,7 @@ GENERADORES = [
         "onda_clara": "#E9D5FF",
         "onda_media": "#C084FC",
         "onda_oscura": "#9333EA",
-        "carpeta_salida": Path(r"c:\Users\gestion.ti\Desktop\exiros\exiros\PROYECTO DESCARGAS RIOPAILAa\descargas"),
+        "carpeta_salida": CARPETA / "apps" / "app_riopaila" / "descargas",
         "texto_carpeta": "Abrir Carpeta Descargas",
     },
     {
@@ -152,7 +152,7 @@ GENERADORES = [
         "onda_clara": "#99F6E4",
         "onda_media": "#2DD4BF",
         "onda_oscura": "#0F766E",
-        "carpeta_salida": Path(r"c:\Users\gestion.ti\Desktop\MANUELITA AUTOMATITACION\descargas"),
+        "carpeta_salida": CARPETA / "apps" / "app_manuelita" / "descargas",
         "texto_carpeta": "Abrir Carpeta Descargas",
     },
 ]
