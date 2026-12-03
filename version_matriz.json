@@ -1,13 +1,13 @@
 {
-  "version": "1.5.3",
+  "version": "1.5.4",
   "fecha": "2024-12-03",
   "modulo": "Interfaz Matriz",
   "cambios": [
-    "🔔 Verificación automática de actualizaciones al iniciar",
-    "📢 Aviso simple: 'Nueva actualización disponible'",
-    "✅ Popup pregunta si desea actualizar ahora",
-    "🔄 Sistema de ayuda copiado de EXIROS funcionando",
-    "📦 Actualizador funcional preservado (v1.2.0)"
+    "🔔 Sistema de notificaciones automáticas funcionando",
+    "📢 Aviso al iniciar si hay nueva versión disponible",
+    "✅ Popup: 'Nueva actualización disponible. ¿Desea actualizar ahora?'",
+    "🔄 Sistema de ayuda copiado de EXIROS",
+    "📦 Actualizador funcional (v1.2.0)"
   ],
   "dependencias": {
     "exiros": "1.0.0",
