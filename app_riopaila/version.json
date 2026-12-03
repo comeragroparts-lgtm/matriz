@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "fecha": "2024-12-01",
+  "cambios": [
+    "Interfaz mejorada con dos columnas",
+    "Log siempre visible",
+    "Spinbox para ajustar cantidad de filas",
+    "Botón de ayuda integrado"
+  ]
+}

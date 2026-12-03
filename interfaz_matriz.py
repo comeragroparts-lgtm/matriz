@@ -38,7 +38,7 @@ LOGO_AGROPARTS = ruta_recurso("multimedia/dddddd.PNG")
 GENERADORES = [
     {
         "id": "exiros",
-        "script": "EXIROS/interfaz_planos.py",
+        "script": "app_exiros/interfaz_planos.py",
         "titulo": "EXIROS",
         "titulo_pill": "GENERADOR EXIROS",
         "logo": "multimedia/logo para exiros.jpg",
@@ -54,12 +54,12 @@ GENERADORES = [
         "onda_clara": "#93C5FD",
         "onda_media": "#3B82F6",
         "onda_oscura": "#1D4ED8",
-        "carpeta_salida": CARPETA / "EXIROS" / "solicitudes",
+        "carpeta_salida": CARPETA / "app_exiros" / "solicitudes",
         "texto_carpeta": "Abrir Carpeta Solicitudes",
     },
     {
         "id": "suplos",
-        "script": "interfaz_suplos.py",
+        "script": "app_suplos/interfaz_suplos.py",
         "titulo": "SUPLOS",
         "titulo_pill": "GENERADOR SUPLOS",
         "logo": "multimedia/logo para suplos.png",
@@ -76,12 +76,12 @@ GENERADORES = [
         "onda_clara": "#A7F3D0",
         "onda_media": "#34D399",
         "onda_oscura": "#059669",
-        "carpeta_salida": CARPETA / "SUPLOS" / "formatos",
+        "carpeta_salida": CARPETA / "app_suplos" / "formatos",
         "texto_carpeta": "Abrir Carpeta Formatos",
     },
     {
         "id": "sidoc",
-        "script": "interfaz_sidoc.py",
+        "script": "app_sidoc/interfaz_sidoc.py",
         "titulo": "SIDOC",
         "titulo_pill": "GENERADOR SIDOC",
         "logo": "multimedia/logo para sidoc.png",
@@ -99,12 +99,12 @@ GENERADORES = [
         "onda_clara": "#FED7AA",
         "onda_media": "#FB923C",
         "onda_oscura": "#EA580C",
-        "carpeta_salida": CARPETA / "SIDOC" / "formatos",
+        "carpeta_salida": CARPETA / "app_sidoc" / "formatos",
         "texto_carpeta": "Abrir Carpeta Formatos",
     },
     {
         "id": "riopaila",
-        "script": Path(r"c:\Users\gestion.ti\Desktop\exiros\exiros\PROYECTO DESCARGAS RIOPAILAa\main.py"),
+        "script": Path(r"c:\Users\gestion.ti\Desktop\exiros\exiros\app_riopaila\main.py"),
         "externo": True,
         "titulo": "RIOPAILA",
         "titulo_pill": "GENERADOR RIOPAILA",
@@ -128,7 +128,7 @@ GENERADORES = [
     },
     {
         "id": "manuelita",
-        "script": Path(r"c:\Users\gestion.ti\Desktop\MANUELITA AUTOMATITACION\interfaz_manuelita_azul_blanco.py"),
+        "script": Path(r"c:\Users\gestion.ti\Desktop\exiros\exiros\app_manuelita\interfaz_manuelita_azul_blanco.py"),
         "externo": True,
         "titulo": "MANUELITA",
         "titulo_pill": "GENERADOR MANUELITA",
@@ -1152,7 +1152,7 @@ class InterfazMatriz(tk.Tk):
 
 def main():
     if "--exiros" in sys.argv:
-        exiros_dir = str(CARPETA / "EXIROS")
+        exiros_dir = str(CARPETA / "app_exiros")
         if exiros_dir not in sys.path:
             sys.path.insert(0, exiros_dir)
         from interfaz_planos import App

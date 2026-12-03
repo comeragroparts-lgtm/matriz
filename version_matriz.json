@@ -1,14 +1,20 @@
 {
-  "version": "1.6.1",
+  "version": "1.7.0",
   "fecha": "2024-12-03",
   "modulo": "Interfaz Matriz",
   "cambios": [
-    "🧹 Limpieza profesional del proyecto",
-    "📝 ARQUITECTURA.md creado (documentación estructura)",
-    "🔒 .gitignore mejorado y organizado por secciones",
-    "🗑️ Eliminados archivos test_*.py",
-    "🗑️ Eliminados backups y archivos temporales",
-    "✅ Proyecto listo para producción"
+    "📁 Reorganización profesional de carpetas:",
+    "  • SIDOC → app_sidoc",
+    "  • SUPLOS → app_suplos",
+    "  • MANUELITA AUTOMATITACION → app_manuelita",
+    "  • PROYECTO DESCARGAS RIOPAILAa → app_riopaila",
+    "📦 Archivos movidos a sus carpetas:",
+    "  • interfaz_sidoc.py → app_sidoc/",
+    "  • interfaz_suplos.py → app_suplos/",
+    "  • leer_sidoc.py → app_sidoc/",
+    "  • leer_suplos.py → app_suplos/",
+    "🔧 Referencias actualizadas en código",
+    "✅ Estructura arquitectónica profesional"
   ],
   "dependencias": {
     "exiros": "1.0.0",

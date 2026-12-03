@@ -1,0 +1,101 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+
+# Archivos de descarga (mantener la carpeta pero no el contenido)
+descargas/*.xlsx
+descargas/*.xls
+descargas/*.db
+descargas/*.html
+descargas/historial_descargas.db
+
+# Capturas de pantalla de prueba
+oportunidad_*.png
+
+# Archivos de configuración local
+config/*.json
+config/*.ini
+
+# Archivos de prueba
+test_*.py
+*_test.py
+
+# IMPORTANTE: Credenciales y datos sensibles (NUNCA SUBIR)
+CREDENCIALES.md
+*.env
+.env
+credentials.json
+secrets.json
+config_local.json
+
+# Archivos con códigos y datos reales
+CODIGOS_PROCESOS_EXTRAIDOS.txt
+*.xlsx
+*.xls
+
+# Documentos confidenciales
+CCore2*.pdf
+SOLICITUD*.xlsx
+
+# Build de PyInstaller
+build/
+dist/
+*.spec
+
+# Respaldos
+respaldo_*/
+*.bak
+*.backup
+
+# Logs
+logs/
+*.log
+EXIROS/logs/
+
+# Base de datos locales con datos reales
+*.db
+*.sqlite
+*.sqlite3
+
+# Carpeta de actualizaciones temporales
+actualizaciones/
