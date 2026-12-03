@@ -891,34 +891,35 @@ class InterfazMatriz(tk.Tk):
             self._ayuda_mano = None
 
     def _crear_overlay_oscuro(self):
-        """Crear overlay oscuro semi-transparente"""
-        # Frame que cubre toda la ventana pero permite ver debajo
-        self._ayuda_overlay = tk.Canvas(self, bg='black', highlightthickness=0)
-        self._ayuda_overlay.place(x=0, y=0, width=self.ancho, height=self.alto)
-        # Configurar transparencia (negro al 40%)
-        self._ayuda_overlay.configure(bg='#000000')
-        self._ayuda_overlay.attributes = None  # Se manejará con stipple
+        """Crear overlay oscuro semi-transparente que no bloquee todo"""
+        # NO crear overlay por ahora - causar problemas de visualización
+        # En su lugar, solo oscureceremos con el spotlight
+        pass
     
     def _crear_spotlight(self, x, y, width, height):
         """Crear efecto de spotlight en el elemento objetivo"""
         if hasattr(self, '_ayuda_spotlight') and self._ayuda_spotlight:
             self._ayuda_spotlight.destroy()
         
-        # Canvas para el spotlight
-        self._ayuda_spotlight = tk.Canvas(self, bg='#FFFFFF', highlightthickness=0)
-        self._ayuda_spotlight.place(x=x-5, y=y-5, width=width+10, height=height+10)
+        # Obtener el color de fondo de la ventana principal
+        bg_color = '#FFFFFF'  # Fondo blanco del cuerpo
         
-        # Borde azul luminoso
-        self._ayuda_spotlight.create_rectangle(
-            2, 2, width+8, height+8,
-            outline='#3B82F6', width=4, fill=''
-        )
+        # Frame transparente para el borde luminoso
+        self._ayuda_spotlight = tk.Frame(self, bg=bg_color, highlightthickness=0)
+        self._ayuda_spotlight.place(x=x-6, y=y-6, width=width+12, height=height+12)
         
-        # Efecto de brillo (sombra exterior azul)
-        for i in range(3):
-            self._ayuda_spotlight.create_rectangle(
-                2-i*2, 2-i*2, width+8+i*2, height+8+i*2,
-                outline='#93C5FD', width=1, fill=''
+        # Canvas para dibujar solo el borde (sin tapar el fondo)
+        canvas = tk.Canvas(self._ayuda_spotlight, bg=bg_color, highlightthickness=0)
+        canvas.pack(fill="both", expand=True)
+        
+        # Borde azul luminoso animado (efecto glow)
+        for i in range(4):
+            # Colores del azul al azul claro (efecto de resplandor)
+            intensidad = 60 + i * 30
+            color = f'#{intensidad:02x}{130+i*15:02x}{246:02x}'
+            canvas.create_rectangle(
+                i*2, i*2, width+12-i*2, height+12-i*2,
+                outline=color, width=3, fill=''
             )
         
         self._ayuda_spotlight.lift()
@@ -929,69 +930,78 @@ class InterfazMatriz(tk.Tk):
             self._ayuda_mano.destroy()
         
         # Tamaño del señalador
-        ancho = 80
-        alto = 100 if apunta in ("abajo", "arriba") else 100
+        ancho = 100
+        alto = 120
         
-        # Canvas transparente para el señalador
-        self._ayuda_mano = tk.Canvas(self, bg='white', highlightthickness=0)
+        # Canvas para el señalador (SIN intentar transparencia que causa problemas)
+        self._ayuda_mano = tk.Canvas(self, highlightthickness=0)
+        
+        # Configurar fondo del mismo color que la ventana
+        bg_color = self.cget('bg') if self.cget('bg') else '#FFFFFF'
+        self._ayuda_mano.configure(bg=bg_color)
         
         # Posicionar según dirección
         if apunta == "abajo":
             # Señalador arriba del botón
             x = target_x - ancho // 2
-            y = target_y - alto - 10
+            y = target_y - alto - 15
+            
+            # Dibujar flecha apuntando hacia abajo
+            # Línea
+            self._ayuda_mano.create_line(
+                ancho//2, 30, ancho//2, alto-15,
+                width=5, fill='#3B82F6', arrow=tk.LAST, arrowshape=(20, 25, 8)
+            )
+            
+            # Mano/círculo amarillo con dedo
+            # Círculo principal (palma)
+            self._ayuda_mano.create_oval(
+                ancho//2-18, 10, ancho//2+18, 46,
+                fill='#FBBF24', outline='#F59E0B', width=3
+            )
+            
+            # Dedo índice apuntando hacia abajo
+            self._ayuda_mano.create_oval(
+                ancho//2-8, 5, ancho//2+8, 35,
+                fill='#FBBF24', outline='#F59E0B', width=3
+            )
+            
+            # Brillo en la mano
+            self._ayuda_mano.create_oval(
+                ancho//2-6, 15, ancho//2+6, 27,
+                fill='#FDE68A', outline=''
+            )
+            
         elif apunta == "arriba":
             # Señalador abajo del botón
             x = target_x - ancho // 2
-            y = target_y + 10
-        else:
-            x = target_x - 100
-            y = target_y - alto // 2
-        
-        self._ayuda_mano.place(x=x, y=y, width=ancho, height=alto)
-        
-        # Configurar fondo transparente
-        try:
-            self._ayuda_mano.wm_attributes('-transparentcolor', 'white')
-        except:
-            pass
-        
-        # DIBUJAR MANO/CURSOR (emoji de mano apuntando)
-        if apunta == "abajo":
-            # Flecha curva apuntando hacia abajo
+            y = target_y + 15
+            
+            # Flecha hacia arriba
             self._ayuda_mano.create_line(
-                ancho//2, 10, ancho//2, alto-20,
-                width=4, fill='#3B82F6', arrow=tk.LAST, arrowshape=(16, 20, 6)
+                ancho//2, alto-30, ancho//2, 15,
+                width=5, fill='#3B82F6', arrow=tk.FIRST, arrowshape=(20, 25, 8)
             )
-            # Mano/dedo apuntando (círculo + rectángulo simulando dedo)
-            # Palma
-            self._ayuda_mano.create_oval(
-                ancho//2-12, 5, ancho//2+12, 29,
-                fill='#FBBF24', outline='#F59E0B', width=2
-            )
-            # Dedo índice
-            self._ayuda_mano.create_oval(
-                ancho//2-6, 0, ancho//2+6, 20,
-                fill='#FBBF24', outline='#F59E0B', width=2
-            )
-        elif apunta == "arriba":
-            # Flecha curva apuntando hacia arriba
-            self._ayuda_mano.create_line(
-                ancho//2, alto-10, ancho//2, 20,
-                width=4, fill='#3B82F6', arrow=tk.FIRST, arrowshape=(16, 20, 6)
-            )
+            
             # Mano
             self._ayuda_mano.create_oval(
-                ancho//2-12, alto-29, ancho//2+12, alto-5,
-                fill='#FBBF24', outline='#F59E0B', width=2
+                ancho//2-18, alto-46, ancho//2+18, alto-10,
+                fill='#FBBF24', outline='#F59E0B', width=3
             )
+            
             # Dedo
             self._ayuda_mano.create_oval(
-                ancho//2-6, alto-20, ancho//2+6, alto,
-                fill='#FBBF24', outline='#F59E0B', width=2
+                ancho//2-8, alto-35, ancho//2+8, alto-5,
+                fill='#FBBF24', outline='#F59E0B', width=3
+            )
+            
+            # Brillo
+            self._ayuda_mano.create_oval(
+                ancho//2-6, alto-27, ancho//2+6, alto-15,
+                fill='#FDE68A', outline=''
             )
         
-        # Animación de pulsación
+        self._ayuda_mano.place(x=x, y=y, width=ancho, height=alto)
         self._ayuda_mano.lift()
         self._animar_senalador()
     

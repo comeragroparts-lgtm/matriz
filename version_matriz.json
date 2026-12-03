@@ -1,16 +1,13 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "fecha": "2024-12-01",
   "modulo": "Interfaz Matriz",
   "cambios": [
-    "🎨 Sistema de ayuda completamente rediseñado - Moderno y profesional",
-    "👆 Señalador con mano animada apuntando directamente al botón",
-    "✨ Efecto spotlight con borde azul luminoso en elementos",
-    "🌙 Overlay oscuro que resalta el elemento objetivo",
-    "💡 Ventana flotante moderna con header azul degradado",
-    "📊 Indicador de progreso con puntos visuales",
-    "🔘 Botones redondeados (Anterior, Siguiente, Omitir)",
-    "🐛 Debug agregado al botón de actualización"
+    "🐛 Corregido overlay negro que bloqueaba la vista del tutorial",
+    "✨ Spotlight con fondo transparente blanco (#FFFFFF)",
+    "👆 Señalador con mano ahora visible correctamente",
+    "💡 Tutorial funcional sin pantalla negra",
+    "🎨 Efecto de borde luminoso mejorado con colores visibles"
   ],
   "dependencias": {
     "exiros": "1.0.0",
