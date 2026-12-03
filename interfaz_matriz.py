@@ -45,8 +45,8 @@ GENERADORES = [
         "subtitulo": "Generador de Planos y Solicitudes Exiros",
         "descripcion": (
             "Genera planos de Exiros desde Word (.docx) o texto\n"
-            "pegado, actualiza autom├íticamente el Excel de control\n"
-            "y genera documentos Word de solicitud con im├ígenes."
+            "pegado, actualiza automáticamente el Excel de control\n"
+            "y genera documentos Word de solicitud con imágenes."
         ),
         "color": "#004B9B",
         "color_hover": "#003B7A",
@@ -66,8 +66,8 @@ GENERADORES = [
         "subtitulo": "Generador de Formato Comercial SUPLOS",
         "descripcion": (
             "Genera planos de SUPLOS desde Word (.docx) o texto\n"
-            "pegado, registra n├║mero de proceso, cliente, comprador\n"
-            "y fecha l├¡mite, y genera el Formato Comercial de licitaci├│n\n"
+            "pegado, registra número de proceso, cliente, comprador\n"
+            "y fecha límite, y genera el Formato Comercial de licitación\n"
             "en Word."
         ),
         "color": "#006837",
@@ -88,9 +88,9 @@ GENERADORES = [
         "subtitulo": "Generador de Formato Comercial SIDOC",
         "descripcion": (
             "Genera correos/planos de SIDOC (Abastyc) desde texto o\n"
-            "Excel y programa autom├íticamente la hora 10:00:00 a. m.\n"
-            "a la fecha l├¡mite, y genera el Formato Comercial diligenciado\n"
-            "para Auditor├¡a."
+            "Excel y programa automáticamente la hora 10:00:00 a. m.\n"
+            "a la fecha límite, y genera el Formato Comercial diligenciado\n"
+            "para Auditoría."
         ),
         "color": "#B84308",
         "color_btn": "#D35400",
@@ -156,10 +156,10 @@ PASOS_AYUDA = [
     {
         "titulo": "1. Bienvenido al Panel Matriz",
         "texto": (
-            "Esta ventana central re├║ne todos los generadores de planos y descargas "
+            "Esta ventana central reúne todos los generadores de planos y descargas "
             "en un solo lugar.\n\n"
-            "ÔÇó Cada aplicativo se abre en su propia ventana independiente.\n"
-            "ÔÇó Puedes abrir varios aplicativos al mismo tiempo sin cerrar este panel."
+            "• Cada aplicativo se abre en su propia ventana independiente.\n"
+            "• Puedes abrir varios aplicativos al mismo tiempo sin cerrar este panel."
         ),
         "objetivo": "header",
         "etiqueta": "PANEL PRINCIPAL DE ACCESO",
@@ -170,7 +170,7 @@ PASOS_AYUDA = [
         "texto": (
             "Cada columna corresponde a una empresa o portal diferente: "
             "EXIROS, SUPLOS, SIDOC, RIOPAILA y MANUELITA.\n\n"
-            "En la parte superior ver├ís el logo de la empresa y debajo un resumen "
+            "En la parte superior verás el logo de la empresa y debajo un resumen "
             "general de lo que realiza ese aplicativo."
         ),
         "objetivo": "tarjeta_0",
@@ -178,23 +178,23 @@ PASOS_AYUDA = [
         "apunta": "abajo",
     },
     {
-        "titulo": "3. C├│mo ingresar a cada aplicativo",
+        "titulo": "3. Cómo ingresar a cada aplicativo",
         "texto": (
-            "Para abrir cualquiera de los programas, solo haz clic en su bot├│n "
+            "Para abrir cualquiera de los programas, solo haz clic en su botón "
             "principal de color (por ejemplo, 'Abrir EXIROS', 'Abrir SUPLOS', etc.).\n\n"
-            "ÔÇó Se abrir├í una ventana nueva con el aplicativo seleccionado.\n"
-            "ÔÇó El Panel Matriz permanecer├í abierto por si necesitas ingresar a otro."
+            "• Se abrirá una ventana nueva con el aplicativo seleccionado.\n"
+            "• El Panel Matriz permanecerá abierto por si necesitas ingresar a otro."
         ),
         "objetivo": "btn_abrir_0",
-        "etiqueta": "CLIC AQU├ì PARA ABRIR",
+        "etiqueta": "CLIC AQUÍ PARA ABRIR",
         "apunta": "abajo",
     },
     {
         "titulo": "4. Acceso directo a las carpetas de salida",
         "texto": (
-            "Debajo de cada bot├│n principal tienes un bot├│n blanco con borde de color "
+            "Debajo de cada botón principal tienes un botón blanco con borde de color "
             "('Abrir Carpeta Solicitudes', 'Abrir Carpeta Formatos' o 'Abrir Carpeta Descargas').\n\n"
-            "ÔÇó Al pulsarlo se abrir├í el Explorador de Windows directamente en la carpeta "
+            "• Al pulsarlo se abrirá el Explorador de Windows directamente en la carpeta "
             "donde ese aplicativo guarda sus archivos generados."
         ),
         "objetivo": "btn_carpeta_0",
@@ -205,12 +205,12 @@ PASOS_AYUDA = [
         "titulo": "5. Ventana ajustable y Ayuda disponible",
         "texto": (
             "Puedes agrandar, achicar o maximizar esta ventana libremente usando los bordes "
-            "o el bot├│n de maximizar arriba a la derecha.\n\n"
-            "Si necesitas volver a ver esta gu├¡a paso a paso, haz clic nuevamente en el "
-            "bot├│n '? Modo Ayuda' en la barra superior."
+            "o el botón de maximizar arriba a la derecha.\n\n"
+            "Si necesitas volver a ver esta guía paso a paso, haz clic nuevamente en el "
+            "botón '? Modo Ayuda' en la barra superior."
         ),
         "objetivo": "btn_ayuda",
-        "etiqueta": "REACTIVA LA AYUDA AQU├ì",
+        "etiqueta": "REACTIVA LA AYUDA AQUÍ",
         "apunta": "arriba",
     },
 ]
@@ -226,7 +226,7 @@ def abrir_generador(gen, lbl_estado=None):
     if not script_path.exists():
         messagebox.showerror(
             "Archivo no encontrado",
-            f"No se encontr├│ el archivo del generador:\n{script_path}",
+            f"No se encontró el archivo del generador:\n{script_path}",
         )
         return
 
@@ -287,7 +287,7 @@ def abrir_carpeta(ruta: Path):
 
 
 def poner_icono(ventana):
-    """Pone el icono de la aplicaci├│n en la ventana y en la barra de tareas de Windows."""
+    """Pone el icono de la aplicación en la ventana y en la barra de tareas de Windows."""
     try:
         import ctypes
         ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("agroparts.planos.matriz")
@@ -345,7 +345,7 @@ def dibujar_icono_carpeta(draw: ImageDraw.ImageDraw, x: int, y: int, w: int, h: 
 
 
 def dibujar_icono_documento(draw: ImageDraw.ImageDraw, x: int, y: int, w: int, h: int, color: tuple):
-    """Dibuja un icono peque├▒o de documento con l├¡neas."""
+    """Dibuja un icono pequeño de documento con líneas."""
     draw.rounded_rectangle([x, y, x + w, y + h], radius=4, outline=color, width=3)
     for i in range(3):
         ly = y + int(h * (0.32 + i * 0.2))
@@ -388,7 +388,7 @@ def crear_banner_azul(ancho: int, alto: int, es_header: bool = True) -> Image.Im
 
 
 def crear_imagen_tarjeta(gen: dict, ancho: int, alto: int) -> Image.Image:
-    """Dibuja la tarjeta redondeada con ondas superiores, logo de empresa, pill de t├¡tulo y subt├¡tulo."""
+    """Dibuja la tarjeta redondeada con ondas superiores, logo de empresa, pill de título y subtítulo."""
     s = 2
     w, h = max(ancho * s, 200), max(alto * s, 300)
     im = Image.new("RGBA", (w, h), (255, 255, 255, 255))
