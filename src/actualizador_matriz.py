@@ -93,68 +93,75 @@ def _download_file_content(archivo_path, is_binary=False):
         return None, 500
 
 # Estructura del proyecto
-BASE_DIR = Path(__file__).parent.resolve()
+# BASE_DIR debe apuntar a la raíz del proyecto
+if getattr(sys, "frozen", False):
+    # Ejecutable: carpeta del .exe
+    BASE_DIR = Path(sys.executable).parent.resolve()
+else:
+    # Desarrollo: estamos en src/, subir un nivel
+    BASE_DIR = Path(__file__).parent.parent.resolve()
 
 MODULOS = {
     "matriz": {
         "nombre": "Interfaz Matriz",
-        "path": BASE_DIR,
+        "path": BASE_DIR / "src",
         "archivos": [
-            "interfaz_matriz.py",
-            "version_matriz.json"
+            "src/interfaz_matriz.py",
+            "config/version_matriz.json"
         ],
         "icono": "🏢",
         "color": "#002A66"
     },
     "exiros": {
         "nombre": "EXIROS",
-        "path": BASE_DIR / "EXIROS",
+        "path": BASE_DIR / "apps" / "app_exiros",
         "archivos": [
-            "EXIROS/interfaz_planos.py",
-            "EXIROS/leer_planos.py",
-            "EXIROS/version.json"
+            "apps/app_exiros/interfaz_planos.py",
+            "apps/app_exiros/leer_planos.py",
+            "apps/app_exiros/version.json"
         ],
         "icono": "📋",
         "color": "#004B9B"
     },
     "suplos": {
         "nombre": "SUPLOS",
-        "path": BASE_DIR,
+        "path": BASE_DIR / "apps" / "app_suplos",
         "archivos": [
-            "interfaz_suplos.py",
-            "version_suplos.json"
+            "apps/app_suplos/interfaz_suplos.py",
+            "apps/app_suplos/leer_suplos.py",
+            "config/version_suplos.json"
         ],
         "icono": "🌱",
         "color": "#006837"
     },
     "sidoc": {
         "nombre": "SIDOC",
-        "path": BASE_DIR,
+        "path": BASE_DIR / "apps" / "app_sidoc",
         "archivos": [
-            "interfaz_sidoc.py",
-            "version_sidoc.json"
+            "apps/app_sidoc/interfaz_sidoc.py",
+            "apps/app_sidoc/leer_sidoc.py",
+            "config/version_sidoc.json"
         ],
         "icono": "[PKG]",
         "color": "#B84308"
     },
     "riopaila": {
         "nombre": "RIOPAILA",
-        "path": BASE_DIR / "PROYECTO DESCARGAS RIOPAILAa",
+        "path": BASE_DIR / "apps" / "app_riopaila",
         "archivos": [
-            "PROYECTO DESCARGAS RIOPAILAa/main.py",
-            "PROYECTO DESCARGAS RIOPAILAa/src/interfaz_procesos.py",
-            "PROYECTO DESCARGAS RIOPAILAa/src/actualizador.py",
-            "PROYECTO DESCARGAS RIOPAILAa/version.json"
+            "apps/app_riopaila/main.py",
+            "apps/app_riopaila/interfaz_procesos.py",
+            "apps/app_riopaila/version.json"
         ],
         "icono": "🍬",
         "color": "#6B21A8"
     },
     "manuelita": {
         "nombre": "MANUELITA",
-        "path": Path(r"c:\Users\gestion.ti\Desktop\MANUELITA AUTOMATITACION"),
+        "path": BASE_DIR / "apps" / "app_manuelita",
         "archivos": [
-            "MANUELITA AUTOMATITACION/interfaz_manuelita_azul_blanco.py",
-            "MANUELITA AUTOMATITACION/version.json"
+            "apps/app_manuelita/interfaz_manuelita_azul_blanco.py",
+            "apps/app_manuelita/version.json"
         ],
         "icono": "🌾",
         "color": "#0F766E"

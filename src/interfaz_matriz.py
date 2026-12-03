@@ -260,11 +260,10 @@ def abrir_generador(gen, lbl_estado=None):
     else:
         python_sys = shutil.which("pythonw") or shutil.which("python")
         if EMPAQUETADO:
-            if python_sys and script_path.exists():
-                comando = [python_sys, str(script_path)]
-            else:
-                comando = [sys.executable, f"--{programa}"]
+            # Cuando está empaquetado, usar flags --exiros, --suplos, etc.
+            comando = [sys.executable, f"--{programa}"]
         else:
+            # En desarrollo, ejecutar el script Python directamente
             ejecutable = Path(sys.executable)
             pythonw = ejecutable.with_name("pythonw.exe")
             interprete = str(pythonw if pythonw.exists() else ejecutable)
@@ -1163,9 +1162,15 @@ def main():
         from interfaz_planos import App
         App().mainloop()
     elif "--suplos" in sys.argv:
+        suplos_dir = str(CARPETA / "apps" / "app_suplos")
+        if suplos_dir not in sys.path:
+            sys.path.insert(0, suplos_dir)
         from interfaz_suplos import App
         App().mainloop()
     elif "--sidoc" in sys.argv:
+        sidoc_dir = str(CARPETA / "apps" / "app_sidoc")
+        if sidoc_dir not in sys.path:
+            sys.path.insert(0, sidoc_dir)
         from interfaz_sidoc import App
         App().mainloop()
     else:

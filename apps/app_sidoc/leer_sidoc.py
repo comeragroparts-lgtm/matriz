@@ -25,10 +25,13 @@ if getattr(sys, "frozen", False):
     if BASE_DIR.name == "dist":
         BASE_DIR = BASE_DIR.parent
 else:
-    # Si se ejecuta como script
+    # Si se ejecuta como script desde apps/app_sidoc/
     BASE_DIR = Path(__file__).resolve().parent
+    # Verificar si estamos en apps/app_sidoc/, subir a raíz
+    if BASE_DIR.name == "app_sidoc" and BASE_DIR.parent.name == "apps":
+        BASE_DIR = BASE_DIR.parent.parent
 
-CARPETA = BASE_DIR / "SIDOC"
+CARPETA = BASE_DIR / "apps" / "app_sidoc"
 FORMATOS = CARPETA / "formatos"
 REPORTES = CARPETA / "reportes"
 
@@ -45,7 +48,7 @@ def asegurar_carpeta_sidoc():
         if p.name.startswith(NOMBRE_PLANTILLA) and not p.name.startswith("~$")
     ]
     if not plantillas:
-        origen = BASE_DIR / "SUPLOS" / "Formato comercial procesos de licitación.docx"
+        origen = BASE_DIR / "apps" / "app_suplos" / "Formato comercial procesos de licitación.docx"
         if origen.exists():
             shutil.copy2(origen, CARPETA / origen.name)
 

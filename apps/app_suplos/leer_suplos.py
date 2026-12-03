@@ -23,15 +23,18 @@ if getattr(sys, "frozen", False):
     if CARPETA_BASE.name == "dist":
         CARPETA_BASE = CARPETA_BASE.parent
 else:
-    # Si se ejecuta como script
+    # Si se ejecuta como script desde apps/app_suplos/
     CARPETA_BASE = Path(__file__).resolve().parent
+    # Verificar si estamos en apps/app_suplos/, subir a raíz
+    if CARPETA_BASE.name == "app_suplos" and CARPETA_BASE.parent.name == "apps":
+        CARPETA_BASE = CARPETA_BASE.parent.parent
 
-CARPETA = CARPETA_BASE / "SUPLOS"
+CARPETA = CARPETA_BASE / "apps" / "app_suplos"
 FORMATOS = CARPETA / "formatos"
 REPORTES = CARPETA / "reportes"
 NOMBRE_PLANTILLA = "Formato comercial"
-# Ruta de firma: buscar primero en raíz, luego en multimedia
-NOMBRE_FIRMA = CARPETA_BASE / "multimedia" / "FIRMA RONALD.png"
+# Ruta de firma: buscar en assets
+NOMBRE_FIRMA = CARPETA_BASE / "assets" / "images" / "FIRMA RONALD.png"
 
 # Nombre corto del cliente en el plano -> razón social que va en el formato
 ALIAS_CLIENTES = {
