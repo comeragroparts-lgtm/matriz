@@ -24,25 +24,31 @@ if not exist "src\interfaz_matriz.py" (
 echo [2/4] Configurando PyInstaller...
 python -m PyInstaller --noconfirm --onefile --windowed ^
   --name "Lector de planos" ^
-  --icon "assets\images\dddddd.ico" ^
-  --paths "src" ^
-  --paths "apps" ^
-  --paths "config" ^
-  --add-data "assets;assets" ^
-  --add-data "templates;templates" ^
-  --add-data "config;config" ^
+  --icon "%~dp0..\assets\images\dddddd.ico" ^
+  --paths "%~dp0..\src" ^
+  --paths "%~dp0..\apps\app_exiros" ^
+  --paths "%~dp0..\apps\app_suplos" ^
+  --paths "%~dp0..\apps\app_sidoc" ^
+  --paths "%~dp0..\apps\app_riopaila" ^
+  --paths "%~dp0..\apps\app_manuelita" ^
+  --paths "%~dp0..\config" ^
+  --add-data "%~dp0..\assets;assets" ^
+  --add-data "%~dp0..\templates;templates" ^
+  --add-data "%~dp0..\config;config" ^
+  --add-data "%~dp0..\apps;apps" ^
   --hidden-import interfaz_matriz ^
   --hidden-import actualizador_matriz ^
+  --hidden-import actualizar_exe ^
   --hidden-import interfaz_planos ^
   --hidden-import interfaz_suplos ^
   --hidden-import interfaz_sidoc ^
   --hidden-import leer_planos ^
   --hidden-import leer_suplos ^
   --hidden-import leer_sidoc ^
-  --distpath "dist" ^
-  --workpath "%TEMP%\pyi_build_matriz" ^
-  --specpath "%TEMP%\pyi_build_matriz" ^
-  "src\interfaz_matriz.py"
+  --distpath "%~dp0..\dist" ^
+  --workpath "%~dp0..\build" ^
+  --specpath "%~dp0..\build" ^
+  "%~dp0..\src\interfaz_matriz.py"
 
 if errorlevel 1 (
     echo.

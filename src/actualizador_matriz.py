@@ -247,13 +247,60 @@ class ActualizadorMatriz:
         except:
             return False
     
+    def obtener_version_ejecutable_remota(self):
+        """Obtener versión del ejecutable desde GitHub Releases"""
+        try:
+            releases_url = f"https://api.github.com/repos/{GITHUB_OWNER}/{GITHUB_REPO}/releases/latest"
+            response = requests.get(releases_url, headers=_get_headers(), timeout=10)
+            
+            if response.status_code == 200:
+                release = response.json()
+                version = release.get('tag_name', release.get('name', 'unknown'))
+                
+                # Buscar el .exe en los assets
+                for asset in release.get('assets', []):
+                    if asset['name'] == "Lector de planos.exe":
+                        return {
+                            'version': version.replace('v', ''),
+                            'download_url': asset['browser_download_url'],
+                            'size': asset['size'],
+                            'published_at': release.get('published_at', 'Desconocida')
+                        }
+                
+                print(f"   [!] No se encontró ejecutable en release {version}")
+                return None
+        except Exception as e:
+            print(f"   [X] Error al obtener info de release: {e}")
+            return None
+    
     def verificar_actualizaciones(self):
         """Verificar actualizaciones para todos los módulos"""
         self.actualizaciones_disponibles = []
+        self.actualizacion_exe_disponible = None
         
         print("\n" + "=" * 70)
         print("[*] VERIFICANDO ACTUALIZACIONES")
         print("=" * 70)
+        
+        # Si estamos en modo ejecutable, verificar actualización del .exe
+        if getattr(sys, "frozen", False):
+            print("\n[EXE] Verificando actualización del ejecutable...")
+            info_exe = self.obtener_version_ejecutable_remota()
+            
+            if info_exe:
+                v_local_matriz = self.obtener_version_local("matriz")[0]
+                v_remota_exe = info_exe['version']
+                
+                print(f"   Local (Matriz):  v{v_local_matriz}")
+                print(f"   Remota (Release): v{v_remota_exe}")
+                
+                if self.comparar_versiones(v_local_matriz, v_remota_exe):
+                    print(f"   ✨ ACTUALIZACIÓN DEL EJECUTABLE DISPONIBLE")
+                    self.actualizacion_exe_disponible = info_exe
+                else:
+                    print(f"   [OK] Ejecutable actualizado")
+            else:
+                print(f"   [!] No se pudo verificar versión del ejecutable")
         
         for modulo_id, modulo_info in MODULOS.items():
             print(f"\n[PKG] Módulo: {modulo_info['nombre']}")
@@ -297,10 +344,17 @@ class ActualizadorMatriz:
                     print(f"   [OK] Versión actualizada")
         
         print("\n" + "=" * 70)
-        print(f"📊 RESUMEN: {len(self.actualizaciones_disponibles)} actualización(es) disponible(s)")
+        total_actualizaciones = len(self.actualizaciones_disponibles)
+        if self.actualizacion_exe_disponible:
+            total_actualizaciones += 1
+            print(f"📊 RESUMEN: {total_actualizaciones} actualización(es) disponible(s)")
+            print(f"   • {len(self.actualizaciones_disponibles)} módulos")
+            print(f"   • 1 ejecutable (.exe)")
+        else:
+            print(f"📊 RESUMEN: {total_actualizaciones} actualización(es) disponible(s)")
         print("=" * 70 + "\n")
         
-        return len(self.actualizaciones_disponibles) > 0
+        return total_actualizaciones > 0
     
     def descargar_modulo(self, modulo_id, progress_callback=None):
         """Descargar archivos de un módulo"""
@@ -472,6 +526,11 @@ class VentanaActualizacion(tk.Toplevel):
         
         # Listar actualizaciones
         self.checkboxes = {}
+        
+        # Si hay actualización de ejecutable, mostrarla primero
+        if self.actualizador.actualizacion_exe_disponible:
+            self._crear_tarjeta_ejecutable(scrollable_frame, self.actualizador.actualizacion_exe_disponible)
+        
         for actualizacion in self.actualizador.actualizaciones_disponibles:
             self._crear_tarjeta_modulo(scrollable_frame, actualizacion)
         
@@ -491,6 +550,62 @@ class VentanaActualizacion(tk.Toplevel):
             font=("Segoe UI", 10), bg="white", fg="#666666",
             command=self.destroy, cursor="hand2", padx=20, pady=10, relief="solid", bd=1
         ).pack(side="right", padx=(0, 10))
+    
+    def _crear_tarjeta_ejecutable(self, parent, info_exe):
+        """Crear tarjeta especial para actualización del ejecutable"""
+        frame = tk.Frame(parent, bg="white", relief="solid", bd=2)
+        frame.pack(fill="x", padx=10, pady=10)
+        
+        # Header especial para ejecutable
+        header_frame = tk.Frame(frame, bg="#D97706")  # Color naranja/dorado para destacar
+        header_frame.pack(fill="x")
+        
+        tk.Label(
+            header_frame, text="⚡ ACTUALIZACIÓN DEL SISTEMA COMPLETO (.EXE)", 
+            font=("Segoe UI", 12, "bold"), bg="#D97706", fg="white"
+        ).pack(pady=12, padx=15)
+        
+        # Versiones
+        info_frame = tk.Frame(frame, bg="#FFF7ED", padx=15, pady=12)
+        info_frame.pack(fill="x")
+        
+        v_local = self.actualizador.versiones_locales["matriz"]["version"]
+        v_remota = info_exe['version']
+        
+        tk.Label(
+            info_frame, 
+            text=f"🔄 Nueva versión del ejecutable disponible: v{v_local} → v{v_remota}", 
+            font=("Segoe UI", 10, "bold"), bg="#FFF7ED", fg="#92400E"
+        ).pack(anchor="w", pady=(0, 8))
+        
+        tk.Label(
+            info_frame, 
+            text=f"📦 Tamaño: {info_exe['size'] / 1024 / 1024:.1f} MB", 
+            font=("Segoe UI", 9), bg="#FFF7ED", fg="#78350F"
+        ).pack(anchor="w")
+        
+        tk.Label(
+            info_frame, 
+            text=f"📅 Publicado: {info_exe['published_at'][:10]}", 
+            font=("Segoe UI", 9), bg="#FFF7ED", fg="#78350F"
+        ).pack(anchor="w")
+        
+        # Botón de actualización
+        btn_frame = tk.Frame(frame, bg="white", padx=15, pady=12)
+        btn_frame.pack(fill="x")
+        
+        tk.Button(
+            btn_frame, text="⚡ Actualizar Sistema Completo", 
+            font=("Segoe UI", 10, "bold"), bg="#D97706", fg="white",
+            command=self.actualizar_ejecutable, cursor="hand2", 
+            padx=20, pady=10, relief="flat"
+        ).pack(side="right")
+        
+        tk.Label(
+            btn_frame, 
+            text="⚠️ Esto cerrará y reiniciará la aplicación", 
+            font=("Segoe UI", 8, "italic"), bg="white", fg="#DC2626"
+        ).pack(side="left")
     
     def _crear_tarjeta_modulo(self, parent, act):
         frame = tk.Frame(parent, bg="white", relief="solid", bd=1)
@@ -535,6 +650,78 @@ class VentanaActualizacion(tk.Toplevel):
                     info_frame, text=f"  • {cambio}", 
                     font=("Segoe UI", 8), bg="white", fg="#555555"
                 ).pack(anchor="w")
+    
+    def actualizar_ejecutable(self):
+        """Lanzar el actualizador del ejecutable"""
+        if not self.actualizador.actualizacion_exe_disponible:
+            messagebox.showerror("Error", "No hay información de actualización del ejecutable")
+            return
+        
+        respuesta = messagebox.askyesno(
+            "Confirmar Actualización del Sistema",
+            "⚡ Se descargará y reemplazará el ejecutable completo.\n\n"
+            "El proceso:\n"
+            "1. Descargará la nueva versión desde GitHub\n"
+            "2. Creará un backup del ejecutable actual\n"
+            "3. Reemplazará el ejecutable\n"
+            "4. Reiniciará la aplicación\n\n"
+            "⚠️ La aplicación se cerrará durante este proceso.\n\n"
+            "¿Deseas continuar?",
+            icon="warning"
+        )
+        
+        if not respuesta:
+            return
+        
+        try:
+            # Obtener ruta del actualizador
+            if getattr(sys, "frozen", False):
+                # Estamos en ejecutable
+                exe_actual = sys.executable
+                
+                # El script actualizar_exe.py debe estar en _internal o como recurso
+                # Lo vamos a extraer del ejecutable si está empaquetado
+                script_path = Path(sys._MEIPASS) / "src" / "actualizar_exe.py"
+                
+                if not script_path.exists():
+                    messagebox.showerror(
+                        "Error", 
+                        "No se encontró el script de actualización.\n"
+                        "Verifica que actualizar_exe.py esté incluido en el ejecutable."
+                    )
+                    return
+                
+                # Lanzar actualizador como proceso separado
+                print(f"\n[EXE] Lanzando actualizador...")
+                print(f"   Script: {script_path}")
+                print(f"   Ejecutable: {exe_actual}")
+                
+                # Usar pythonw para no mostrar consola
+                subprocess.Popen(
+                    [sys.executable, str(script_path), exe_actual],
+                    creationflags=subprocess.CREATE_NEW_CONSOLE
+                )
+                
+                # Cerrar aplicación actual
+                print(f"[EXE] Cerrando aplicación para permitir actualización...")
+                self.destroy()
+                sys.exit(0)
+            else:
+                messagebox.showinfo(
+                    "Modo Desarrollo",
+                    "La actualización automática del ejecutable solo funciona\n"
+                    "cuando la aplicación está empaquetada como .exe\n\n"
+                    "En modo desarrollo, usa GENERAR EXE.bat manualmente."
+                )
+        
+        except Exception as e:
+            import traceback
+            print(f"[X] Error al lanzar actualizador del ejecutable:")
+            print(traceback.format_exc())
+            messagebox.showerror(
+                "Error", 
+                f"No se pudo iniciar la actualización del ejecutable:\n{e}"
+            )
     
     def iniciar_actualizacion(self):
         # Obtener módulos seleccionados

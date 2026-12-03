@@ -96,7 +96,7 @@ build/
 dist/
 *.spec
 *.exe
-!Lector de planos.exe  # Excepto el ejecutable principal
+# El .exe NO debe subirse al repo - se publica en GitHub Releases
 
 # ==============================================
 # RESPALDOS Y VERSIONES ANTIGUAS
