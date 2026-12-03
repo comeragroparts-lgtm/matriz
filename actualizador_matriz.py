@@ -1,4 +1,4 @@
-"""
+﻿"""
 Sistema de Actualización Centralizado - Interfaz Matriz
 Actualiza todo el ecosistema: Matriz + EXIROS + SUPLOS + SIDOC + RIOPAILA + MANUELITA
 Versión: 1.2.0
@@ -53,7 +53,7 @@ def _download_file_content(archivo_path, is_binary=False):
         # OPCIÓN 1: Intentar con API (funciona con token correcto)
         if GITHUB_TOKEN:
             api_url = f"{GITHUB_API_URL}{archivo_path}"
-            print(f"   🔍 Intentando API: {api_url[:80]}...")
+            print(f"   [*] Intentando API: {api_url[:80]}...")
             
             response = requests.get(api_url, headers=_get_headers(), timeout=10)
             
@@ -67,11 +67,11 @@ def _download_file_content(archivo_path, is_binary=False):
                 else:
                     return decoded_content.decode('utf-8'), 200
             else:
-                print(f"   ⚠️ API retornó {response.status_code}: {response.json().get('message', '')}")
+                print(f"   [!] API retornó {response.status_code}: {response.json().get('message', '')}")
         
         # OPCIÓN 2: Intentar con raw.githubusercontent (funciona con repos públicos)
         raw_url = f"{GITHUB_RAW_URL}{archivo_path}"
-        print(f"   🔍 Intentando RAW: {raw_url[:80]}...")
+        print(f"   [*] Intentando RAW: {raw_url[:80]}...")
         
         headers = _get_headers() if GITHUB_TOKEN else {}
         response = requests.get(raw_url, headers=headers, timeout=10)
@@ -82,12 +82,12 @@ def _download_file_content(archivo_path, is_binary=False):
             else:
                 return response.text, 200
         else:
-            print(f"   ⚠️ RAW retornó {response.status_code}")
+            print(f"   [!] RAW retornó {response.status_code}")
             return None, response.status_code
             
     except Exception as e:
         import traceback
-        print(f"   ❌ Error en descarga: {e}")
+        print(f"   [X] Error en descarga: {e}")
         traceback.print_exc()
         return None, 500
 
@@ -133,7 +133,7 @@ MODULOS = {
             "interfaz_sidoc.py",
             "version_sidoc.json"
         ],
-        "icono": "📦",
+        "icono": "[PKG]",
         "color": "#B84308"
     },
     "riopaila": {
@@ -202,10 +202,10 @@ class ActualizadorMatriz:
                     break
             
             if version_file:
-                print(f"   🌐 Descargando: {version_file}")
+                print(f"   [WEB] Descargando: {version_file}")
                 content, status_code = _download_file_content(version_file)
                 
-                print(f"   📡 Status: {status_code}")
+                print(f"   [NET] Status: {status_code}")
                 
                 if status_code == 200 and content:
                     import json
@@ -216,11 +216,11 @@ class ActualizadorMatriz:
                         data.get('cambios', [])
                     )
                 else:
-                    print(f"   ❌ Error HTTP {status_code}")
+                    print(f"   [X] Error HTTP {status_code}")
                     if status_code == 404:
-                        print(f"   💡 Archivo no encontrado o sin permisos")
+                        print(f"   [i] Archivo no encontrado o sin permisos")
         except Exception as e:
-            print(f"   ❌ Excepción: {type(e).__name__}: {e}")
+            print(f"   [X] Excepción: {type(e).__name__}: {e}")
         
         return None, None, []
     
@@ -244,11 +244,11 @@ class ActualizadorMatriz:
         self.actualizaciones_disponibles = []
         
         print("\n" + "=" * 70)
-        print("🔍 VERIFICANDO ACTUALIZACIONES")
+        print("[*] VERIFICANDO ACTUALIZACIONES")
         print("=" * 70)
         
         for modulo_id, modulo_info in MODULOS.items():
-            print(f"\n📦 Módulo: {modulo_info['nombre']}")
+            print(f"\n[PKG] Módulo: {modulo_info['nombre']}")
             
             # Obtener versiones
             v_local, fecha_local = self.obtener_version_local(modulo_id)
@@ -258,7 +258,7 @@ class ActualizadorMatriz:
             if v_remota:
                 print(f"   Remota: v{v_remota} (Fecha: {fecha_remota})")
             else:
-                print(f"   ⚠️  No se pudo obtener versión remota")
+                print(f"   [!]  No se pudo obtener versión remota")
             
             self.versiones_locales[modulo_id] = {
                 "version": v_local,
@@ -286,7 +286,7 @@ class ActualizadorMatriz:
                         "color": modulo_info["color"]
                     })
                 else:
-                    print(f"   ✓ Versión actualizada")
+                    print(f"   [OK] Versión actualizada")
         
         print("\n" + "=" * 70)
         print(f"📊 RESUMEN: {len(self.actualizaciones_disponibles)} actualización(es) disponible(s)")
@@ -306,7 +306,7 @@ class ActualizadorMatriz:
                 if progress_callback:
                     progress_callback(i + 1, total, f"Descargando {archivo}...")
                 
-                print(f"🌐 Descargando: {archivo}")
+                print(f"[WEB] Descargando: {archivo}")
                 
                 # Detectar si es binario
                 is_binary = archivo.endswith(('.png', '.jpg', '.ico', '.exe', '.dll', '.so'))
@@ -329,19 +329,19 @@ class ActualizadorMatriz:
                         with open(archivo_local, 'w', encoding='utf-8') as f:
                             f.write(content)
                     
-                    print(f"✓ Descargado: {archivo} → {archivo_local}")
+                    print(f"[OK] Descargado: {archivo} → {archivo_local}")
                 else:
                     print(f"✗ Error {status_code} al descargar: {archivo}")
                     if status_code == 404:
-                        print(f"💡 Archivo no encontrado: {archivo}")
+                        print(f"[i] Archivo no encontrado: {archivo}")
                     elif status_code == 403:
-                        print(f"💡 Acceso denegado. Verifica permisos del token")
+                        print(f"[i] Acceso denegado. Verifica permisos del token")
                     return False
             
             return True
         except Exception as e:
             import traceback
-            print(f"❌ Error en descarga de {modulo_id}:")
+            print(f"[X] Error en descarga de {modulo_id}:")
             print(traceback.format_exc())
             return False
     
@@ -352,7 +352,7 @@ class ActualizadorMatriz:
             update_dir = BASE_DIR / "actualizaciones" / modulo_id
             
             if not update_dir.exists():
-                print(f"❌ No existe carpeta de actualización: {update_dir}")
+                print(f"[X] No existe carpeta de actualización: {update_dir}")
                 return False
             
             # Crear respaldo
@@ -361,7 +361,7 @@ class ActualizadorMatriz:
             backup_dir = BASE_DIR / f"respaldo_{modulo_id}_{version_local}_{timestamp}"
             backup_dir.mkdir(parents=True, exist_ok=True)
             
-            print(f"📦 Creando respaldo en: {backup_dir}")
+            print(f"[PKG] Creando respaldo en: {backup_dir}")
             
             # Aplicar archivos
             for archivo in modulo_info["archivos"]:
@@ -374,7 +374,7 @@ class ActualizadorMatriz:
                 print(f"   Destino: {destino}")
                 
                 if not origen.exists():
-                    print(f"⚠️  No se encontró archivo descargado: {origen}")
+                    print(f"[!]  No se encontró archivo descargado: {origen}")
                     continue
                 
                 # Hacer respaldo del archivo actual
@@ -397,7 +397,7 @@ class ActualizadorMatriz:
             return True
         except Exception as e:
             import traceback
-            print(f"❌ Error al aplicar actualización de {modulo_id}:")
+            print(f"[X] Error al aplicar actualización de {modulo_id}:")
             print(traceback.format_exc())
             return False
 
@@ -584,7 +584,7 @@ class VentanaActualizacion(tk.Toplevel):
         print("=" * 70)
         
         for i, modulo in enumerate(self.modulos_seleccionados):
-            print(f"\n📦 [{i+1}/{total_modulos}] Procesando: {MODULOS[modulo]['nombre']}")
+            print(f"\n[PKG] [{i+1}/{total_modulos}] Procesando: {MODULOS[modulo]['nombre']}")
             
             self.progreso_label.config(text=f"Actualizando {MODULOS[modulo]['nombre']}...")
             self.progreso_bar['value'] = (i / total_modulos) * 100
@@ -595,17 +595,17 @@ class VentanaActualizacion(tk.Toplevel):
             print(f"   v{v_actual} → v{v_nueva}")
             
             # Descargar
-            print(f"   📥 Descargando archivos...")
+            print(f"   [DOWN] Descargando archivos...")
             if not self.actualizador.descargar_modulo(modulo):
-                print(f"   ❌ Error en descarga de {modulo}")
+                print(f"   [X] Error en descarga de {modulo}")
                 exito = False
                 break
             print(f"   ✅ Descarga completada")
             
             # Aplicar
-            print(f"   🔧 Aplicando actualización...")
+            print(f"   [TOOL] Aplicando actualización...")
             if not self.actualizador.aplicar_actualizacion(modulo):
-                print(f"   ❌ Error al aplicar actualización de {modulo}")
+                print(f"   [X] Error al aplicar actualización de {modulo}")
                 exito = False
                 break
             print(f"   ✅ Actualización aplicada")
@@ -629,7 +629,7 @@ class VentanaActualizacion(tk.Toplevel):
             for mod in modulos_actualizados:
                 mensaje += f"{mod['icono']} {mod['nombre']}: v{mod['v_actual']} → v{mod['v_nueva']}\n"
                 print(f"   {mod['icono']} {mod['nombre']}: v{mod['v_actual']} → v{mod['v_nueva']}")
-            mensaje += "\n💡 Se recomienda reiniciar la aplicación para aplicar los cambios."
+            mensaje += "\n[i] Se recomienda reiniciar la aplicación para aplicar los cambios."
             
             self.after(600, lambda: messagebox.showinfo(
                 "Actualización Completa", 
@@ -637,7 +637,7 @@ class VentanaActualizacion(tk.Toplevel):
             ))
             self.after(700, self.destroy)
         else:
-            print(f"❌ ERROR EN ACTUALIZACIÓN")
+            print(f"[X] ERROR EN ACTUALIZACIÓN")
             self.after(600, lambda: messagebox.showerror(
                 "Error", 
                 "Ocurrió un error durante la actualización.\n"
@@ -686,3 +686,4 @@ if __name__ == "__main__":
     root.withdraw()
     verificar_y_actualizar(root)
     root.mainloop()
+
