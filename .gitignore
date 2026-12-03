@@ -37,12 +37,29 @@ env/
 Thumbs.db
 desktop.ini
 
-# Archivos temporales
+# Archivos temporales y logs
 *.tmp
 *.temp
 *.log
+logs/
+**/logs/
 
-# IMPORTANTE: Credenciales y datos sensibles (NUNCA SUBIR)
+# ==============================================
+# ARCHIVOS DE TEST Y DESARROLLO (NO SUBIR)
+# ==============================================
+test_*.py
+*_test.py
+*_backup*.py
+*_simple.py
+interfaz_matriz_v*.py
+*PRUEBA*.md
+*CORRECCION*.md
+*TEST*.md
+PROBAR_*.md
+
+# ==============================================
+# CREDENCIALES Y DATOS SENSIBLES (NUNCA SUBIR)
+# ==============================================
 CREDENCIALES.md
 **/CREDENCIALES.md
 *.env
@@ -51,65 +68,101 @@ credentials.json
 secrets.json
 config_local.json
 github_config.py  # Token de GitHub - NUNCA SUBIR
-
-# Archivos con códigos y datos reales
 CODIGOS_PROCESOS_EXTRAIDOS.txt
+
+# ==============================================
+# DATOS Y DOCUMENTOS CONFIDENCIALES
+# ==============================================
+# Excel con datos reales
 *.xlsx
 *.xls
-!multimedia/*.xlsx
+!multimedia/*.xlsx  # Excepto multimedia
 !multimedia/*.xls
+!plantillas/*.xlsx
+!plantillas/*.docx
 
-# Documentos confidenciales
+# PDFs confidenciales
 CCore2*.pdf
-SOLICITUD*.xlsx
+SOLICITUD*.pdf
 
-# Build de PyInstaller
+# Capturas con datos sensibles
+oportunidad_*.png
+
+# ==============================================
+# BUILD Y DISTRIBUCIÓN
+# ==============================================
 build/
 dist/
 *.spec
+*.exe
+!Lector de planos.exe  # Excepto el ejecutable principal
 
-# Respaldos
+# ==============================================
+# RESPALDOS Y VERSIONES ANTIGUAS
+# ==============================================
 respaldo_*/
 *.bak
 *.backup
 respaldos/
+**/respaldos/
 
-# Logs
-logs/
-*.log
-EXIROS/logs/
-**/logs/
+# ==============================================
+# CARPETAS DE SALIDA CON DATOS REALES
+# ==============================================
+# Solicitudes y formatos generados
+EXIROS/solicitudes/*.docx
+EXIROS/solicitudes/*.xlsx
+SUPLOS/formatos/*.docx
+SIDOC/formatos/*.docx
+app_exiros/solicitudes/*.docx
+app_suplos/formatos/*.docx
+app_sidoc/formatos/*.docx
 
-# Base de datos locales con datos reales
-*.db
-*.sqlite
-*.sqlite3
-descargas/*.db
-**/descargas/*.db
-
-# Carpeta de actualizaciones temporales
-actualizaciones/
-
-# Excluir carpetas con repositorios Git embebidos (si existen)
-**/.git/
-
-# Archivos de descarga con datos reales
+# Descargas
 descargas/*.xlsx
 descargas/*.xls
 descargas/*.html
+descargas/*.db
 **/descargas/*.xlsx
 **/descargas/*.xls
 **/descargas/*.html
+**/descargas/*.db
 
-# Capturas de pantalla con datos reales
-oportunidad_*.png
+# Reportes JSON
+EXIROS/reportes/*.json
+**/reportes/*.json
 
-# Cache y temporales de Windows
+# ==============================================
+# ACTUALIZACIONES TEMPORALES
+# ==============================================
+actualizaciones/
+
+# ==============================================
+# CACHE Y TEMPORALES DE WINDOWS
+# ==============================================
 Thumbs.db
 desktop.ini
 $RECYCLE.BIN/
+~$*.docx
+~$*.xlsx
 
-# Archivos grandes de multimedia (opcional, comentar si se quieren subir)
+# ==============================================
+# BASES DE DATOS LOCALES
+# ==============================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==============================================
+# EXCLUIR REPOSITORIOS GIT EMBEBIDOS
+# ==============================================
+**/.git/
+!/.git/
+
+# ==============================================
+# ARCHIVOS MULTIMEDIA GRANDES (OPCIONAL)
+# ==============================================
+# Descomentar si quieres excluir videos
 # multimedia/*.mp4
 # multimedia/*.avi
 # multimedia/*.mov
