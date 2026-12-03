@@ -1,3 +1,5 @@
 @echo off
+rem Lanza la Interfaz Matriz desde la nueva estructura
 cd /d "%~dp0\.."
-start "" pythonw interfaz_matriz.py
+start "" pythonw launcher.py
+

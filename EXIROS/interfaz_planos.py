@@ -18,9 +18,9 @@ from leer_planos import (CARPETA, HOJA, LOGS, REPORTES, SOLICITUDES, TextoPegado
                          hoja_existente, leer_procesos, log_debug, procesar)
 
 ICONO_APP = CARPETA / "multimedia" / "icono_exiros.ico"
-CARPETA_SPLASH = CARPETA / "multimedia" / "pantalla_carga"
-CARPETA_INSTRUCTIVO = CARPETA / "multimedia" / "instructivo exiros"
-CONFIG_AYUDA = CARPETA / "app_exiros" / "config_ayuda.json"
+CARPETA_SPLASH = CARPETA / "assets" / "images" / "pantalla_carga"
+CARPETA_INSTRUCTIVO = CARPETA / "assets" / "images" / "instructivo exiros"
+CONFIG_AYUDA = CARPETA / "apps" / "app_exiros" / "config_ayuda.json"
 DURACION_SPLASH_MS = 60000  # máximo 1 minuto; cualquier clic o tecla la cierra antes
 FUENTE = "Segoe UI"
 

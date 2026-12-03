@@ -1,0 +1,38 @@
+{
+  "version": "1.8.0",
+  "fecha": "2024-12-01",
+  "modulo": "Interfaz Matriz",
+  "cambios": [
+    "🏗️ REORGANIZACIÓN COMPLETA - Arquitectura Profesional:",
+    "",
+    "📁 Nueva estructura de carpetas:",
+    "  • apps/ - Todas las aplicaciones agrupadas",
+    "  • assets/ - Recursos multimedia organizados (icons/, logos/, images/)",
+    "  • config/ - Configuraciones centralizadas",
+    "  • src/ - Código fuente principal",
+    "  • templates/ - Plantillas de documentos",
+    "  • scripts/ - Utilidades y herramientas",
+    "  • docs/ - Documentación completa",
+    "  • updates/ - Sistema de actualizaciones",
+    "",
+    "🚀 Mejoras técnicas:",
+    "  • Nuevo launcher.py como punto de entrada",
+    "  • Rutas dinámicas (desarrollo vs producción)",
+    "  • Scripts .bat profesionales con feedback visual",
+    "  • README.md y ARQUITECTURA.md actualizados",
+    "  • .gitignore optimizado para nueva estructura",
+    "",
+    "✅ Beneficios:",
+    "  • Separación clara de responsabilidades",
+    "  • Escalabilidad mejorada",
+    "  • Mantenibilidad profesional",
+    "  • Estándares de la industria"
+  ],
+  "dependencias": {
+    "exiros": "1.0.0",
+    "suplos": "1.0.0",
+    "sidoc": "1.1.0",
+    "riopaila": "1.0.0",
+    "manuelita": "1.0.0"
+  }
+}

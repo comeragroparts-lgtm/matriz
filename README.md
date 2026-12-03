@@ -1,218 +1,141 @@
-# 🚀 SISTEMA DE GESTIÓN EXIROS
+# 🚀 Sistema Matriz AGROPARTS
 
-Sistema completo para gestión de planos y licitaciones de EXIROS, SIDOC y SUPLOS.
+Sistema integrado de generación de planos y formatos comerciales para licitaciones.
 
----
-
-## 📂 ESTRUCTURA DEL PROYECTO
+## 📁 Estructura del Proyecto
 
 ```
 exiros/
-├── 📱 Lector de planos.exe        ← EJECUTABLE PRINCIPAL
-├── 🔧 GENERAR EXE.bat              ← Regenerar ejecutable
-├── 📊 Copia de EXIROS (005).xlsx   ← Excel de trabajo (283 hojas)
+├── 📱 apps/                    # Aplicaciones del sistema
+│   ├── app_exiros/            # Generador planos EXIROS
+│   ├── app_suplos/            # Formato comercial SUPLOS
+│   ├── app_sidoc/             # Formato comercial SIDOC
+│   ├── app_riopaila/          # Descargas RIOPAILA
+│   └── app_manuelita/         # Extractor MANUELITA
 │
-├── 📁 EXIROS/                      ← Módulo EXIROS
-│   ├── interfaz_planos.py          ← Interfaz gráfica
-│   ├── leer_planos.py              ← Backend de procesamiento
-│   ├── solicitudes/                ← Solicitudes Word generadas
-│   ├── respaldos/                  ← Respaldos automáticos
-│   └── reportes/                   ← Reportes generados
+├── 🎨 assets/                  # Recursos multimedia
+│   ├── icons/                 # Iconos de aplicaciones (.ico)
+│   ├── logos/                 # Logotipos empresas (.png, .jpg)
+│   └── images/                # Imágenes, instructivos, splash
 │
-├── 📁 SIDOC/                       ← Módulo SIDOC
-│   └── [archivos SIDOC]
+├── 🔧 config/                  # Configuraciones del sistema
+│   ├── github_config.py       # Configuración GitHub (privado)
+│   ├── configurar_token.py    # Asistente configuración
+│   └── version_*.json         # Control de versiones
 │
-├── 📁 SUPLOS/                      ← Módulo SUPLOS
-│   └── [archivos SUPLOS]
+├── 🚀 src/                     # Código fuente principal
+│   ├── interfaz_matriz.py     # Ventana principal
+│   ├── actualizador_matriz.py # Sistema de actualizaciones
+│   └── lanzador.py            # (deprecated - usar launcher.py raíz)
 │
-├── 📁 multimedia/                  ← Recursos visuales
-│   ├── dddddd.ico                  ← Icono aplicación
-│   ├── dddddd.PNG                  ← Logo
-│   ├── FIRMA RONALD.png            ← Firma documentos
-│   ├── pantalla_carga/             ← Animación (60 frames)
-│   └── generador_descargas_exiros.mp4
-│
-├── 📁 plantillas/                  ← Plantillas Word/JSON
+├── 📋 templates/               # Plantillas Word/JSON
 │   ├── Plantilla solicitud.docx
 │   └── correos_compradores.json
 │
-├── 📁 scripts/                     ← Scripts de lanzamiento
-│   ├── EXIROS.bat                  ← Lanzar EXIROS
-│   ├── ABRIR INTERFAZ MATRIZ.bat   ← Lanzar matriz
-│   ├── ABRIR INTERFAZ SIDOC.bat    ← Lanzar SIDOC
-│   ├── ABRIR INTERFAZ SUPLOS.bat   ← Lanzar SUPLOS
-│   └── README.txt                  ← Documentación scripts
+├── 📜 scripts/                 # Scripts de utilidad
+│   ├── GENERAR EXE.bat        # Compilar a ejecutable
+│   └── ABRIR INTERFAZ*.bat    # Launchers individuales
 │
-├── 📁 docs/                        ← Documentación
-│   ├── VALIDACION_PROYECTO.md
-│   ├── REORGANIZACION_MULTIMEDIA.md
-│   └── INFORME_VALIDACION.txt
+├── 📚 docs/                    # Documentación
+│   ├── ARQUITECTURA.md        # Diseño del sistema
+│   ├── PRODUCCION_DEPLOY.md   # Guía de despliegue
+│   └── ...
 │
-├── 📁 logs/                        ← Logs de operación
-└── 📁 dist/                        ← Carpeta de distribución
-
-ARCHIVOS PYTHON PRINCIPALES:
-├── interfaz_matriz.py              ← Interfaz matriz (punto entrada)
-├── lanzador.py                     ← Lanzador principal
-├── leer_planos.py                  ← Backend EXIROS (raíz)
-├── interfaz_sidoc.py               ← Interfaz SIDOC
-├── interfaz_suplos.py              ← Interfaz SUPLOS
-├── leer_sidoc.py                   ← Backend SIDOC
-└── leer_suplos.py                  ← Backend SUPLOS
+├── 🔄 updates/                 # Sistema de actualizaciones
+│   └── versions/              # Versiones descargadas
+│
+├── 📊 logs/                    # Logs del sistema
+│   └── interfaz.log
+│
+├── 📦 dist/                    # Ejecutables compilados
+│   └── Lector de planos.exe
+│
+├── launcher.py                 # 🎯 PUNTO DE ENTRADA
+├── Lector de planos.exe        # Ejecutable principal
+└── README.md                   # Este archivo
 ```
 
----
+## 🎯 Uso Rápido
 
-## 🚀 CÓMO USAR
-
-### Opción 1: Ejecutable (Recomendado)
+### Para usuarios finales:
 ```
-Lector de planos.exe
+Doble clic en: "Lector de planos.exe"
 ```
 
-### Opción 2: Scripts BAT (Desarrollo)
-```
-scripts\EXIROS.bat                  # Solo EXIROS
-scripts\ABRIR INTERFAZ MATRIZ.bat   # Matriz completa
-scripts\ABRIR INTERFAZ SIDOC.bat    # Solo SIDOC
-scripts\ABRIR INTERFAZ SUPLOS.bat   # Solo SUPLOS
-```
-
-### Opción 3: Python directamente
+### Para desarrollo:
 ```bash
-python interfaz_matriz.py           # Matriz
-python EXIROS/interfaz_planos.py    # Solo EXIROS
-python interfaz_sidoc.py            # Solo SIDOC
-python interfaz_suplos.py           # Solo SUPLOS
+python launcher.py
 ```
 
----
+### Generar ejecutable:
+```bash
+scripts\GENERAR EXE.bat
+```
 
-## 📋 CARACTERÍSTICAS
+## 🔧 Configuración Inicial
+
+1. **Configurar token GitHub** (solo primera vez):
+   ```bash
+   python config/configurar_token.py
+   ```
+
+2. **Verificar estructura**:
+   - Todas las carpetas apps/, assets/, config/, templates/ deben existir
+   - Los logos deben estar en assets/logos/
+   - Los iconos en assets/icons/
+
+## 📱 Módulos del Sistema
 
 ### EXIROS
-- ✅ Cargar planos desde Word (.docx)
-- ✅ Pegar contenido directamente
-- ✅ Generar hojas en Excel automáticamente
-- ✅ Respaldos automáticos
-- ✅ Generar solicitudes Word
-- ✅ Agregar imágenes a solicitudes
-- ✅ Logs detallados
-
-### SIDOC
-- ✅ Procesar planos SIDOC
-- ✅ Generar formatos comerciales
-- ✅ Integración con EXIROS
+Genera planos desde Word (.docx) o texto pegado, actualiza Excel de control automáticamente.
 
 ### SUPLOS
-- ✅ Procesar planos SUPLOS
-- ✅ Generar formatos comerciales
-- ✅ Firma automática en documentos
+Genera formato comercial desde Word o texto, registra proceso, cliente, comprador y fecha límite.
+
+### SIDOC
+Procesa correos/planos de SIDOC (Abastyc), programa hora automática 10:00 a.m.
+
+### RIOPAILA & MANUELITA
+Sistemas de descarga y procesamiento automatizado de documentos.
+
+## 🔄 Sistema de Actualización
+
+El sistema verifica automáticamente actualizaciones en GitHub:
+- Verificación al iniciar (después de 5 segundos)
+- Descarga automática de nuevas versiones
+- Respaldos antes de actualizar
+- Aplicación sin intervención manual
+
+## 🏗️ Arquitectura
+
+Este proyecto sigue principios de arquitectura de software profesional:
+
+- ✅ **Separación de responsabilidades**: Cada módulo en su carpeta
+- ✅ **DRY**: Sistema de actualizaciones centralizado
+- ✅ **Escalabilidad**: Fácil agregar nuevas aplicaciones
+- ✅ **Mantenibilidad**: Código organizado y documentado
+- ✅ **UX First**: Splash screen, feedback visual, sistema de ayuda
+
+## 🛠️ Tecnologías
+
+- **Python 3.x**
+- **Tkinter** - Interfaz gráfica
+- **PIL/Pillow** - Procesamiento de imágenes
+- **openpyxl** - Manipulación Excel
+- **python-docx** - Documentos Word
+- **requests** - Comunicación HTTP
+- **PyInstaller** - Generación de ejecutables
+
+## 📄 Licencia
+
+Uso interno - AGROPARTS LTDA
+
+## 👥 Contacto
+
+**Gestión TI - AGROPARTS**
+- Repositorio: https://github.com/comeragroparts-lgtm/matriz
 
 ---
 
-## 🔧 DESARROLLO
-
-### Regenerar Ejecutable
-```bash
-GENERAR EXE.bat
-```
-
-### Requisitos
-- Python 3.x
-- PyInstaller
-- openpyxl
-- python-docx
-- Pillow
-
-### Instalar dependencias
-```bash
-pip install openpyxl python-docx Pillow pyinstaller
-```
-
----
-
-## 📊 DATOS
-
-- **Excel:** 283 hojas procesadas
-- **Ejecutable:** 35 MB
-- **Archivos Python:** 8
-- **Scripts BAT:** 6 (5 útiles + 1 duplicado)
-- **Pantalla de carga:** 60 frames animados
-
----
-
-## 📝 LOGS Y RESPALDOS
-
-### Logs
-Los logs se guardan en `logs/` con timestamp:
-- `interfaz.log` - Log de la interfaz
-- `debug.log` - Log de debug
-
-### Respaldos
-Los respaldos automáticos del Excel se guardan en:
-- `EXIROS/respaldos/` - Con timestamp automático
-
-### Solicitudes
-Las solicitudes Word se generan en:
-- `EXIROS/solicitudes/` - Por número de licitación
-
----
-
-## 🎯 ESTRUCTURA MEJORADA
-
-### Ventajas de la nueva estructura:
-
-✅ **Organización modular**
-- Cada sistema (EXIROS, SIDOC, SUPLOS) en su carpeta
-- Multimedia separada de código
-- Scripts en carpeta dedicada
-
-✅ **Separación de datos**
-- Solicitudes, respaldos y reportes por módulo
-- Logs centralizados
-- Documentación organizada
-
-✅ **Mantenibilidad**
-- Código más fácil de mantener
-- Rutas claras y consistentes
-- Fácil agregar nuevos módulos
-
-✅ **Escalabilidad**
-- Preparado para crecer
-- Módulos independientes
-- Fácil de expandir
-
----
-
-## ⚠️ NOTAS IMPORTANTES
-
-1. **Scripts BAT:**
-   - Solo necesarios para desarrollo
-   - Usar el ejecutable en producción
-   - `ABRIR INTERFAZ.bat` es duplicado de `EXIROS.bat`
-
-2. **Excel:**
-   - Siempre usar "Copia de EXIROS (005).xlsx" en raíz
-   - Respaldos automáticos en EXIROS/respaldos/
-
-3. **Multimedia:**
-   - Nunca modificar archivos en multimedia/
-   - Son recursos del sistema
-
----
-
-## 📞 SOPORTE
-
-Revisar logs en caso de errores:
-- `logs/interfaz.log`
-- `logs/debug.log`
-
-Ver documentación en:
-- `docs/`
-
----
-
-**Versión:** 2.0 (Estructura mejorada)  
-**Última actualización:** 2026-11-25  
-**Estado:** ✅ Completamente funcional
+**Versión:** 1.8.0  
+**Última actualización:** 2024-12-01

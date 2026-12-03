@@ -15,7 +15,8 @@ import tkinter as tk
 from tkinter import messagebox, ttk
 from datetime import datetime
 
-# Importar configuración de GitHub
+# Importar configuración de GitHub desde config/
+sys.path.insert(0, str(Path(__file__).parent.parent / "config"))
 try:
     from github_config import get_token, is_configured
     GITHUB_TOKEN = get_token()

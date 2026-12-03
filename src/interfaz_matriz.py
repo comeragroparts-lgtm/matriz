@@ -15,15 +15,20 @@ try:
 except ImportError:
     actualizador_matriz = None
 
-CARPETA = Path(sys.executable).resolve().parent if getattr(sys, "frozen", False) else Path(__file__).resolve().parent
-if getattr(sys, "frozen", False) and CARPETA.name.lower() == "dist" and (CARPETA.parent / "multimedia").exists():
-    CARPETA = CARPETA.parent
+# Detectar si estamos en src/ o en raíz empaquetada
+if getattr(sys, "frozen", False):
+    # Ejecutable: usar carpeta del .exe
+    CARPETA = Path(sys.executable).resolve().parent
+else:
+    # Desarrollo: estamos en src/, subir un nivel
+    CARPETA = Path(__file__).resolve().parent.parent
+
 EMPAQUETADO = getattr(sys, "frozen", False)
 
 
 def ruta_recurso(relativa: str) -> Path:
-    """Busca un recurso en multimedia/ local, en la carpeta padre o dentro de _MEIPASS."""
-    candidatos = [CARPETA / relativa, CARPETA.parent / relativa]
+    """Busca un recurso en assets/ local o dentro de _MEIPASS."""
+    candidatos = [CARPETA / relativa]
     if getattr(sys, "frozen", False) and hasattr(sys, "_MEIPASS"):
         candidatos.append(Path(sys._MEIPASS) / relativa)
     for ruta in candidatos:
@@ -32,16 +37,16 @@ def ruta_recurso(relativa: str) -> Path:
     return candidatos[0]
 
 
-ICONO_APP = ruta_recurso("multimedia/dddddd.ico")
-LOGO_AGROPARTS = ruta_recurso("multimedia/dddddd.PNG")
+ICONO_APP = ruta_recurso("assets/images/dddddd.ico")
+LOGO_AGROPARTS = ruta_recurso("assets/images/dddddd.PNG")
 
 GENERADORES = [
     {
         "id": "exiros",
-        "script": "app_exiros/interfaz_planos.py",
+        "script": "apps/app_exiros/interfaz_planos.py",
         "titulo": "EXIROS",
         "titulo_pill": "GENERADOR EXIROS",
-        "logo": "multimedia/logo para exiros.jpg",
+        "logo": "assets/logos/logo para exiros.jpg",
         "subtitulo": "Generador de Planos y Solicitudes Exiros",
         "descripcion": (
             "Genera planos de Exiros desde Word (.docx) o texto\n"
@@ -54,15 +59,15 @@ GENERADORES = [
         "onda_clara": "#93C5FD",
         "onda_media": "#3B82F6",
         "onda_oscura": "#1D4ED8",
-        "carpeta_salida": CARPETA / "app_exiros" / "solicitudes",
+        "carpeta_salida": CARPETA / "apps" / "app_exiros" / "solicitudes",
         "texto_carpeta": "Abrir Carpeta Solicitudes",
     },
     {
         "id": "suplos",
-        "script": "app_suplos/interfaz_suplos.py",
+        "script": "apps/app_suplos/interfaz_suplos.py",
         "titulo": "SUPLOS",
         "titulo_pill": "GENERADOR SUPLOS",
-        "logo": "multimedia/logo para suplos.png",
+        "logo": "assets/logos/logo para suplos.png",
         "subtitulo": "Generador de Formato Comercial SUPLOS",
         "descripcion": (
             "Genera planos de SUPLOS desde Word (.docx) o texto\n"
@@ -76,15 +81,15 @@ GENERADORES = [
         "onda_clara": "#A7F3D0",
         "onda_media": "#34D399",
         "onda_oscura": "#059669",
-        "carpeta_salida": CARPETA / "app_suplos" / "formatos",
+        "carpeta_salida": CARPETA / "apps" / "app_suplos" / "formatos",
         "texto_carpeta": "Abrir Carpeta Formatos",
     },
     {
         "id": "sidoc",
-        "script": "app_sidoc/interfaz_sidoc.py",
+        "script": "apps/app_sidoc/interfaz_sidoc.py",
         "titulo": "SIDOC",
         "titulo_pill": "GENERADOR SIDOC",
-        "logo": "multimedia/logo para sidoc.png",
+        "logo": "assets/logos/logo para sidoc.png",
         "subtitulo": "Generador de Formato Comercial SIDOC",
         "descripcion": (
             "Genera correos/planos de SIDOC (Abastyc) desde texto o\n"
@@ -99,16 +104,16 @@ GENERADORES = [
         "onda_clara": "#FED7AA",
         "onda_media": "#FB923C",
         "onda_oscura": "#EA580C",
-        "carpeta_salida": CARPETA / "app_sidoc" / "formatos",
+        "carpeta_salida": CARPETA / "apps" / "app_sidoc" / "formatos",
         "texto_carpeta": "Abrir Carpeta Formatos",
     },
     {
         "id": "riopaila",
-        "script": Path(r"c:\Users\gestion.ti\Desktop\exiros\exiros\app_riopaila\main.py"),
+        "script": CARPETA / "apps" / "app_riopaila" / "main.py",
         "externo": True,
         "titulo": "RIOPAILA",
         "titulo_pill": "GENERADOR RIOPAILA",
-        "logo": "multimedia/logo para riopaila.png",
+        "logo": "assets/logos/logo para riopaila.png",
         "subtitulo": "Generador de Procesos Riopaila",
         "descripcion": (
             "Ejecuta la interfaz independiente de\n"
@@ -128,11 +133,11 @@ GENERADORES = [
     },
     {
         "id": "manuelita",
-        "script": Path(r"c:\Users\gestion.ti\Desktop\exiros\exiros\app_manuelita\interfaz_manuelita_azul_blanco.py"),
+        "script": CARPETA / "apps" / "app_manuelita" / "interfaz_manuelita_azul_blanco.py",
         "externo": True,
         "titulo": "MANUELITA",
         "titulo_pill": "GENERADOR MANUELITA",
-        "logo": "multimedia/logo para manuelita.png",
+        "logo": "assets/logos/logo para manuelita.png",
         "subtitulo": "Extractor Procesos Manuelita",
         "descripcion": (
             "Ejecuta la interfaz independiente de\n"
@@ -1152,7 +1157,7 @@ class InterfazMatriz(tk.Tk):
 
 def main():
     if "--exiros" in sys.argv:
-        exiros_dir = str(CARPETA / "app_exiros")
+        exiros_dir = str(CARPETA / "apps" / "app_exiros")
         if exiros_dir not in sys.path:
             sys.path.insert(0, exiros_dir)
         from interfaz_planos import App

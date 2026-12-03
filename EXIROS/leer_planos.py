@@ -37,12 +37,12 @@ if getattr(sys, "frozen", False) and CARPETA.name.lower() == "dist" and (CARPETA
     CARPETA = CARPETA.parent
 elif not getattr(sys, "frozen", False) and CARPETA.name.upper() == "EXIROS" and (CARPETA.parent / "plantillas").exists():
     CARPETA = CARPETA.parent
-RESPALDOS = CARPETA / "app_exiros" / "respaldos"
-REPORTES = CARPETA / "app_exiros" / "reportes"
+RESPALDOS = CARPETA / "apps" / "app_exiros" / "respaldos"
+REPORTES = CARPETA / "apps" / "app_exiros" / "reportes"
 LOGS = CARPETA / "logs"
-SOLICITUDES = CARPETA / "app_exiros" / "solicitudes"
-PLANTILLA_SOLICITUD = CARPETA / "plantillas" / "Plantilla solicitud.docx"
-CORREOS = CARPETA / "plantillas" / "correos_compradores.json"
+SOLICITUDES = CARPETA / "apps" / "app_exiros" / "solicitudes"
+PLANTILLA_SOLICITUD = CARPETA / "templates" / "Plantilla solicitud.docx"
+CORREOS = CARPETA / "templates" / "correos_compradores.json"
 HOJA = "Control actual Exiros"
 
 log_debug = logging.getLogger("planos")

@@ -67,7 +67,8 @@ CREDENCIALES.md
 credentials.json
 secrets.json
 config_local.json
-github_config.py  # Token de GitHub - NUNCA SUBIR
+config/github_config.py  # Token de GitHub - NUNCA SUBIR (NUEVA UBICACIÓN)
+github_config.py  # Ubicación antigua
 CODIGOS_PROCESOS_EXTRAIDOS.txt
 
 # ==============================================
@@ -109,7 +110,15 @@ respaldos/
 # ==============================================
 # CARPETAS DE SALIDA CON DATOS REALES
 # ==============================================
-# Solicitudes y formatos generados
+# Solicitudes y formatos generados (NUEVA ESTRUCTURA)
+apps/app_exiros/solicitudes/*.docx
+apps/app_exiros/solicitudes/*.xlsx
+apps/app_suplos/formatos/*.docx
+apps/app_sidoc/formatos/*.docx
+apps/app_riopaila/descargas/*
+apps/app_manuelita/descargas/*
+
+# Estructura antigua (mantener para retrocompatibilidad)
 EXIROS/solicitudes/*.docx
 EXIROS/solicitudes/*.xlsx
 SUPLOS/formatos/*.docx
@@ -129,12 +138,14 @@ descargas/*.db
 **/descargas/*.db
 
 # Reportes JSON
+apps/app_exiros/reportes/*.json
 EXIROS/reportes/*.json
 **/reportes/*.json
 
 # ==============================================
 # ACTUALIZACIONES TEMPORALES
 # ==============================================
+updates/
 actualizaciones/
 
 # ==============================================
