@@ -1,13 +1,11 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "fecha": "2024-12-01",
   "modulo": "Interfaz Matriz",
   "cambios": [
-    "🔄 Restaurado sistema de ayuda original (versión 1.0.0)",
-    "♻️ Eliminado sistema de tutorial moderno que causaba problemas",
-    "✅ Sistema de ayuda con indicador 3D y tarjeta flotante clásica",
-    "🐛 Mantenido debug en botón de actualización",
-    "📦 Actualizador funcional (v1.1.0) preservado"
+    "🧪 TEST: Versión de prueba para validar actualización automática",
+    "📌 Agregado número de versión visible en footer",
+    "✅ Si ves 'v1.4.1' en footer inferior derecho, la actualización funcionó"
   ],
   "dependencias": {
     "exiros": "1.0.0",

@@ -792,6 +792,12 @@ class InterfazMatriz(tk.Tk):
     def _construir_footer(self, ancho: int):
         f_alto = 52
         fondo_pil = crear_banner_azul(ancho, f_alto, es_header=False)
+        
+        # Agregar texto de versión
+        draw = ImageDraw.Draw(fondo_pil)
+        f_version = fuente_sistema(9, bold=False)
+        draw.text((ancho - 100, 20), "v1.4.1", font=f_version, fill=(255, 255, 255, 180))
+        
         foto = self._guardar_tk(fondo_pil)
         self.footer_lbl.configure(image=foto)
 
