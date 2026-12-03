@@ -1,12 +1,13 @@
 {
-  "version": "1.5.1",
+  "version": "1.5.2",
   "fecha": "2024-12-03",
   "modulo": "Interfaz Matriz",
   "cambios": [
-    "✅ Sistema de ayuda SIMPLE restaurado (ventana centrada con header azul)",
-    "🗑️ Eliminados indicadores 3D, animaciones y overlays complejos",
-    "📦 Popup simple: título + dots + texto + botones prev/next",
-    "🔄 Actualizador funcional preservado (v1.2.0)"
+    "✅ Sistema de ayuda copiado EXACTAMENTE de EXIROS",
+    "👉 Indicador 3D animado señalando elementos",
+    "🔵 Borde azul resaltando elemento objetivo",
+    "🎯 Botones: ← Anterior | Siguiente → | Finalizar ✔",
+    "📦 Actualizador funcional preservado (v1.2.0)"
   ],
   "dependencias": {
     "exiros": "1.0.0",
