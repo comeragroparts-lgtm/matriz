@@ -1,13 +1,13 @@
 {
-  "version": "1.5.6",
+  "version": "1.5.7",
   "fecha": "2024-12-03",
   "modulo": "Interfaz Matriz",
   "cambios": [
-    "✅ Corregidos TODOS los caracteres extraños (ó, á, í, ñ, •)",
-    "📝 Textos de ayuda con encoding UTF-8 correcto",
-    "📝 Descripciones generadores sin caracteres raros",
-    "🔧 Mensajes de error con tildes correctas",
-    "🎨 Interfaz completamente legible"
+    "⚡ MEGA optimización: app abre instantáneamente",
+    "🧵 Verificación actualizaciones en background (thread)",
+    "⏱️ Timeout reducido 5s → 3s para GitHub",
+    "🚀 Delay inicio verificación: 2s → 5s",
+    "✅ UI nunca se bloquea al verificar actualizaciones"
   ],
   "dependencias": {
     "exiros": "1.0.0",
