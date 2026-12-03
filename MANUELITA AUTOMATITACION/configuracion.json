@@ -1,0 +1,26 @@
+{
+    "api": {
+        "deepseek_key": "sk-04a7866208d94ac190d0b8bf0ea8620e",
+        "url_portal": "https://proveedoresmanuelita.egixia.app/",
+        "usuario": "auditoria.comercial@agroparts.co",
+        "contrasena": "Agroparts2029*"
+    },
+    "extraction": {
+        "descargar_excel": true,
+        "usar_deepseek": true,
+        "limitar_procesos": false,
+        "limite_default": 10,
+        "timeout_segundos": 30
+    },
+    "interface": {
+        "tema": "corporativo",
+        "idioma": "es",
+        "auto_guardar": true,
+        "mostrar_debug": true
+    },
+    "paths": {
+        "descargas": "descargas",
+        "resultados": ".",
+        "logs": "logs"
+    }
+}

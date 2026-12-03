@@ -1,0 +1,79 @@
+{
+  "fecha_ejecucion": "10/26/2026 10:33:55 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261026-103355.xlsx",
+  "hojas_creadas": [
+    "5411416"
+  ],
+  "words_generados": [
+    "5411247.docx",
+    "5411416.docx"
+  ],
+  "imagenes": 2,
+  "total_agregados": 2,
+  "total_omitidos": 1,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5411416",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/26/2026",
+        "Fecha solicitud": "10/26/2026",
+        "No. de Licitacion": 5411416,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/30/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/06/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "LIMA ROTATIVA - SB-5DC",
+        "P": "72123816 - LIMA ROTATIVA; TIPO: ROTATIVA; DIAMETRO DE CORTE: 1/2 IN; LONGITUD DE CO RTE: 1 IN; DIAMETRO DEL VASTAGO: 1/4 IN; LONGITUD DE VASTAGO: 7/8 IN; FABRICANTE 1: UNITOOL; N-PARTE 1: SB-5DC",
+        "MATERIAL": 72123816,
+        "BRAND": "UNITOOL",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5411416",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/26/2026",
+        "Fecha solicitud": "10/26/2026",
+        "No. de Licitacion": 5411416,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/30/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/27/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "LIMA ROTATIVA - SB-6DC",
+        "P": "72123817 - LIMA ROTATIVA; TIPO: ROTATIVA; DIAMETRO DE CORTE: 5/8 IN; LONGITUD DE CO RTE: 1 IN; DIAMETRO DEL VASTAGO: 1/4 IN; LONGITUD DE VASTAGO: 2-3/4 IN; FABRICANTE 1: UNITOOL; N-PARTE 1: SB-6DC",
+        "MATERIAL": 72123817,
+        "BRAND": "UNITOOL",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5411247,
+      "item": 1,
+      "descripcion": "REFLECTOR LED 100W SILVANIA JETA 100W DL",
+      "motivo": "Ya existe la hoja '5411247'"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "fecha_ejecucion": "10/13/2026 10:24:30 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261013-102430.xlsx",
+  "hojas_creadas": [
+    "5404284"
+  ],
+  "words_generados": [
+    "5404284.docx"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 7,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5404284",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404284,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "PRODUCTOS QUIMICOS PARA ANALISIS Y USO GENERAL",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/12/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "REFERENCE": "GULF ORGANIC COOLANT",
+        "DESCRIPTION SHORT": "REFRIGERANTE GULF",
+        "P": "74040097 - PRODUCTO QUIMICO DE USO GENERAL; COMPONENTE: MONO-ETILENGLICOL; PRESENTA CIÓN: BOTE DE 1 GALON; APLICACIÓN: REFRIGERANTE Y ANTIOXIDANTE DE MOTORE S; DENSIDAD A 20ºC: 1,12 GR/ML; PH, 33% AGUA DESTILADA: 8,3; TEMPERATURA DE CONGELACION 35%: -18ºC; RESERVA DE ALCALINIDAD, ML. HCL 0,1 N, MINIM O: 20; FABRICANTE 1: GULF OIL; N-PARTE 1: ASTM D 4985; MODELO 1: GULF ORGANIC COOLANT",
+        "MATERIAL": 74040097,
+        "BRAND": "GULF OIL",
+        "QUANTITY": 3,
+        "Unit of measure": "GLL - US Gallon"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 1,
+      "descripcion": "METRIC TAP/DIE SET, RAW STEEL, 41 PIECES",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 2,
+      "descripcion": "BIT ALLEN 6 MM SLOKY 0-TPK-B03-H060-50-X",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 3,
+      "descripcion": "DESTORNILLADOR PALA 3/8\"X10\"",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 4,
+      "descripcion": "JUEGO COPAS 4MM-13MM 18 PZS STANLEY",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 5,
+      "descripcion": "JUEGO LLAVES MIXTAS MM",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5404241,
+      "item": 1,
+      "descripcion": "GASKET V/V ADMI AIRE DENAIR 1507005088",
+      "motivo": "Ya existe la hoja '5404241'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5404241,
+      "item": 2,
+      "descripcion": "GASKET;COMP TORNI;DENAIR 1507005116",
+      "motivo": "Ya existe la hoja '5404241'"
+    }
+  ]
+}

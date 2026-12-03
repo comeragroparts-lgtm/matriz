@@ -1,0 +1,202 @@
+{
+  "fecha_ejecucion": "10/14/2026 11:10:43 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261014-111043.xlsx",
+  "hojas_creadas": [
+    "5405550"
+  ],
+  "words_generados": [
+    "5405550.docx"
+  ],
+  "imagenes": 0,
+  "total_agregados": 3,
+  "total_omitidos": 15,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 4",
+      "hoja": "5405550",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405550,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "CHAPAS Y PLACAS",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/06/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "LAMINA GALV CAL.16 DE 1 X 2 MTS",
+        "P": "58002319 - CHAPA LISA DE METAL NO FERROSO; MATERIAL: ACERO GALVANIZADO; ANCHO: 1 M LONGITUD: 2 M",
+        "MATERIAL": 58002319,
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "hoja": "5405550",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405550,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "CHAPAS Y PLACAS",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/06/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "LAMINA GALV CAL.14 DE 1.22 X 2.44",
+        "P": "58002321 - CHAPA LISA DE METAL NO FERROSO; LAMINA GALV CAL.14 DE 1.22 X 2.44",
+        "MATERIAL": 58002321,
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "hoja": "5405550",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405550,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "CHAPAS Y PLACAS",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/06/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "LAMINA GALV CAL.14 DE 1.22 X 2.44",
+        "P": "58002321 - CHAPA LISA DE METAL NO FERROSO; LAMINA GALV CAL.14 DE 1.22 X 2.44",
+        "MATERIAL": 58002321,
+        "QUANTITY": 12,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405365,
+      "item": 1,
+      "descripcion": "TIMING BELT 460XL-025”",
+      "motivo": "Ya existe la hoja '5405365'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405365,
+      "item": 2,
+      "descripcion": "TIMING BELT 460XL-025”",
+      "motivo": "Ya existe la hoja '5405365'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405365,
+      "item": 3,
+      "descripcion": "WASHER, MORI SEIKI CL-25, Y72010A",
+      "motivo": "Ya existe la hoja '5405365'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405365,
+      "item": 4,
+      "descripcion": "WASHER, MORI SEIKI CL-25, Y72010A",
+      "motivo": "Ya existe la hoja '5405365'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5405552,
+      "item": 1,
+      "descripcion": "REFLECTOR LED 100W SILVANIA JETA 100W DL",
+      "motivo": "Ya existe la hoja '5405552'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 1,
+      "descripcion": "TOR BRISTOL PUNTA CONICA M10X30 45H",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 2,
+      "descripcion": "TOR BRISTOL PUNTA CONICA M10X30 45H",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 3,
+      "descripcion": "PASADOR CILINDRICO ROSC INT TIPO A 12X70",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 4,
+      "descripcion": "PASADOR CILINDRICO ROSC INT TIPO A 12X70",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 5,
+      "descripcion": "TORNILLO BRISTOL NF 1/4\" X 1/2\"",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 6,
+      "descripcion": "TORNILLO M6 X 10 ALPHA METALL DIN 7991",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 7,
+      "descripcion": "TORNILLO PRISIONERO M6X16 BURILA.F-ETNA.",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 8,
+      "descripcion": "PASADOR CILIN ROSC INT TIPOA 20X100[08A]",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 9,
+      "descripcion": "TOR HEX PUNTA REBAJADA M24X3X80 A2",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 10,
+      "descripcion": "TORNILLO BRISTOL M16X180MM",
+      "motivo": "Ya existe la hoja '5405560'"
+    }
+  ]
+}

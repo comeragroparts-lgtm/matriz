@@ -1,0 +1,93 @@
+{
+  "fecha_ejecucion": "11/11/2026 09:21:29 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261111-092129.xlsx",
+  "hojas_creadas": [
+    "5419613"
+  ],
+  "words_generados": [
+    "5419613.docx"
+  ],
+  "imagenes": 1,
+  "total_agregados": 3,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5419613",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/11/2026",
+        "Fecha solicitud": "11/11/2026",
+        "No. de Licitacion": 5419613,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ACCESORIOS CONDUIT P/CABLES",
+        "Fecha de cierre": "11/17/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/27/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "REDUCCION BUJE CONDUIT 3/4 X 1/2",
+        "P": "40027640 - CONEXIÓN U OTRO ACCESORIO PARA CAÑERÍA ELÉCTRICA; COMPONENTE: REDUCCION BUJE; TALLA/MEDIDA: 3/4 \" A 1/2 \"; MATERIAL: ACERO; CONDUIT",
+        "MATERIAL": 40027640,
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5419613",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/11/2026",
+        "Fecha solicitud": "11/11/2026",
+        "No. de Licitacion": 5419613,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ACCESORIOS CONDUIT P/CABLES",
+        "Fecha de cierre": "11/17/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/13/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "REDUCCION BUJE CONDUIT 1 A 3/4\"",
+        "P": "40027642 - CONEXIÓN U OTRO ACCESORIO PARA CAÑERÍA ELÉCTRICA; COMPONENTE: REDUCCION BUJE; TALLA/MEDIDA: 1 \" A 3/4 \"; MATERIAL: ACERO; CONDUIT",
+        "MATERIAL": 40027642,
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5419613",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "11/11/2026",
+        "Fecha solicitud": "11/11/2026",
+        "No. de Licitacion": 5419613,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ACCESORIOS CONDUIT P/CABLES",
+        "Fecha de cierre": "11/17/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/13/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "REDUCCION BUJE CONDUIT 1 A 3/4\"",
+        "P": "40027642 - CONEXIÓN U OTRO ACCESORIO PARA CAÑERÍA ELÉCTRICA; COMPONENTE: REDUCCION BUJE; TALLA/MEDIDA: 1 \" A 3/4 \"; MATERIAL: ACERO; CONDUIT",
+        "MATERIAL": 40027642,
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

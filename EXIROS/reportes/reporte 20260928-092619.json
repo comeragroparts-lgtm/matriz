@@ -1,0 +1,69 @@
+{
+  "fecha_ejecucion": "09/28/2026 09:26:19 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260928-092619.xlsx",
+  "hojas_creadas": [
+    "5396982"
+  ],
+  "words_generados": [],
+  "total_agregados": 2,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5396982",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5396982,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "BOMBAS",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/04/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "BOMBA GRUNDFOS MTH 8-8/2 A-W-A-AQQV",
+        "P": "42014676 - BOMBA A TURBINA (CENTRIFUGA); PRESION MAXIMA DE TRABAJO: 10 BAR; CAUDAL: 133 L/MIN; VELOCIDAD NOMINAL: 2855 RPM; TIPO DE MONTAJE: VERTICAL; DIAM ETRO DE SALIDA: 3/4 IN; FLUIDOS: ACEITE - AGUA; B Bomba centrífuga multietapa, inmersible, autocebante para instalación vertical en tanques, etc.La bomba tiene las siguientes características:Longitud de instalación según DIN 5440. Impulsores, cámaras intermedias y estrias los ejes están hechos de acero inoxidable.Sello mecánico del eje según la EN 12756.La bomba está acoplada estrechamente a un motor trifásico. Marca Grundfos, Referencia MTH 8-8/2 A-W-A-AQQV; FABRICANTE 1: GRUNDFOS; N-PARTE 1: MTH 8-8/2 A-W-A-AQQV",
+        "MATERIAL": 42014676,
+        "BRAND": "GRUNDFOS",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5396982",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5396982,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "BOMBAS",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/04/2027",
+        "Comprador": "Marianita GIRALDO",
+        "REFERENCE": "LPH6SA-VTC3-XXX",
+        "DESCRIPTION SHORT": "BOMBA PULSATRON SERIE E+ LPH6SA-VTC3-XXX",
+        "P": "42010657 - BOMBA A DIAFRAGMA; DIAMETRO DE ASPIRACION: 1/2 IN; PRESION MAXIMA DE TRA BAJO: 100 PSI; CAUDAL NOMINAL: 120 GAL/D; TIPO DE FUNCIONAMIENTO: PISTON FLUIDOS: VARIOS; FABRICANTE 1: PULSAFEEDER; N-PARTE 1: LPH6SA-VTC3-XXX; MODELO 1: LPH6SA-VTC3-XXX",
+        "MATERIAL": 42010657,
+        "BRAND": "PULSAFEEDER",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

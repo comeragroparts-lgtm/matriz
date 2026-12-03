@@ -1,0 +1,24 @@
+INSTRUCCIONES PARA EJECUTAR LA AUTOMATIZACIÓN:
+
+1. INSTALAR DEPENDENCIAS:
+   pip install -r requirements.txt
+
+2. INSTALAR CHROME DRIVER:
+   - Descargar ChromeDriver desde: https://chromedriver.chromium.org/
+   - Asegurarse de que la versión coincida con tu navegador Chrome
+   - Colocar chromedriver.exe en el PATH o en la misma carpeta
+
+3. EJECUTAR EL SCRIPT:
+   python login_automation.py
+
+4. QUÉ HACE EL SCRIPT:
+   - Navega a la URL especificada
+   - Busca y hace clic en el enlace "Volver al Login"
+   - Llena automáticamente las credenciales
+   - Envía el formulario de login
+   - Mantiene el navegador abierto por 30 segundos para verificación
+
+5. NOTAS:
+   - Asegúrate de tener Google Chrome instalado
+   - El script esperará a que los elementos estén disponibles antes de interactuar
+   - Si algún elemento no se encuentra, mostrará información de depuración

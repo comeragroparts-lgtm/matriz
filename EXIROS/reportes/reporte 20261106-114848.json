@@ -1,0 +1,133 @@
+{
+  "fecha_ejecucion": "11/06/2026 11:48:48 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261106-114848.xlsx",
+  "hojas_creadas": [
+    "5417539"
+  ],
+  "words_generados": [
+    "5417823.docx",
+    "5417477.docx",
+    "5417539.docx"
+  ],
+  "imagenes": 3,
+  "total_agregados": 3,
+  "total_omitidos": 5,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5417539",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/06/2026",
+        "Fecha solicitud": "11/06/2026",
+        "No. de Licitacion": 5417539,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "CONECTORES ELECTRICOS YREPUESTOS",
+        "Fecha de cierre": "11/12/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "05/10/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "CABLE CON CONECTOR DYNAPAR 1400635 0010",
+        "P": "78683633 - CONECTOR PARA CABLE; NUMERO DE CONTACTOS: 8; TENSION ELECTRICA: 24 VDC CONECTOR DE CABLE PARA ENCODER DYNAPAR MS HEMBRA CONECTOR DE 10 PINES 8 CABLES CABLE DE 10 PIES DE LONGITUD SIN CONECTOR EN EL LADO DEL ENCODER CON CABLES SUELTOS CALIBRE DE CABLE 22 AWG Y 24 AWG; FABRICANTE 1: DYNAPAR; N-PARTE 1: 1400635-0010",
+        "MATERIAL": 78683633,
+        "BRAND": "DYNAPAR",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5417539",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/06/2026",
+        "Fecha solicitud": "11/06/2026",
+        "No. de Licitacion": 5417539,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "CONECTORES ELECTRICOS YREPUESTOS",
+        "Fecha de cierre": "11/12/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "05/10/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "CONECTOR ETHERNET PANDUIT CJS6X88TGY",
+        "P": "71737615 - CONECTOR PARA CABLE; NUMERO DE CONTACTOS: 8; TIPO: CAT6 COMPLIANT DATA N ETWORKS; Category 6A, RJ45, 10 Gb/s, 8-position, 8-wire universal shielded black module with integral shield.; FABRICANTE 1: PANDUIT; N-PARTE 1: CJS6X88TGY",
+        "MATERIAL": 71737615,
+        "BRAND": "PANDUIT",
+        "QUANTITY": 6,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5417539",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "11/06/2026",
+        "Fecha solicitud": "11/06/2026",
+        "No. de Licitacion": 5417539,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "CONECTORES ELECTRICOS YREPUESTOS",
+        "Fecha de cierre": "11/12/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "05/10/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "CONECTOR ETHERNET PANDUIT CJS6X88TGY",
+        "P": "71737615 - CONECTOR PARA CABLE; NUMERO DE CONTACTOS: 8; TIPO: CAT6 COMPLIANT DATA N ETWORKS; Category 6A, RJ45, 10 Gb/s, 8-position, 8-wire universal shielded black module with integral shield.; FABRICANTE 1: PANDUIT; N-PARTE 1: CJS6X88TGY",
+        "MATERIAL": 71737615,
+        "BRAND": "PANDUIT",
+        "QUANTITY": 38,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5417823,
+      "item": 1,
+      "descripcion": "UNIDAD COMPRESORA SAMSUNG DS4GJ5080FVA",
+      "motivo": "Ya existe la hoja '5417823'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5417823,
+      "item": 2,
+      "descripcion": "UNIDAD COMPRESORA SAMSUNG DS4GJ5080FVA",
+      "motivo": "Ya existe la hoja '5417823'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5417477,
+      "item": 1,
+      "descripcion": "CUCHILLA PLANA 235 X127.5X35MM",
+      "motivo": "Ya existe la hoja '5417477'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5417477,
+      "item": 2,
+      "descripcion": "SUJETADOR MECANO 2\"",
+      "motivo": "Ya existe la hoja '5417477'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5417477,
+      "item": 3,
+      "descripcion": "CUCHILLO DE CORTE POS.1007 NR350",
+      "motivo": "Ya existe la hoja '5417477'"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "fecha_ejecucion": "11/04/2026 09:32:55 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "error: el Excel estaba abierto, no se guardó nada",
+  "respaldo": null,
+  "hojas_creadas": [
+    "5416304"
+  ],
+  "words_generados": [
+    "5416233.docx",
+    "5416304.docx",
+    "5416304.docx"
+  ],
+  "imagenes": 3,
+  "total_agregados": 4,
+  "total_omitidos": 5,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5416304",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/04/2026",
+        "Fecha solicitud": "11/04/2026",
+        "No. de Licitacion": 5416304,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "COMPONENTES DE SISTEMASDE LUBRICACION",
+        "Fecha de cierre": "11/10/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/14/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "MANGA SHOWA PB4",
+        "P": "45090879 - ELEMENTO Y REPUESTO PARA SISTEMA DE LUBRICACION; COMPONENTE: MANGA DE CO MPRESION; FABRICANTE 1: SHOWA; N-PARTE 1: PB4",
+        "MATERIAL": 45090879,
+        "BRAND": "SHOWA",
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5416304",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/04/2026",
+        "Fecha solicitud": "11/04/2026",
+        "No. de Licitacion": 5416304,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "COMPONENTES DE SISTEMASDE LUBRICACION",
+        "Fecha de cierre": "11/10/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/14/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "MANGUERA SHOWA, 4MM",
+        "P": "45062593 - ELEMENTO Y REPUESTO PARA SISTEMA DE LUBRICACION; COMPONENTE: MANGUERA; M ODELO: SHOWA NYLON-4; DIAMETRO 4MM; FABRICANTE 1: SHOWA CORPORATION; N-PARTE 1: SHOWA NYLON-4",
+        "MATERIAL": 45062593,
+        "BRAND": "SHOWA CORPORATION",
+        "QUANTITY": 40,
+        "Unit of measure": "FT - Foot"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5416304",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "11/04/2026",
+        "Fecha solicitud": "11/04/2026",
+        "No. de Licitacion": 5416304,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "COMPONENTES DE SISTEMASDE LUBRICACION",
+        "Fecha de cierre": "11/10/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "07/05/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "MANGUERA SHOWA, 4MM",
+        "P": "45062593 - ELEMENTO Y REPUESTO PARA SISTEMA DE LUBRICACION; COMPONENTE: MANGUERA; M ODELO: SHOWA NYLON-4; DIAMETRO 4MM; FABRICANTE 1: SHOWA CORPORATION; N-PARTE 1: SHOWA NYLON-4",
+        "MATERIAL": 45062593,
+        "BRAND": "SHOWA CORPORATION",
+        "QUANTITY": 20,
+        "Unit of measure": "FT - Foot"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5416304",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "11/04/2026",
+        "Fecha solicitud": "11/04/2026",
+        "No. de Licitacion": 5416304,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "COMPONENTES DE SISTEMASDE LUBRICACION",
+        "Fecha de cierre": "11/10/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "03/03/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "MANGUERA SHOWA, 4MM",
+        "P": "45062593 - ELEMENTO Y REPUESTO PARA SISTEMA DE LUBRICACION; COMPONENTE: MANGUERA; M ODELO: SHOWA NYLON-4; DIAMETRO 4MM; FABRICANTE 1: SHOWA CORPORATION; N-PARTE 1: SHOWA NYLON-4",
+        "MATERIAL": 45062593,
+        "BRAND": "SHOWA CORPORATION",
+        "QUANTITY": 100,
+        "Unit of measure": "FT - Foot"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5416233,
+      "item": 1,
+      "descripcion": "FILTRO AIRE TEREX 5501661140",
+      "motivo": "Ya existe la hoja '5416233'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5416304,
+      "item": 1,
+      "descripcion": "MANGA SHOWA PB4",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5416304,
+      "item": 2,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5416304,
+      "item": 3,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5416304,
+      "item": 4,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    }
+  ]
+}

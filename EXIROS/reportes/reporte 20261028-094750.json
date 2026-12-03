@@ -1,0 +1,124 @@
+{
+  "fecha_ejecucion": "10/28/2026 09:47:50 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261028-094750.xlsx",
+  "hojas_creadas": [
+    "5412757"
+  ],
+  "words_generados": [
+    "5413027.docx",
+    "5412656.docx",
+    "5413026.docx",
+    "5413018.docx",
+    "5412757.docx"
+  ],
+  "imagenes": 5,
+  "total_agregados": 1,
+  "total_omitidos": 10,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5412757",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/28/2026",
+        "Fecha solicitud": "10/28/2026",
+        "No. de Licitacion": 5412757,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "11/03/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/29/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "GRA-200325 ACOPLE",
+        "P": "71677200 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: ACOPLE; FABRICANTE 1: GRACO; N-PARTE 1: 200325",
+        "MATERIAL": 71677200,
+        "BRAND": "GRACO",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 1,
+      "descripcion": "TOR HEX PUNTA REBAJADA M24X3X80 A2",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 2,
+      "descripcion": "TUERCA EXAG.AUTOBLOQUEANTE M30 DIM 985 8",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 3,
+      "descripcion": "TOR BRISTOL CAB CILINDRICA M16X130 8,8",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 4,
+      "descripcion": "KIT INSERTO ROSC MCMASTER-CARR 91732A961",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 5,
+      "descripcion": "TUERCA EXAG.AUTOBLOQUEANTE M20 DIN 985 8",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 6,
+      "descripcion": "TOR BRISTOL CAB CILINDRICA M16X130 8,8",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5412656,
+      "item": 1,
+      "descripcion": "QUEMADOR PILOTO AST-40",
+      "motivo": "Ya existe la hoja '5412656'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413026,
+      "item": 1,
+      "descripcion": "MOTOR TOOL DW-887 DEWALT",
+      "motivo": "Ya existe la hoja '5413026'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413026,
+      "item": 2,
+      "descripcion": "BROCHA CERDA VULCANIZADA 4\"",
+      "motivo": "Ya existe la hoja '5413026'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5413018,
+      "item": 1,
+      "descripcion": "TALONARIO ANALISIS PREVIO DE RIESGOS",
+      "motivo": "Ya existe la hoja '5413018'"
+    }
+  ]
+}

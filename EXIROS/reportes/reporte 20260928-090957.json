@@ -1,0 +1,149 @@
+{
+  "fecha_ejecucion": "09/28/2026 09:09:57 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260928-090957.xlsx",
+  "hojas_creadas": [
+    "5397181"
+  ],
+  "words_generados": [
+    "5397181.docx"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 14,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5397181",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5397181,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "REPUESTOS ELECTRICOS P/EQUIPOS MOVILES",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "10/15/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "60BO 2400",
+        "DESCRIPTION SHORT": "CORNETA PARA CARRO 24 VDC",
+        "P": "71645486 - REPUESTO ELECTRICO PARA AUTOMOTOR; COMPONENTE: CORNETA 24 VDC; MODELO AU TOMOTOR: VARIOS; CORNETA DOBLE TIPO CARACOL; 410 HZ TONO BAJO - 510 HZ T ONO ALTO; NIVEL SONORO A 2 MTS: 105-118 DB (A); FABRICANTE 1: SEGER; MODELO 1: 60BO 2400",
+        "MATERIAL": 71645486,
+        "BRAND": "SEGER",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 1,
+      "descripcion": "BOCALLAVE HEX. ENC. 1\" 22X90MM",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 2,
+      "descripcion": "MACHETE PULIDO CON CACHA",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 3,
+      "descripcion": "BIT ALLEN 6 MM SLOKY 0-TPK-B03-H060-50-X",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 4,
+      "descripcion": "CABEZAL P/ROSC.DE 1\"NPT RIDGID 12R(37400",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 5,
+      "descripcion": "PISTOLA_P/PINTAR_SPRAYED",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5397007,
+      "item": 1,
+      "descripcion": "CINTA TEFLON",
+      "motivo": "Ya existe la hoja '5397007'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5397157,
+      "item": 1,
+      "descripcion": "ELECTRODO;ARCAIR;1/4 X 12",
+      "motivo": "Ya existe la hoja '5397157'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5397156,
+      "item": 1,
+      "descripcion": "RUEDA CON SOPORTE REF.4PU45A",
+      "motivo": "Ya existe la hoja '5397156'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5397156,
+      "item": 2,
+      "descripcion": "ATOMIZADOR DE 500 ML,DE PLASTICO",
+      "motivo": "Ya existe la hoja '5397156'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5396925,
+      "item": 1,
+      "descripcion": "TORNILLO SOCKET M16X30 MM",
+      "motivo": "Ya existe la hoja '5396925'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5396925,
+      "item": 2,
+      "descripcion": "KIT REP. INSERTOS HELICOIL M12X1.5X1.5D",
+      "motivo": "Ya existe la hoja '5396925'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5396925,
+      "item": 3,
+      "descripcion": "TORNILLO BRISTOL 7/16\" X 2-1/2\"",
+      "motivo": "Ya existe la hoja '5396925'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5396925,
+      "item": 4,
+      "descripcion": "TORNILLO CAB. AVELLANADA M10X 20 MM",
+      "motivo": "Ya existe la hoja '5396925'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5396925,
+      "item": 5,
+      "descripcion": "TORNILLO HEX.NC 5/8\"X3-1/2\" ROS.CORRIDA",
+      "motivo": "Ya existe la hoja '5396925'"
+    }
+  ]
+}

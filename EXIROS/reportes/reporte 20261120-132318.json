@@ -1,0 +1,67 @@
+{
+  "fecha_ejecucion": "11/20/2026 01:23:18 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261120-132318.xlsx",
+  "hojas_creadas": [
+    "5424377"
+  ],
+  "words_generados": [],
+  "words_procesados": [
+    "5424377.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 0,
+  "total_agregados": 2,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5424377",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424377,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "BOMBAS",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "03/31/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "EJE BOMBA NOWA 10040 D-45",
+        "P": "REPUESTO PARA BOMBA; EJE BOMBA NOWA 10040 D-45",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5424377",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424377,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "BOMBAS",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "03/30/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "O-RING PRP158 Ø120.32X2.62 EOV 8-200",
+        "P": "Repuesto para bomba; COMPONENTE: JUNTA TORICA; MODELO DE BOMBA: EOV 8-200 SG LB4B; Marca 1: TURO; N-parte 1: 000120060",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

@@ -1,0 +1,89 @@
+{
+  "fecha_ejecucion": "09/28/2026 08:53:13 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260928-085313.xlsx",
+  "hojas_creadas": [
+    "5397157"
+  ],
+  "words_generados": [
+    "5397157.docx"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 6,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5397157",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5397157,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "MATERIALES DE APORTE PARA SOLDADURA",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/23/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "ELECTRODO;ARCAIR;1/4 X 12",
+        "P": "72050411 - ELECTRODO PARA CORTAR Y CHAFLANAR; TIPO: GRAFITO COBREADO; DIAMETRO: 6.4 MM; MEDIDA 1/4\" X 12\" (6X300 MM); NOMENCLATURA DE CARBON COBRIZADO, DC COPPERCLAD ELECTRODES. OTRAS MARCAS APROBADAS: INFRA CODIGO 5000 MODELO AWA CP25012.; Otras Marcas: WELD500 CP1412; FABRICANTE 1: ESAB; N-PARTE 1: CARBON ARCAIR 1/4 X 12\"; FABRICANTE 2: CUTSKILL - ARCAIR; N-PARTE 2: CUT-22-043-003; FABRICANTE 3: BEST WELDS; N-PARTE 3: 22-043-003X",
+        "MATERIAL": 72050411,
+        "BRAND": "ESAB",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 1,
+      "descripcion": "BOCALLAVE HEX. ENC. 1\" 22X90MM",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 2,
+      "descripcion": "MACHETE PULIDO CON CACHA",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 3,
+      "descripcion": "BIT ALLEN 6 MM SLOKY 0-TPK-B03-H060-50-X",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 4,
+      "descripcion": "CABEZAL P/ROSC.DE 1\"NPT RIDGID 12R(37400",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 5,
+      "descripcion": "PISTOLA_P/PINTAR_SPRAYED",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5397007,
+      "item": 1,
+      "descripcion": "CINTA TEFLON",
+      "motivo": "Ya existe la hoja '5397007'"
+    }
+  ]
+}

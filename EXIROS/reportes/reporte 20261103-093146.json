@@ -1,0 +1,145 @@
+{
+  "fecha_ejecucion": "11/03/2026 09:31:46 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7",
+    "Texto pegado 8",
+    "Texto pegado 9"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261103-093146.xlsx",
+  "hojas_creadas": [
+    "5415016"
+  ],
+  "words_generados": [
+    "5414969.docx",
+    "5414851.docx",
+    "5414997.docx",
+    "5414853.docx",
+    "5414855.docx",
+    "5415015.docx",
+    "5415014.docx",
+    "5414999.docx",
+    "5415016.docx"
+  ],
+  "imagenes": 9,
+  "total_agregados": 1,
+  "total_omitidos": 12,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 9",
+      "hoja": "5415016",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/03/2026",
+        "Fecha solicitud": "11/02/2026",
+        "No. de Licitacion": 5415016,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "CONEXIONES PARA TUBERIA",
+        "Fecha de cierre": "11/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "UNION PVC DE 1/2\"",
+        "P": "72119351 - Union; TIPO: SOLDABLE; DIAMETRO NOMINAL: 1/2 \"; DIAMETRO EXTERIOR TUBO \"A\": 1/2 \"; DIAMETRO EXTERIOR TUBO B: 1/2 \"; DIAMETRO NOMINAL ROSCA: 1/2 \"; TIPO DE ROSCA: N/A; PRESION MAXIMA DE TRABAJO: 150 psi; MATERIAL: PVC; DIMENSIONES S/NORMA: ANSI; SCHEDULE/CEDULA: N/ A",
+        "MATERIAL": 72119351,
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414969,
+      "item": 1,
+      "descripcion": "FLEXOMETRO DE 8 MTS",
+      "motivo": "Ya existe la hoja '5414969'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414969,
+      "item": 2,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5414969'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414969,
+      "item": 3,
+      "descripcion": "NIVEL 12\"",
+      "motivo": "Ya existe la hoja '5414969'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414851,
+      "item": 1,
+      "descripcion": "STICKER SUSTANCIAS QUIM.PELIGROSAS 12X15",
+      "motivo": "Ya existe la hoja '5414851'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5414997,
+      "item": 1,
+      "descripcion": "CINTA AISLANTE 3M COLOR AMARILLO",
+      "motivo": "Ya existe la hoja '5414997'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5414997,
+      "item": 2,
+      "descripcion": "CINTA AISLANTE 3M COLOR VERDE",
+      "motivo": "Ya existe la hoja '5414997'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5414853,
+      "item": 1,
+      "descripcion": "KIT ELECTROIMAN 600LB YALE 0010960",
+      "motivo": "Ya existe la hoja '5414853'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5414855,
+      "item": 1,
+      "descripcion": "JUEGO COPAS 1/2\" STANLEY 86-737 25 PZS",
+      "motivo": "Ya existe la hoja '5414855'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5415015,
+      "item": 1,
+      "descripcion": "TUBO SOPORTE PARA BOQUILLA METALIZACION",
+      "motivo": "Ya existe la hoja '5415015'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5415014,
+      "item": 1,
+      "descripcion": "TORNILLO HEX. M8X40MM G8",
+      "motivo": "Ya existe la hoja '5415014'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5415014,
+      "item": 2,
+      "descripcion": "TOR HEX PUNTA REBAJADA M24X3X110 8.8",
+      "motivo": "Ya existe la hoja '5415014'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5414999,
+      "item": 1,
+      "descripcion": "LIJA AGUA 320",
+      "motivo": "Ya existe la hoja '5414999'"
+    }
+  ]
+}

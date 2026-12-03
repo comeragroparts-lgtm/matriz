@@ -1,0 +1,22 @@
+{
+  "fecha_ejecucion": "09/24/2026 10:35:38 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "PLANO.docx"
+  ],
+  "estado": "sin cambios",
+  "respaldo": null,
+  "hojas_creadas": [],
+  "total_agregados": 0,
+  "total_omitidos": 1,
+  "agregados": [],
+  "omitidos": [
+    {
+      "archivo_word": "PLANO.docx",
+      "licitacion": 5394656,
+      "item": 1,
+      "descripcion": "CARETA FOTOSENSIBLE SWARM A-20",
+      "motivo": "Ya existe la hoja '5394656'"
+    }
+  ]
+}

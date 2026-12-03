@@ -1,0 +1,46 @@
+{
+  "fecha_ejecucion": "11/11/2026 10:09:40 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261111-100940.xlsx",
+  "hojas_creadas": [
+    "5419612"
+  ],
+  "words_generados": [
+    "5419612.docx"
+  ],
+  "imagenes": 1,
+  "total_agregados": 1,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5419612",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/11/2026",
+        "Fecha solicitud": "11/11/2026",
+        "No. de Licitacion": 5419612,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "COMPONENTES ELETRICOS-ELECTRONICOS VARIOS",
+        "Fecha de cierre": "11/17/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "04/04/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "EXTENSION ELECTRICA USO RUDO 10 M 3XC16",
+        "P": "40080833 - ACCESORIOS PARA INSTALACIONES ELÉCTRICAS RESIDENCIALES; TIPO DE ACCESORI O: EXTENSION ELECTRICA; CARACTERISTICAS: USO RUDO DE 1 A 3 TOMAS POLARIZ ADA; APLICACIÓN: ALIMENTACION ELECT PROVISIONAL; CABLE SJT, 10 METROS DE LONGITUD, 3 CONDUCTORES CALIBRE 16, TENSION 127 V, 13 AMPS, 60 HZ,; Otras Marcas: VARIAS; FABRICANTE 1: TRUPER; FABRICANTE 2: ARGOS; FABRICANTE 3: SURTEK",
+        "MATERIAL": 40080833,
+        "BRAND": "TRUPER",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

@@ -1,0 +1,281 @@
+{
+  "fecha_ejecucion": "10/26/2026 10:06:59 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7",
+    "Texto pegado 8",
+    "Texto pegado 9",
+    "Texto pegado 10",
+    "Texto pegado 11"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261026-100659.xlsx",
+  "hojas_creadas": [
+    "5411415"
+  ],
+  "words_generados": [
+    "5411250.docx",
+    "5411248.docx",
+    "5411438.docx",
+    "5411176.docx",
+    "5411246.docx",
+    "5411177.docx",
+    "5411431.docx",
+    "5411434.docx",
+    "5411436.docx",
+    "5411251.docx",
+    "5411415.docx"
+  ],
+  "imagenes": 22,
+  "total_agregados": 6,
+  "total_omitidos": 14,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 11",
+      "hoja": "5411415",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/26/2026",
+        "Fecha solicitud": "10/26/2026",
+        "No. de Licitacion": 5411415,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/30/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/13/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "INSERTO HELICOIDAL DE BLOQUEO M12X1.75",
+        "P": "74051776 - INSERTO DE ROSCA; TIPO DE ROSCA: M12X1,75; LONGITUD: 30 MM; NORMA DE MAT ERIAL: DIN 8140, SAE MA3329-264; Inserto helicoidal de bloqueo de tornillo de acero inoxidable 18-8; FABRICANTE 1: MCMASTER-CARR; N-PARTE 1: 90296A366",
+        "MATERIAL": 74051776,
+        "BRAND": "MCMASTER-CARR",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 11",
+      "hoja": "5411415",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/26/2026",
+        "Fecha solicitud": "10/26/2026",
+        "No. de Licitacion": 5411415,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/30/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/19/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "ARANDELA PRESION AC 3/16\"",
+        "P": "49041659 - ARANDELA; TIPO: PRESION RELATIVA; DIAMETRO INTERNO: 3/16 IN; NORMA DE MA TERIAL: ACERO AL CARBON",
+        "MATERIAL": 49041659,
+        "QUANTITY": 50,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 11",
+      "hoja": "5411415",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "10/26/2026",
+        "Fecha solicitud": "10/26/2026",
+        "No. de Licitacion": 5411415,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/30/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/10/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "INSERTO HELICOIDAL DE BLOQUEO M12X1.75",
+        "P": "74051776 - INSERTO DE ROSCA; TIPO DE ROSCA: M12X1,75; LONGITUD: 30 MM; NORMA DE MAT ERIAL: DIN 8140, SAE MA3329-264; Inserto helicoidal de bloqueo de tornillo de acero inoxidable 18-8; FABRICANTE 1: MCMASTER-CARR; N-PARTE 1: 90296A366",
+        "MATERIAL": 74051776,
+        "BRAND": "MCMASTER-CARR",
+        "QUANTITY": 5,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 11",
+      "hoja": "5411415",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "10/26/2026",
+        "Fecha solicitud": "10/26/2026",
+        "No. de Licitacion": 5411415,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/30/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/10/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "PRISIONERO M12X40X1.75 14.9 DIN 916",
+        "P": "71748586 - TORNILLO BULON; TYPE: SIN CABEZA CON HEXAGONO INTERIOR Y EXTREMO PLANO THREAD NOMINAL DIAMETER: 12 MM; THREAD TYPE: M12X1,75; LENGTH: 40 MM; TH READ LENGTH: 40 MM; SCREW NORM: DIN 916; MATERIAL: ACERO; MECHANICS PROP ERTIES TYPE: 14.9; PRISIONERO M12X40X1.75 GRADO 14.9 DIN 916 PUNTA REBAJADA",
+        "MATERIAL": 71748586,
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 11",
+      "hoja": "5411415",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "10/26/2026",
+        "Fecha solicitud": "10/26/2026",
+        "No. de Licitacion": 5411415,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/30/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/10/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TORNIL HEXAG 3/8\"X2-1/2\" GALV",
+        "P": "72120453 - TORNILLO BULON; TYPE: CABEZA HEXAGONAL; THREAD NOMINAL DIAMETER: 3/8 IN THREAD TYPE: 3/8-16 UNC; LENGTH: 2-1/2 IN; THREAD LENGTH: 1 IN; SCREW NO RM: ANSI B18.2.1 TABLA 4; MATERIAL: ACERO GALVANIZADO; TORNIL HEXAG 3/8\" X2-1/2\" GALV",
+        "MATERIAL": 72120453,
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 11",
+      "hoja": "5411415",
+      "fila": 7,
+      "item_word": 6,
+      "datos": {
+        "Item": 6,
+        "Fecha de descarga": "10/26/2026",
+        "Fecha solicitud": "10/26/2026",
+        "No. de Licitacion": 5411415,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/30/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/13/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TOR HEX PUNTA REBAJADA M24X3X110 8.8",
+        "P": "71725309 - TORNILLO BULON; TYPE: HEXAGONAL PUNTA REBAJADA; THREAD NOMINAL DIAMETER: 24 MM; THREAD TYPE: M24X3; LENGTH: 110 MM; SCREW NORM: DIN 561; MATERIA L: ACERO; MECHANICS PROPERTIES TYPE: 8.8",
+        "MATERIAL": 71725309,
+        "QUANTITY": 3,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5411250,
+      "item": 1,
+      "descripcion": "BOMBA INMERSIÓN TC 63/560-Z + 002",
+      "motivo": "Ya existe la hoja '5411250'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5411250,
+      "item": 2,
+      "descripcion": "TAPON 1\" GAS (TO DRAW)",
+      "motivo": "Ya existe la hoja '5411250'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5411248,
+      "item": 1,
+      "descripcion": "INDICADOR TUERCA 40MM CHECKPOINT CPY40",
+      "motivo": "Ya existe la hoja '5411248'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5411438,
+      "item": 1,
+      "descripcion": "REJILLA P/COPLE FALK TIPO T10-1070T,",
+      "motivo": "Ya existe la hoja '5411438'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5411438,
+      "item": 2,
+      "descripcion": "REJILLA P/COPLE FALK TIPO T10-1070T,",
+      "motivo": "Ya existe la hoja '5411438'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5411176,
+      "item": 1,
+      "descripcion": "MONITOR CORRIENTE METALTEX DCI2AD-W",
+      "motivo": "Ya existe la hoja '5411176'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5411246,
+      "item": 1,
+      "descripcion": "PLACA AISL GPO3 1150X75X75X6 ANGULAR",
+      "motivo": "Ya existe la hoja '5411246'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5411246,
+      "item": 2,
+      "descripcion": "CINTA AISLANTE 3M COLOR VERDE",
+      "motivo": "Ya existe la hoja '5411246'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5411246,
+      "item": 3,
+      "descripcion": "CINTA AISLANTE 3M COLOR AMARILLO",
+      "motivo": "Ya existe la hoja '5411246'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5411177,
+      "item": 1,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5411177'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5411431,
+      "item": 1,
+      "descripcion": "SALCHICHA ABSORBENTE GF100",
+      "motivo": "Ya existe la hoja '5411431'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5411434,
+      "item": 1,
+      "descripcion": "RUEDA FIJA 4 \" TOOLCRAFT TC5045",
+      "motivo": "Ya existe la hoja '5411434'"
+    },
+    {
+      "archivo_word": "Texto pegado 9",
+      "licitacion": 5411436,
+      "item": 1,
+      "descripcion": "RESORTE REF.13 PTE 4-230-033-000-4",
+      "motivo": "Ya existe la hoja '5411436'"
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "licitacion": 5411251,
+      "item": 1,
+      "descripcion": "ANILLO DE RETENCION ROTOR CLIP DSH-100",
+      "motivo": "Ya existe la hoja '5411251'"
+    }
+  ]
+}

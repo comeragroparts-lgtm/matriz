@@ -1,0 +1,191 @@
+{
+  "fecha_ejecucion": "11/06/2026 12:03:52 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261106-120352.xlsx",
+  "hojas_creadas": [
+    "5417750"
+  ],
+  "words_generados": [
+    "5417823.docx",
+    "5417477.docx",
+    "5417539.docx",
+    "5417825.docx",
+    "5417766.docx",
+    "5417476.docx",
+    "5417750.docx"
+  ],
+  "imagenes": 7,
+  "total_agregados": 1,
+  "total_omitidos": 19,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 7",
+      "hoja": "5417750",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/06/2026",
+        "Fecha solicitud": "11/06/2026",
+        "No. de Licitacion": 5417750,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "CONDUCTORES ELECTRICOS",
+        "Fecha de cierre": "11/12/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/07/2027",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "CONNECTOR CABLE MTS 560700-D6",
+        "P": "71744426 - CABLE ELECTRICO CON CONECTOR; Conector instalable en campo D6Hembra, salida recta, se acopla al tipo de conexión D60 en sensores de la serie R, G-Seires y E-Series con cable de seis conductores (STC09131D); FABRICANTE 1: MTS; N-PARTE 1: 560700 D6",
+        "MATERIAL": 71744426,
+        "BRAND": "MTS",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5417823,
+      "item": 1,
+      "descripcion": "UNIDAD COMPRESORA SAMSUNG DS4GJ5080FVA",
+      "motivo": "Ya existe la hoja '5417823'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5417823,
+      "item": 2,
+      "descripcion": "UNIDAD COMPRESORA SAMSUNG DS4GJ5080FVA",
+      "motivo": "Ya existe la hoja '5417823'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5417477,
+      "item": 1,
+      "descripcion": "CUCHILLA PLANA 235 X127.5X35MM",
+      "motivo": "Ya existe la hoja '5417477'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5417477,
+      "item": 2,
+      "descripcion": "SUJETADOR MECANO 2\"",
+      "motivo": "Ya existe la hoja '5417477'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5417477,
+      "item": 3,
+      "descripcion": "CUCHILLO DE CORTE POS.1007 NR350",
+      "motivo": "Ya existe la hoja '5417477'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5417539,
+      "item": 1,
+      "descripcion": "CABLE CON CONECTOR DYNAPAR 1400635 0010",
+      "motivo": "Ya existe la hoja '5417539'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5417539,
+      "item": 2,
+      "descripcion": "CONECTOR ETHERNET PANDUIT CJS6X88TGY",
+      "motivo": "Ya existe la hoja '5417539'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5417539,
+      "item": 3,
+      "descripcion": "CONECTOR ETHERNET PANDUIT CJS6X88TGY",
+      "motivo": "Ya existe la hoja '5417539'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5417825,
+      "item": 1,
+      "descripcion": "CANDADO ROJO PANDUIT 1.5\" GPSL-8MK",
+      "motivo": "Ya existe la hoja '5417825'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5417766,
+      "item": 1,
+      "descripcion": "LLAVE MIXTA 14MM",
+      "motivo": "Ya existe la hoja '5417766'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5417766,
+      "item": 2,
+      "descripcion": "REMACHADORA POP",
+      "motivo": "Ya existe la hoja '5417766'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5417766,
+      "item": 3,
+      "descripcion": "HOMBRESOLO 10\"",
+      "motivo": "Ya existe la hoja '5417766'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5417766,
+      "item": 4,
+      "descripcion": "BROCHA CERDA VULCANIZADA 3\"",
+      "motivo": "Ya existe la hoja '5417766'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5417766,
+      "item": 5,
+      "descripcion": "BROCHA CERDA VULCANIZADA 3\"",
+      "motivo": "Ya existe la hoja '5417766'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5417476,
+      "item": 1,
+      "descripcion": "PRISIONERO DIN916 M8X12MM",
+      "motivo": "Ya existe la hoja '5417476'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5417476,
+      "item": 2,
+      "descripcion": "TORNILLO AVELLANADO 3/8\" X 1-1/2\"",
+      "motivo": "Ya existe la hoja '5417476'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5417476,
+      "item": 3,
+      "descripcion": "TUERCA HEXAG. AUTOB. M30X1,5 DIN 985",
+      "motivo": "Ya existe la hoja '5417476'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5417476,
+      "item": 4,
+      "descripcion": "TOR BRISTOL PUNTA CONICA M10X30 45H",
+      "motivo": "Ya existe la hoja '5417476'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5417476,
+      "item": 5,
+      "descripcion": "TOR BRISTOL CAB CILINDRICA M16X75 8,8",
+      "motivo": "Ya existe la hoja '5417476'"
+    }
+  ]
+}

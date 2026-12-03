@@ -1,0 +1,78 @@
+{
+  "fecha_ejecucion": "10/30/2026 02:38:46 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261030-143846.xlsx",
+  "hojas_creadas": [
+    "5414269"
+  ],
+  "words_generados": [
+    "5414005.docx",
+    "5414004.docx",
+    "5414269.docx"
+  ],
+  "imagenes": 3,
+  "total_agregados": 1,
+  "total_omitidos": 4,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5414269",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5414269,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "RODAMIENTOS, REPUESTOS Y ACCESORIOS",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "03/22/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "RODAMIENTO 6209 2RS",
+        "P": "74039609 - RODAMIENTO DE BOLA; DIAMETRO INTERNO: 45 MM; DIAMETRO EXTERIOR: 85 MM; A NCHO: 19 MM; NUMERO HILERAS: 1; CARACTERISTICA DEL RODAMIENTO: DEEP GROO VE; COEFICIENTE DE CARGA ESTATICA: 20400 N; COEFICIENTE DE CARGA DINAMIC A: 31000 N; FABRICANTE 1: EBC; N-PARTE 1: 6209-2RS",
+        "MATERIAL": 74039609,
+        "BRAND": "EBC",
+        "QUANTITY": 6,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414005,
+      "item": 1,
+      "descripcion": "KSU-4182032740 SELLO",
+      "motivo": "Ya existe la hoja '5414005'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414005,
+      "item": 2,
+      "descripcion": "KSU-6001853120 FILTRO DE AIRE",
+      "motivo": "Ya existe la hoja '5414005'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414004,
+      "item": 1,
+      "descripcion": "CONDULETA COND. T.PESADO T-3/4\" HIERRO",
+      "motivo": "Ya existe la hoja '5414004'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414004,
+      "item": 2,
+      "descripcion": "UNION 1/2\" CONDUIT MET",
+      "motivo": "Ya existe la hoja '5414004'"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "fecha_ejecucion": "10/30/2026 04:52:43 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261030-165243.xlsx",
+  "hojas_creadas": [
+    "5414201"
+  ],
+  "words_generados": [
+    "5414243.docx",
+    "5414241.docx",
+    "5413975.docx",
+    "5413976.docx",
+    "5414239.docx",
+    "5414238.docx",
+    "5414201.docx"
+  ],
+  "imagenes": 7,
+  "total_agregados": 2,
+  "total_omitidos": 13,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 7",
+      "hoja": "5414201",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5414201,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "REPUESTOS ELECTRICOS P/EQUIPOS MOVILES",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/16/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "60BO 2400",
+        "DESCRIPTION SHORT": "CORNETA PARA CARRO 24 VDC",
+        "P": "71645486 - REPUESTO ELECTRICO PARA AUTOMOTOR; COMPONENTE: CORNETA 24 VDC; MODELO AU TOMOTOR: VARIOS; CORNETA DOBLE TIPO CARACOL; 410 HZ TONO BAJO - 510 HZ T ONO ALTO; NIVEL SONORO A 2 MTS: 105-118 DB (A); FABRICANTE 1: SEGER; MODELO 1: 60BO 2400",
+        "MATERIAL": 71645486,
+        "BRAND": "SEGER",
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "hoja": "5414201",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5414201,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "REPUESTOS ELECTRICOS P/EQUIPOS MOVILES",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/16/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "4D1300",
+        "DESCRIPTION SHORT": "BATERIA 4D1300 MAC ARRANQUE 1300A",
+        "P": "71645980 - REPUESTO ELECTRICO PARA AUTOMOTOR; COMPONENTE: BATERIA; MODELO AUTOMOTOR : VARIOS; ARRANQUE 1300A; FABRICANTE 1: MAC; MODELO 1: 4D1300",
+        "MATERIAL": 71645980,
+        "BRAND": "MAC",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414243,
+      "item": 1,
+      "descripcion": "JUNTA ROTATIVA DEUBLIN 2420-023-137",
+      "motivo": "Ya existe la hoja '5414243'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414241,
+      "item": 1,
+      "descripcion": "INDICADOR NIVEL STEED HYDRAULICS LS-3RL",
+      "motivo": "Ya existe la hoja '5414241'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 1,
+      "descripcion": "KIT LIMPIEZA BOQUILLAS USA TOOLS TC-08W",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 2,
+      "descripcion": "JUEGO DESTORNILLADORES RELOJERIA",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 3,
+      "descripcion": "MACHUELO 1/2\" UNC",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 4,
+      "descripcion": "ADAPTADOR 1/2 A 3/4, URREA, 7652",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 5,
+      "descripcion": "JUEGO LLAVES ALLEN EKLIND 33910",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5413976,
+      "item": 1,
+      "descripcion": "SERVICE KIT ALFA LAVAL 55856403",
+      "motivo": "Ya existe la hoja '5413976'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5413976,
+      "item": 2,
+      "descripcion": "CUBO MEP C5C0526",
+      "motivo": "Ya existe la hoja '5413976'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5414239,
+      "item": 1,
+      "descripcion": "LIJA AGUA 320",
+      "motivo": "Ya existe la hoja '5414239'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5414238,
+      "item": 1,
+      "descripcion": "BOTA CAUCHO PUNTERA PLATINA T.40",
+      "motivo": "Ya existe la hoja '5414238'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5414238,
+      "item": 2,
+      "descripcion": "BOTA CAUCHO PUNTERA PLATINA T.42",
+      "motivo": "Ya existe la hoja '5414238'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5414238,
+      "item": 3,
+      "descripcion": "BOTA CAUCHO PUNTERA PLATINA T.41",
+      "motivo": "Ya existe la hoja '5414238'"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "fecha_ejecucion": "09/24/2026 09:48:28 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "PLANO.docx"
+  ],
+  "estado": "error: el Excel estaba abierto, no se guardó nada",
+  "respaldo": null,
+  "hojas_creadas": [
+    "5395001"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "PLANO.docx",
+      "hoja": "5395001",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/24/2026",
+        "Fecha solicitud": "09/23/2026",
+        "No. de Licitacion": 5395001,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES PARA AISLACION",
+        "Fecha de cierre": "09/29/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "10/25/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "CINTA TELA DE VIDRIO SCOTCH 27 MCA:3M",
+        "P": "55018302 - MATERIAL PARA AISLACION; TIPO: CINTA; MATERIAL: TELA DE VIDRIO; ANCHO: 3 /4 IN; GROSOR: 0.007 IN; LONGITUD: 66 FT; COLOR: BLANCO; APLICACION/CAPA CIDAD: ELECTRICA; FABRICANTE 1: 3M; N-PARTE 1: 27",
+        "MATERIAL": 55018302,
+        "BRAND": "3M",
+        "QUANTITY": 3,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

@@ -1,0 +1,73 @@
+{
+  "fecha_ejecucion": "10/19/2026 01:35:08 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261019-133508.xlsx",
+  "hojas_creadas": [
+    "5407751"
+  ],
+  "words_generados": [
+    "5407751.docx"
+  ],
+  "imagenes": 1,
+  "total_agregados": 2,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5407751",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/19/2026",
+        "Fecha solicitud": "10/19/2026",
+        "No. de Licitacion": 5407751,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "INSTRUMENTOS PARA TABLEROS DE MEDICION ELECTRICA",
+        "Fecha de cierre": "10/23/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/30/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "CHECKER PLUS",
+        "DESCRIPTION SHORT": "MEDIDOR PH DIGITAL HANNA HI-98100",
+        "P": "37013637 - EQUIPO DE MEDICIÓN ELECTRÓNICA; TIPO DE MEDICION: DIGITAL PH; RANGO DE M EDICION: 0 - 14; Precisión de ±0.2 pH - Intervalo 0 - 14 pH. - Resolución 0.01 pH.; FABRICANTE 1: HANNA; N-PARTE 1: HI-98100; MODELO 1: CHECKER PLUS",
+        "MATERIAL": 37013637,
+        "BRAND": "HANNA",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5407751",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/19/2026",
+        "Fecha solicitud": "10/19/2026",
+        "No. de Licitacion": 5407751,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "INSTRUMENTOS PARA TABLEROS DE MEDICION ELECTRICA",
+        "Fecha de cierre": "10/23/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/04/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "CHECKER PLUS",
+        "DESCRIPTION SHORT": "MEDIDOR PH DIGITAL HANNA HI-98100",
+        "P": "37013637 - EQUIPO DE MEDICIÓN ELECTRÓNICA; TIPO DE MEDICION: DIGITAL PH; RANGO DE M EDICION: 0 - 14; Precisión de ±0.2 pH - Intervalo 0 - 14 pH. - Resolución 0.01 pH.; FABRICANTE 1: HANNA; N-PARTE 1: HI-98100; MODELO 1: CHECKER PLUS",
+        "MATERIAL": 37013637,
+        "BRAND": "HANNA",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

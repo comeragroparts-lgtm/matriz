@@ -1,0 +1,69 @@
+{
+  "fecha_ejecucion": "10/30/2026 02:13:30 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261030-141330.xlsx",
+  "hojas_creadas": [
+    "5414005"
+  ],
+  "words_generados": [
+    "5414005.docx"
+  ],
+  "imagenes": 1,
+  "total_agregados": 2,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5414005",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5414005,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "REPUESTOS MECANICOS P/EQUIPOS MOVILES",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/02/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "KSU-4182032740 SELLO",
+        "P": "72135429 - REPUESTO MECANICO PARA AUTOMOTOR; COMPONENTE: SELLO; MODELO AUTOMOTOR: C ARGADOR KOMATSU 250-6; FABRICANTE 1: KOMATSU; N-PARTE 1: 41820-32740",
+        "MATERIAL": 72135429,
+        "BRAND": "KOMATSU",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5414005",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5414005,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "REPUESTOS MECANICOS P/EQUIPOS MOVILES",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/20/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "KSU-6001853120 FILTRO DE AIRE",
+        "P": "72125164 - REPUESTO HIDRÁULICO/NEUMÁTICO PARA AUTOMOTOR; COMPONENTE: FILTRO DE AIRE; FABRICANTE 1: KOMATSU; N-PARTE 1: 6001853120",
+        "MATERIAL": 72125164,
+        "BRAND": "KOMATSU",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

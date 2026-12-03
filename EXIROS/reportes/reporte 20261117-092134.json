@@ -1,0 +1,108 @@
+{
+  "fecha_ejecucion": "11/17/2026 09:21:34 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261117-092134.xlsx",
+  "hojas_creadas": [
+    "5421631"
+  ],
+  "words_generados": [
+    "5421631.docx"
+  ],
+  "words_procesados": [
+    "5421581.docx",
+    "5421567.docx",
+    "5421577.docx",
+    "5421795.docx",
+    "5421631.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 1,
+  "total_agregados": 2,
+  "total_omitidos": 4,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5421631",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/17/2026",
+        "Fecha solicitud": "11/16/2026",
+        "No. de Licitacion": 5421631,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "RELES Y ACCESORIOS",
+        "Fecha de cierre": "11/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/27/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "RELE 6A 24VDC SCHRACK V23092-A1024-A301",
+        "P": "RELE DE MINIMA CORRIENTE; CORRIENTE MINIMA: 6 A; CORRIENTE MAXIMA: 6 A TENSION ELECTRICA: 24 VDC; TIPO DE CONTACTOS: 1NO+ 1NC; RELE ELECTROMECA NICO DE POTENCIA ULTRADELGADO - Configuración de Contactos: 1 Form C (SP DT / Inversor). Un polo con un contacto normalmente abierto (NO) y uno n ormalmente cerrado (NC). - Resistencia de la Bobina: 3.390 Ω (con un con sumo de potencia muy bajo de solo 170 mW). - Dimensiones físicas: Diseño delgado de solo 5 mm de ancho, 28 mm de largo y 15 mm de alto; FABRICANTE 1: SCHRACK; N-PARTE 1: V23092-A1024-A301",
+        "BRAND": "SCHRACK",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5421631",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/17/2026",
+        "Fecha solicitud": "11/16/2026",
+        "No. de Licitacion": 5421631,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "RELES Y ACCESORIOS",
+        "Fecha de cierre": "11/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/27/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "RELAU SCHRACK RT424024 2NO 2NC",
+        "P": "RELE OTRO TIPO; TIPO: RELEU SCHRACK 2NO 2NC; CARACTERISTICAS: 2NO 2NC 25 0 VAC 8 A; FABRICANTE 1: SCHRACK; N-PARTE 1: RT424024; MODELO 1: 6-1393243-8",
+        "BRAND": "SCHRACK",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5421581,
+      "item": 1,
+      "descripcion": "FLAP 3\"X1\"X1/4\"G80",
+      "motivo": "Ya existe la hoja '5421581'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5421567,
+      "item": 1,
+      "descripcion": "BOMBA SUMERGIBLE PARA LODOS 4SE503SS",
+      "motivo": "Ya existe la hoja '5421567'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5421577,
+      "item": 1,
+      "descripcion": "FLEXOMETRO DE 8 MTS",
+      "motivo": "Ya existe la hoja '5421577'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5421795,
+      "item": 1,
+      "descripcion": "FUENTE ALIMENT 6EP1334-1LB00 SIEMENS",
+      "motivo": "Ya existe la hoja '5421795'"
+    }
+  ]
+}

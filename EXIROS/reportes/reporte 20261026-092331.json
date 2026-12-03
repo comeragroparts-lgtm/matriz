@@ -1,0 +1,95 @@
+{
+  "fecha_ejecucion": "10/26/2026 09:23:31 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "error: el Excel estaba abierto, no se guardó nada",
+  "respaldo": null,
+  "hojas_creadas": [
+    "5411438"
+  ],
+  "words_generados": [
+    "5411250.docx",
+    "5411248.docx",
+    "5411438.docx"
+  ],
+  "imagenes": 3,
+  "total_agregados": 2,
+  "total_omitidos": 3,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5411438",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/26/2026",
+        "Fecha solicitud": "10/26/2026",
+        "No. de Licitacion": 5411438,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "ACOPLAMIENTOS GENERALES",
+        "Fecha de cierre": "10/30/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "03/10/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "REJILLA P/COPLE FALK TIPO T10-1070T,",
+        "P": "71692501 - REPUESTO PARA ACOPLAMIENTO; COMPONENTE: REJILLA; MODELO DE ACOPLAMIENTO: 1070T-T10; DIBUJO DE REFERENCIA: N/A; REJILLA PARA COPLE MARCA FALK MOD ELO 1070T10; FABRICANTE 1: FALK; N-PARTE 1: 1070T10 REJILLA",
+        "MATERIAL": 71692501,
+        "BRAND": "FALK",
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5411438",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/26/2026",
+        "Fecha solicitud": "10/26/2026",
+        "No. de Licitacion": 5411438,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "ACOPLAMIENTOS GENERALES",
+        "Fecha de cierre": "10/30/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "03/10/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "REJILLA P/COPLE FALK TIPO T10-1070T,",
+        "P": "71692501 - REPUESTO PARA ACOPLAMIENTO; COMPONENTE: REJILLA; MODELO DE ACOPLAMIENTO: 1070T-T10; DIBUJO DE REFERENCIA: N/A; REJILLA PARA COPLE MARCA FALK MOD ELO 1070T10; FABRICANTE 1: FALK; N-PARTE 1: 1070T10 REJILLA",
+        "MATERIAL": 71692501,
+        "BRAND": "FALK",
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5411250,
+      "item": 1,
+      "descripcion": "BOMBA INMERSIÓN TC 63/560-Z + 002",
+      "motivo": "Ya existe la hoja '5411250'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5411250,
+      "item": 2,
+      "descripcion": "TAPON 1\" GAS (TO DRAW)",
+      "motivo": "Ya existe la hoja '5411250'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5411248,
+      "item": 1,
+      "descripcion": "INDICADOR TUERCA 40MM CHECKPOINT CPY40",
+      "motivo": "Ya existe la hoja '5411248'"
+    }
+  ]
+}

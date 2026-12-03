@@ -1,0 +1,111 @@
+{
+  "fecha_ejecucion": "09/25/2026 11:19:24 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260925-111924.xlsx",
+  "hojas_creadas": [
+    "5396193"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 9,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 7",
+      "hoja": "5396193",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/25/2026",
+        "Fecha solicitud": "09/25/2026",
+        "No. de Licitacion": 5396193,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "CONDUCTORES ELECTRICOS",
+        "Fecha de cierre": "10/01/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "10/12/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "CABLE CONTROL 9X18 PROCABLE",
+        "P": "71644507 - CABLE ELECTRICO; NUMERO DE CONDUCTORES: 9; DIAMETRO DEL CABLE: 0.25 MM DIAMETRO EXTERIOR: 3 MM; TIPO: FLEXIBLE; CLASE DE AISLAMIENTO: TERMOPLAS TICO ANTILLAMA; MATERIAL DE LAS VAINAS: NO APLICA; TENSION ELECTRICA: 60 0 V; TEMPERATURA DEL CABLE: 70 - 80 C; CALIBRE: 18 AWG; APLICACIÓN: CONT ROL; IDENTIFICACION DEL CONDUCTOR: COLORES; FLEXIBILIDAD: CLASE 4 IEC 60 228; CABLE CONTROL 9X18 PROCABLE; FABRICANTE 1: PROCABLES",
+        "MATERIAL": 71644507,
+        "BRAND": "PROCABLES",
+        "QUANTITY": 7,
+        "Unit of measure": "M - Meter"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5395917,
+      "item": 1,
+      "descripcion": "ADAPTADOR CAMPANA MP FILTRI FR1023S025",
+      "motivo": "Ya existe la hoja '5395917'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5395917,
+      "item": 2,
+      "descripcion": "SOPORTE DE PIE MP FILTRI PDMA200",
+      "motivo": "Ya existe la hoja '5395917'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5396014,
+      "item": 1,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5396014'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5396014,
+      "item": 2,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5396014'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5395976,
+      "item": 1,
+      "descripcion": "TUBO TERMOENCOGIBLE REF:FP-301 DE 3/16\"",
+      "motivo": "Ya existe la hoja '5395976'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5395976,
+      "item": 2,
+      "descripcion": "TUBO TERMOENCOGIBLE REF:FP-301 DE 1/4\"",
+      "motivo": "Ya existe la hoja '5395976'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5396195,
+      "item": 1,
+      "descripcion": "GRATA TRENZADA 5/8\"",
+      "motivo": "Ya existe la hoja '5396195'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5396339,
+      "item": 1,
+      "descripcion": "BRIDA PARA MOTOR NORD 13234300 SK 80",
+      "motivo": "Ya existe la hoja '5396339'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5396187,
+      "item": 1,
+      "descripcion": "CARBON ACTIVADO JACOBI ACUASORB 1200",
+      "motivo": "Ya existe la hoja '5396187'"
+    }
+  ]
+}

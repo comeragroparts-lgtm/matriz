@@ -1,0 +1,86 @@
+{
+  "fecha_ejecucion": "11/09/2026 09:08:37 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261109-090837.xlsx",
+  "hojas_creadas": [
+    "5418735"
+  ],
+  "words_generados": [
+    "5418738.docx",
+    "5418734.docx",
+    "5418735.docx"
+  ],
+  "imagenes": 3,
+  "total_agregados": 1,
+  "total_omitidos": 5,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5418735",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418735,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "REPUESTOS ELECTRICOS P/EQUIPOS MOVILES",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/10/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "CAP-F224723 ACOPLE AZUL",
+        "P": "50017135 - REPUESTO ELECTRICO PARA AUTOMOTOR; COMPONENTE: ACOPLE AZUL PARA MANGUERA DE AIRE; MODELO AUTOMOTOR: TRAILER; FABRICANTE 1: FORTPRO; N-PARTE 1: F224723",
+        "MATERIAL": 50017135,
+        "BRAND": "FORTPRO",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5418738,
+      "item": 1,
+      "descripcion": "INTERRUPTOR DE SEGURIDAD, EUCHNER, TP3 4",
+      "motivo": "Ya existe la hoja '5418738'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5418738,
+      "item": 2,
+      "descripcion": "INTERRUPTOR DE SEGURIDAD, EUCHNER, TP3 4",
+      "motivo": "Ya existe la hoja '5418738'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5418734,
+      "item": 1,
+      "descripcion": "CANDADO ROJO PANDUIT 1.5\" GPSL-8MK",
+      "motivo": "Ya existe la hoja '5418734'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5418734,
+      "item": 2,
+      "descripcion": "CANALETA RANURADA 60X60MM DEXSON",
+      "motivo": "Ya existe la hoja '5418734'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5418734,
+      "item": 3,
+      "descripcion": "CANDADO ROJO PANDUIT 1.5\" GPSL-8MK",
+      "motivo": "Ya existe la hoja '5418734'"
+    }
+  ]
+}

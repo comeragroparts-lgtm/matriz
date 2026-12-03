@@ -1,0 +1,72 @@
+{
+  "fecha_ejecucion": "10/26/2026 10:40:37 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261026-104037.xlsx",
+  "hojas_creadas": [
+    "5411226"
+  ],
+  "words_generados": [
+    "5411247.docx",
+    "5411416.docx",
+    "5411226.docx"
+  ],
+  "imagenes": 3,
+  "total_agregados": 1,
+  "total_omitidos": 3,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5411226",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/26/2026",
+        "Fecha solicitud": "10/26/2026",
+        "No. de Licitacion": 5411226,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "VENTILADORES",
+        "Fecha de cierre": "10/30/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/27/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "VENTILADOR AXIAL EBMPAPST 8550N",
+        "P": "35018483 - VENTILADOR; TIPO: AXIAL COMPACTO DE CORRIENTE ALTERNA DE ALTO RENDIMIENT O; TIPO DE MONTAJE: MONTAJE FRONTAL O TRASERO; CAUDAL: 50 M3/HR; POTENCI A: 12 W; VELOCIDAD: 2700 RPM; TENSION ELECTRICA: 230 VAC; DIAMETRO DE AS PA: 75 MM; Dimensiones: 80 mm x 80 mm con una profundidad de 38 mm - Niv el de ruido: 30 dB(A) (operación silenciosa). - Tipo de rodamiento: Coji nete liso de tecnología Sintec (Sleeve/Sintec plain bearing). - Material es: Carcasa externa de aluminio fundido a presión y aspas de acero lamin ado pintadas en negro. - Rango de temperatura: Soporta temperaturas de f uncionamiento desde -10 °C hasta +70 °C.; FABRICANTE 1: EBMPAPST; N-PARTE 1: 8550N",
+        "MATERIAL": 35018483,
+        "BRAND": "EBMPAPST",
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5411247,
+      "item": 1,
+      "descripcion": "REFLECTOR LED 100W SILVANIA JETA 100W DL",
+      "motivo": "Ya existe la hoja '5411247'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5411416,
+      "item": 1,
+      "descripcion": "LIMA ROTATIVA - SB-5DC",
+      "motivo": "Ya existe la hoja '5411416'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5411416,
+      "item": 2,
+      "descripcion": "LIMA ROTATIVA - SB-6DC",
+      "motivo": "Ya existe la hoja '5411416'"
+    }
+  ]
+}

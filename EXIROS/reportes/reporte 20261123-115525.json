@@ -1,0 +1,103 @@
+{
+  "fecha_ejecucion": "11/23/2026 11:55:25 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261123-115525.xlsx",
+  "hojas_creadas": [
+    "5424927"
+  ],
+  "words_generados": [],
+  "words_procesados": [
+    "5425075.docx",
+    "5424996.docx",
+    "5424894.docx",
+    "5424927.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 0,
+  "total_agregados": 1,
+  "total_omitidos": 7,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 4",
+      "hoja": "5424927",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/23/2026",
+        "Fecha solicitud": "11/23/2026",
+        "No. de Licitacion": 5424927,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "CONDUCTORES ELECTRICOS",
+        "Fecha de cierre": "11/27/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/21/2027",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "20 M;CABL ELECTR",
+        "P": "CABLE ELECTRICO CON CONECTOR; LONGITUD: 20 M; FABRICANTE 1: EUCHNER; N-PARTE 1: SKU# 92726; MODELO 1: C-M23F19-19XDIFPU20,0-MA-09272 6",
+        "BRAND": "EUCHNER",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5425075,
+      "item": 1,
+      "descripcion": "ESCALERA TIJERA CON PLATAFORMA 1.8MTS",
+      "motivo": "Ya existe la hoja '5425075'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5425075,
+      "item": 2,
+      "descripcion": "ATORNILLADOR INALAM 3,6 V 360RPM",
+      "motivo": "Ya existe la hoja '5425075'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5425075,
+      "item": 3,
+      "descripcion": "SOCKET BRISTOL IMPACTO 8MM CUADR. 1/2\"",
+      "motivo": "Ya existe la hoja '5425075'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5425075,
+      "item": 4,
+      "descripcion": "BIT ALLEN 6 MM SLOKY 0-TPK-B03-H060-50-X",
+      "motivo": "Ya existe la hoja '5425075'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424996,
+      "item": 1,
+      "descripcion": "BOMBA NEUMATICA A DIAFRAGMA MARCA INDESU",
+      "motivo": "Ya existe la hoja '5424996'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424996,
+      "item": 2,
+      "descripcion": "IMPULSOR BOMBA NOWA 10040",
+      "motivo": "Ya existe la hoja '5424996'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5424894,
+      "item": 1,
+      "descripcion": "HAND UNIT EUCHNER HBA-098672",
+      "motivo": "Ya existe la hoja '5424894'"
+    }
+  ]
+}

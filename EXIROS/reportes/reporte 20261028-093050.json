@@ -1,0 +1,161 @@
+{
+  "fecha_ejecucion": "10/28/2026 09:30:50 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261028-093050.xlsx",
+  "hojas_creadas": [
+    "5413027"
+  ],
+  "words_generados": [
+    "5413027.docx"
+  ],
+  "imagenes": 2,
+  "total_agregados": 6,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5413027",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/28/2026",
+        "Fecha solicitud": "10/28/2026",
+        "No. de Licitacion": 5413027,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/03/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/14/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TOR HEX PUNTA REBAJADA M24X3X80 A2",
+        "P": "71725319 - TORNILLO BULON; TYPE: HEXAGONAL PUNTA REBAJADA; THREAD NOMINAL DIAMETER: 24 MM; THREAD TYPE: M24X3; LENGTH: 80 MM; SCREW NORM: DIN 561; MATERIAL : ACERO INOX; MECHANICS PROPERTIES TYPE: A2 70",
+        "MATERIAL": 71725319,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5413027",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/28/2026",
+        "Fecha solicitud": "10/28/2026",
+        "No. de Licitacion": 5413027,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/03/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/14/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TUERCA EXAG.AUTOBLOQUEANTE M30 DIM 985 8",
+        "P": "71742042 - TUERCA; TIPO: HEXAGONAL AUTOBLOCANTE; DIAMETRO NOMINAL ROSCA: 30 MM; TIP O DE ROSCA: M30X3,5; NORMA DE LA TUERCA: DIN 985-8; MATERIAL: ACERO DIN 267 HOJA 4 GRADO 8; AUTOSEGURO FORMA BAJA; EJECUCION MEDIA (M). ANILLO D E SEGURO POLIAMIDA. CONDICIONES TECNICAS DE SUMINISTRO: SEGUN NORMA DIN 267. EMBALAJE, SE ENTREGARAN ACONDICIONADAS EN CAJAS DE CARTON, RESISTEN TE AL MANIPULEO Y APILADO, CON LAS UNIDADES INDICADAS PARA CADA CODIGO. TODA ALTERNATIVA DE EMBALAJE DEBE SER INDICADA EN LA COTIZACION. IDENTIF ICACION, EN UNO DE LOS FRENTES DE LAS CAJAS SE COLOCARA UNA ETIQUETA O U N SELLO QUE INDIQUE CODIGO Y CARACTERISTICAS DE LAS TUERCAS. CANTIDAD PO R CAJA 25.",
+        "MATERIAL": 71742042,
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5413027",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "10/28/2026",
+        "Fecha solicitud": "10/28/2026",
+        "No. de Licitacion": 5413027,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/03/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/14/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TOR BRISTOL CAB CILINDRICA M16X130 8,8",
+        "P": "71714852 - TORNILLO BULON; THREAD TYPE: METRICA M16; LENGTH: 130 MM; SCREW NORM: IS O 4762; TOR BRISTOL CAB CILINDRICA M16X130 8,8",
+        "MATERIAL": 71714852,
+        "QUANTITY": 11,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5413027",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "10/28/2026",
+        "Fecha solicitud": "10/28/2026",
+        "No. de Licitacion": 5413027,
+        "Cliente": "Ferrasa",
+        "Planta": "Barranquilla",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/03/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/14/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "KIT INSERTO ROSC MCMASTER-CARR 91732A961",
+        "P": "71751328 - INSERTO DE ROSCA; TIPO DE ROSCA: M12X1,75; DIAMETRO EXTERIOR: 14 MM; NOR MA DE MATERIAL: ACERO INOXIDABLE 18-8; EL KIT CONTIENE: INSERTO M12×1.75 MM ROSCA × 12 MM LG. M12×1.75 MM ROSCA × 18 MM LG. M12×1.75 MM ROSCA × 24 MM LG. BROCA, HERRAMIENTA DE INSTALACIÓN DE INSERTO DE ORIFICIO PASANTE; FABRICANTE 1: MCMASTER-CARR; N-PARTE 1: 91732A961",
+        "MATERIAL": 71751328,
+        "BRAND": "MCMASTER-CARR",
+        "QUANTITY": 1,
+        "Unit of measure": "JUE - Kit"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5413027",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "10/28/2026",
+        "Fecha solicitud": "10/28/2026",
+        "No. de Licitacion": 5413027,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/03/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/14/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TUERCA EXAG.AUTOBLOQUEANTE M20 DIN 985 8",
+        "P": "71695919 - TUERCA; TIPO: HEXAGONAL AUTOBLOCANTE; DIAMETRO NOMINAL ROSCA: 20 MM TIPO DE ROSCA: M20X2.5; NORMA DE LA TUERCA: DIN 985-8 MATERIAL: ACERO DIN 267 HOJA 4 GRADO 8; AUTOSEGURO FORMA BAJA; EJECUCION MEDIA (M). ANILLO DE SEGURO POLIAMIDA. CONDICIONES TECNICAS DE SUMINIST RO: SEGUN NORMA DIN 267. EMBALAJE, SE ENTREGARAN ACONDICIONADAS EN CAJAS DE CARTON, RESISTENTE AL MANIPULEO Y APILADO, CON LAS UNIDADES INDICADA S PARA CADA CODIGO. TODA ALTERNATIVA DE EMBALAJE DEBE SER INDICADA EN LA COTIZACION. IDENTIFICACION, EN UNO DE LOS FRENTES DE LAS CAJAS SE COLOC ARA UNA ETIQUETA O UN SELLO QUE INDIQUE CODIGO Y CARACTERISTICAS DE LAS TUERCAS. CANTIDAD POR CAJA 100",
+        "MATERIAL": 71695919,
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5413027",
+      "fila": 7,
+      "item_word": 6,
+      "datos": {
+        "Item": 6,
+        "Fecha de descarga": "10/28/2026",
+        "Fecha solicitud": "10/28/2026",
+        "No. de Licitacion": 5413027,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/03/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/14/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TOR BRISTOL CAB CILINDRICA M16X130 8,8",
+        "P": "71714852 - TORNILLO BULON; THREAD TYPE: METRICA M16; LENGTH: 130 MM; SCREW NORM: IS O 4762; TOR BRISTOL CAB CILINDRICA M16X130 8,8",
+        "MATERIAL": 71714852,
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

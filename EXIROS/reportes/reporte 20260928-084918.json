@@ -1,0 +1,78 @@
+{
+  "fecha_ejecucion": "09/28/2026 08:49:18 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260928-084918.xlsx",
+  "hojas_creadas": [
+    "5397007"
+  ],
+  "words_generados": [],
+  "total_agregados": 1,
+  "total_omitidos": 5,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5397007",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5397007,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "ADHESIVOS, SELLADORES YRESTAURADORES",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "10/27/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "CINTA TEFLON",
+        "P": "75004426 - SELLADOR; TIPO: CINTA TEFLON; PRESENTACIÓN: ROLLO",
+        "MATERIAL": 75004426,
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 1,
+      "descripcion": "BOCALLAVE HEX. ENC. 1\" 22X90MM",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 2,
+      "descripcion": "MACHETE PULIDO CON CACHA",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 3,
+      "descripcion": "BIT ALLEN 6 MM SLOKY 0-TPK-B03-H060-50-X",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 4,
+      "descripcion": "CABEZAL P/ROSC.DE 1\"NPT RIDGID 12R(37400",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 5,
+      "descripcion": "PISTOLA_P/PINTAR_SPRAYED",
+      "motivo": "Ya existe la hoja '5396926'"
+    }
+  ]
+}

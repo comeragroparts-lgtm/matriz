@@ -1,0 +1,515 @@
+{
+  "fecha_ejecucion": "09/30/2026 10:12:21 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260930-101221.xlsx",
+  "hojas_creadas": [
+    "5398347"
+  ],
+  "words_generados": [
+    "5398347.docx"
+  ],
+  "total_agregados": 18,
+  "total_omitidos": 9,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "07/20/2028",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "PORTA CINCEL MANOS LIBRES MCA. PROTO",
+        "P": "72097247 - HERRAMIENTA MANUAL OTRO TIPO; TIPO: PORTA CINCEL MANOS LIBRES; MATERIAL: METAL- PLASTICO; HERRAMIENTA DE MANO SEGURIDAD; FABRICANTE 1: PROTO; N-PARTE 1: J2108",
+        "MATERIAL": 72097247,
+        "BRAND": "PROTO",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/02/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "COPA DE IMPACTO 46MM",
+        "P": "72141231 - Bocallave o dado; TIPO DE BOCA: COPA DE IMPACTO; MEDIDA DE BOCA: 46 mm; MEDIDA DE CUADRO: 1 \"; TIPO DE DADO: 1\"; Marca 1: PROTO; N-p arte 1: J10046ML",
+        "MATERIAL": 72141231,
+        "QUANTITY": 6,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/02/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "COPA DE IMPACTO 46MM",
+        "P": "72141231 - Bocallave o dado; TIPO DE BOCA: COPA DE IMPACTO; MEDIDA DE BOCA: 46 mm; MEDIDA DE CUADRO: 1 \"; TIPO DE DADO: 1\"; Marca 1: PROTO; N-p arte 1: J10046ML",
+        "MATERIAL": 72141231,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/03/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "JUEGO LLAVES ALLEN EKLIND 33910",
+        "P": "55028206 - JUEGO DE LLAVES TIPO ALLEN; PRESENTACIÓN: JUEGO DE LLAVES ALLEN TIPO T MEDIDA EXTREMO (MM/PLG): VARIAS; RANGO DE DIMENSIONES: 3/32\" A 3/8 \"; CA NTIDAD DE LLAVES: 10; FABRICANTE 1: EKLIND; N-PARTE 1: 33910",
+        "MATERIAL": 55028206,
+        "BRAND": "EKLIND",
+        "QUANTITY": 2,
+        "Unit of measure": "JUE - Kit"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/15/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "ESCALERA TIPO TIJERA C/PLATAFORMA 1.2MT",
+        "P": "55016991 - ESCALERA DE USO GENERAL; TIPO: TIJERA CON PLATAFORMA; MATERIAL: FIBRA DE VIDRIO; LONGITUD NOMINAL: 1.2 M; PESO: 17 KG; USO: ELECTRICO TIPO I; CA PACIDAD: 114 KGS; 4 PASOS; SUBIDA POR AMBOS LADOS; FABRICANTE 1: ESCALERAS DE COLOMBIA; N-PARTE 1: TFPL 1.2",
+        "MATERIAL": 55016991,
+        "BRAND": "ESCALERAS DE COLOMBIA",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 7,
+      "item_word": 6,
+      "datos": {
+        "Item": 6,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/15/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "ESCALERA TIPO TIJERA C/PLATAFORMA 1.2MT",
+        "P": "55016991 - ESCALERA DE USO GENERAL; TIPO: TIJERA CON PLATAFORMA; MATERIAL: FIBRA DE VIDRIO; LONGITUD NOMINAL: 1.2 M; PESO: 17 KG; USO: ELECTRICO TIPO I; CA PACIDAD: 114 KGS; 4 PASOS; SUBIDA POR AMBOS LADOS; FABRICANTE 1: ESCALERAS DE COLOMBIA; N-PARTE 1: TFPL 1.2",
+        "MATERIAL": 55016991,
+        "BRAND": "ESCALERAS DE COLOMBIA",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 8,
+      "item_word": 7,
+      "datos": {
+        "Item": 7,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/25/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "SOCKET BRISTOL IMPACTO 8MM CUADR. 1/2\"",
+        "P": "72140654 - Bocallave o dado; MEDIDA DE BOCA: 8 mm; MEDIDA DE CUADRO: 1/2 \"; ACERO ALEADO - TERMOTRATADO; Marca 1: PROTO; N-parte 1: J7441-8M",
+        "MATERIAL": 72140654,
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 9,
+      "item_word": 8,
+      "datos": {
+        "Item": 8,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/02/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "SOCKET BRISTOL IMPACTO 10MM CUADR. 1/2\"",
+        "P": "72140682 - Bocallave o dado; MEDIDA DE BOCA: 10 mm; MEDIDA DE CUADRO: 1/2 \"; ACERO ALEADO - TERMOTRATADO; Marca 1: PROTO; N-parte 1: J7441-10M",
+        "MATERIAL": 72140682,
+        "QUANTITY": 3,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 10,
+      "item_word": 9,
+      "datos": {
+        "Item": 9,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/02/2026",
+        "Comprador": "Oswaldo RIBON",
+        "REFERENCE": "CAT3 367",
+        "DESCRIPTION SHORT": "DADO DE IMPACTO ENT 3/4\" X ALLEN 17MM",
+        "P": "72133733 - BOCALLAVE O DADO; TIPO DE BOCA: HEXAGONAL; MEDIDA DE BOCA: 17 MM; MEDIDA DE CUADRO: 3/4 IN; TIPO DE DADO: IMPACTO; LARGO TOTAL: 3-1/2 IN; FABRICANTE 1: SNAP-ON; N-PARTE 1: 35817; MODELO 1: CAT3 367",
+        "MATERIAL": 72133733,
+        "BRAND": "SNAP-ON",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 11,
+      "item_word": 10,
+      "datos": {
+        "Item": 10,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/08/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "LLAVE MIXTA 19MM",
+        "P": "72123185 - Llave fija; LLAVE MIXTA 19MM",
+        "MATERIAL": 72123185,
+        "QUANTITY": 6,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 12,
+      "item_word": 11,
+      "datos": {
+        "Item": 11,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/02/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "BROCHA CERDA VULCANIZADA 1\" PICASSO",
+        "P": "55017473 - PINCEL O BROCHA; TIPO: BROCHA; MATERIAL: CERDA VULCANIZADA; NUMERO: 1; A NCHO/DIAMETRO: 1 IN; FABRICANTE 1: GOYA; FABRICANTE 2: INCOLMA",
+        "MATERIAL": 55017473,
+        "BRAND": "GOYA",
+        "QUANTITY": 12,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 13,
+      "item_word": 12,
+      "datos": {
+        "Item": 12,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/02/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "ESCALERA ALUMINIO TIJERA 2,1M",
+        "P": "72119433 - Escalera de uso general; TIPO: TIJERA; MATERIAL: ALUMINIO; LONGITUD NOMINAL: 2,10 m; LONGITUD TOTAL: 2,10 m; ANCHO BASE: 1 m; ANCHO BASE MAXIMA: 1 m; PESO: 8 kg",
+        "MATERIAL": 72119433,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 14,
+      "item_word": 13,
+      "datos": {
+        "Item": 13,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "PINZA SACA CLIP 7\" REF.393 PROTO EXTER.",
+        "P": "55016473 - PINZA; PINZA SACA CLIP DE 7\" REF.393 PROTO EXTERNAL",
+        "MATERIAL": 55016473,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 15,
+      "item_word": 14,
+      "datos": {
+        "Item": 14,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/02/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "PINZA PRENSA TIPO C L.8\"",
+        "P": "72049116 - PINZA; TIPO: PRENSA TIPO C 8 \"; FABRICANTE 1: STANLEY; N-PARTE 1: 83-508",
+        "MATERIAL": 72049116,
+        "BRAND": "STANLEY",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 16,
+      "item_word": 15,
+      "datos": {
+        "Item": 15,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/08/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "BROCHA CERDA VULCANIZADA 4\"",
+        "P": "72118100 - PINCEL O BROCHA; TIPO: BROCHA RECTA; MATERIAL: CERDA VULCANIZADA; NUMERO : 4; ANCHO/DIAMETRO: 4 IN; FABRICANTE 1: PICASSO",
+        "MATERIAL": 72118100,
+        "BRAND": "PICASSO",
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 17,
+      "item_word": 16,
+      "datos": {
+        "Item": 16,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/02/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "MACHUELO 1/2\" UNC",
+        "P": "72123425 - MACHO PARA ROSCAR A MANO; TIPO DE ROSCA: UNC; DIAMETRO DE ROSCA: 1/2 IN PASO: 13 TPI; PIEZAS POR SERIE: 1; MATERIAL: ACERO RAPIDO; Otras Marcas: DORMER, CLE-LINE; FABRICANTE 1: KEX; FABRICANTE 2: POLAND; FABRICANTE 3: SOMTA",
+        "MATERIAL": 72123425,
+        "BRAND": "KEX",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 18,
+      "item_word": 17,
+      "datos": {
+        "Item": 17,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/02/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "PINZA PINES HAZET 1846B-1",
+        "P": "72123236 - PINZA; TIPO: PARA ANILLO ELASTICO DE SEGURIDAD; LONGITUD: 14 MM; FABRICANTE 1: HAZET; N-PARTE 1: 1846B-1",
+        "MATERIAL": 72123236,
+        "BRAND": "HAZET",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398347",
+      "fila": 19,
+      "item_word": 18,
+      "datos": {
+        "Item": 18,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398347,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/02/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "LLAVE TUBERIA 36\"",
+        "P": "72123218 - LLAVE AJUSTABLE; LLAVE TUBERIA 36\"",
+        "MATERIAL": 72123218,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 1,
+      "descripcion": "KIT REPARACION HELICOIL PLUS M10X1.50",
+      "motivo": "Ya existe la hoja '5398349'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 2,
+      "descripcion": "TOR HEX PUNTA REBAJADA M20X2,5X80 A2",
+      "motivo": "Ya existe la hoja '5398349'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 3,
+      "descripcion": "TORNILLO SOCKET M12 X 1.75 X 110 MM",
+      "motivo": "Ya existe la hoja '5398349'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 4,
+      "descripcion": "ARANDELA DE PRESION;M20; DIN 127",
+      "motivo": "Ya existe la hoja '5398349'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 5,
+      "descripcion": "TORNILLO M8X1,25X25 MM DIN933-ISO4762",
+      "motivo": "Ya existe la hoja '5398349'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 6,
+      "descripcion": "TORNILLO BRISTOL INOX M12X50 UNI 5931",
+      "motivo": "Ya existe la hoja '5398349'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 7,
+      "descripcion": "TORNILLO M5X0,8X25 MM DIN912-ISO4762",
+      "motivo": "Ya existe la hoja '5398349'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 8,
+      "descripcion": "TORNILLO M5X0,8X25 MM DIN912-ISO4762",
+      "motivo": "Ya existe la hoja '5398349'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 9,
+      "descripcion": "TORNILLO M5X0,8X25 MM DIN912-ISO4762",
+      "motivo": "Ya existe la hoja '5398349'"
+    }
+  ]
+}

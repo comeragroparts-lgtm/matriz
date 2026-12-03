@@ -1,0 +1,71 @@
+{
+  "fecha_ejecucion": "11/09/2026 08:42:30 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261109-084230.xlsx",
+  "hojas_creadas": [
+    "5418636"
+  ],
+  "words_generados": [
+    "5418636.docx"
+  ],
+  "imagenes": 1,
+  "total_agregados": 2,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5418636",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418636,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "VENTILADORES",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "03/28/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "VENTILADOR AXIAL MONOFASIC NMB 15038PB",
+        "P": "45032845 - VENTILADOR; TIPO: AXIAL; TIPO DE MONTAJE: PARED; CAUDAL: 6 M3/MIN; POTEN CIA: 35 W; VELOCIDAD: 3200 RPM; TENSION ELECTRICA: 230 V; DIAMETRO DE AS PA: 145 MM; FABRICANTE 1: NMB; N-PARTE 1: 15038PB-B3L-EP-00",
+        "MATERIAL": 45032845,
+        "BRAND": "NMB",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5418636",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418636,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "VENTILADORES",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "03/28/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "VENTILADOR AXIAL MONOFASIC NMB 15038PB",
+        "P": "45032845 - VENTILADOR; TIPO: AXIAL; TIPO DE MONTAJE: PARED; CAUDAL: 6 M3/MIN; POTEN CIA: 35 W; VELOCIDAD: 3200 RPM; TENSION ELECTRICA: 230 V; DIAMETRO DE AS PA: 145 MM; FABRICANTE 1: NMB; N-PARTE 1: 15038PB-B3L-EP-00",
+        "MATERIAL": 45032845,
+        "BRAND": "NMB",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

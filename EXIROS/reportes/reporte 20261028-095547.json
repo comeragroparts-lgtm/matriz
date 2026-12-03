@@ -1,0 +1,143 @@
+{
+  "fecha_ejecucion": "10/28/2026 09:55:47 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261028-095547.xlsx",
+  "hojas_creadas": [
+    "5412749"
+  ],
+  "words_generados": [
+    "5413027.docx",
+    "5412656.docx",
+    "5413026.docx",
+    "5413018.docx",
+    "5412757.docx",
+    "5413017.docx",
+    "5412749.docx"
+  ],
+  "imagenes": 7,
+  "total_agregados": 1,
+  "total_omitidos": 12,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 7",
+      "hoja": "5412749",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/28/2026",
+        "Fecha solicitud": "10/28/2026",
+        "No. de Licitacion": 5412749,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "PINTURAS P/ACABADO E IDENTIFICACION",
+        "Fecha de cierre": "11/03/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/27/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "TINTA;IMAJE DE M;NEGRA 5157E",
+        "P": "39002264 - PINTURA PARA ESTARCIDO; COLOR: NEGRO; PROVEEDOR DE REFERENCIA: MARKEM-IM AJE; CODIGO DE REFERENCIA: 5157E; NO. DE PARTE EQUIVALENTE: 1100-BK TINTA: DE IMPRESION LIQUIDO FLAMABLE: UN-1210 SANIDAD: 2 INFLAMABILIDAD: 3 ESTABILIDAD: 0 PROTECCION PERSONAL: B; FABRICANTE 1: IMAJE; N-PARTE 1: 5157E",
+        "MATERIAL": 39002264,
+        "BRAND": "IMAJE",
+        "QUANTITY": 3,
+        "Unit of measure": "L - Liter"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 1,
+      "descripcion": "TOR HEX PUNTA REBAJADA M24X3X80 A2",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 2,
+      "descripcion": "TUERCA EXAG.AUTOBLOQUEANTE M30 DIM 985 8",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 3,
+      "descripcion": "TOR BRISTOL CAB CILINDRICA M16X130 8,8",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 4,
+      "descripcion": "KIT INSERTO ROSC MCMASTER-CARR 91732A961",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 5,
+      "descripcion": "TUERCA EXAG.AUTOBLOQUEANTE M20 DIN 985 8",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 6,
+      "descripcion": "TOR BRISTOL CAB CILINDRICA M16X130 8,8",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5412656,
+      "item": 1,
+      "descripcion": "QUEMADOR PILOTO AST-40",
+      "motivo": "Ya existe la hoja '5412656'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413026,
+      "item": 1,
+      "descripcion": "MOTOR TOOL DW-887 DEWALT",
+      "motivo": "Ya existe la hoja '5413026'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413026,
+      "item": 2,
+      "descripcion": "BROCHA CERDA VULCANIZADA 4\"",
+      "motivo": "Ya existe la hoja '5413026'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5413018,
+      "item": 1,
+      "descripcion": "TALONARIO ANALISIS PREVIO DE RIESGOS",
+      "motivo": "Ya existe la hoja '5413018'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5412757,
+      "item": 1,
+      "descripcion": "GRA-200325 ACOPLE",
+      "motivo": "Ya existe la hoja '5412757'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5413017,
+      "item": 1,
+      "descripcion": "BRAZO COLECTOR LINEA 310990",
+      "motivo": "Ya existe la hoja '5413017'"
+    }
+  ]
+}

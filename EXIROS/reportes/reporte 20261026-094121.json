@@ -1,0 +1,128 @@
+{
+  "fecha_ejecucion": "10/26/2026 09:41:21 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261026-094121.xlsx",
+  "hojas_creadas": [
+    "5411431"
+  ],
+  "words_generados": [
+    "5411250.docx",
+    "5411248.docx",
+    "5411438.docx",
+    "5411176.docx",
+    "5411246.docx",
+    "5411177.docx",
+    "5411431.docx"
+  ],
+  "imagenes": 7,
+  "total_agregados": 1,
+  "total_omitidos": 10,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 7",
+      "hoja": "5411431",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/26/2026",
+        "Fecha solicitud": "10/26/2026",
+        "No. de Licitacion": 5411431,
+        "Cliente": "Tx Colombia/Puerto Tejada",
+        "Nombre petición": "MATERIALES P/LIMPIEZA YSANITARIOS",
+        "Fecha de cierre": "10/30/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/26/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "SALCHICHA ABSORBENTE GF100",
+        "P": "71259094 - MATERIAL ABSORBENTE PARA FLUIDO; TIPO: SALCHICHA ABSORBENTE DE 1,20 MTS X 3\" DE DIÁMETRO; PRESENTACIÓN: CAJA CON 16 PIEZAS; PARA QUÍMICOS; FABRICANTE 1: GREEN STUFF; N-PARTE 1: GF100",
+        "MATERIAL": 71259094,
+        "BRAND": "GREEN STUFF",
+        "QUANTITY": 20,
+        "Unit of measure": "JUE - Kit"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5411250,
+      "item": 1,
+      "descripcion": "BOMBA INMERSIÓN TC 63/560-Z + 002",
+      "motivo": "Ya existe la hoja '5411250'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5411250,
+      "item": 2,
+      "descripcion": "TAPON 1\" GAS (TO DRAW)",
+      "motivo": "Ya existe la hoja '5411250'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5411248,
+      "item": 1,
+      "descripcion": "INDICADOR TUERCA 40MM CHECKPOINT CPY40",
+      "motivo": "Ya existe la hoja '5411248'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5411438,
+      "item": 1,
+      "descripcion": "REJILLA P/COPLE FALK TIPO T10-1070T,",
+      "motivo": "Ya existe la hoja '5411438'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5411438,
+      "item": 2,
+      "descripcion": "REJILLA P/COPLE FALK TIPO T10-1070T,",
+      "motivo": "Ya existe la hoja '5411438'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5411176,
+      "item": 1,
+      "descripcion": "MONITOR CORRIENTE METALTEX DCI2AD-W",
+      "motivo": "Ya existe la hoja '5411176'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5411246,
+      "item": 1,
+      "descripcion": "PLACA AISL GPO3 1150X75X75X6 ANGULAR",
+      "motivo": "Ya existe la hoja '5411246'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5411246,
+      "item": 2,
+      "descripcion": "CINTA AISLANTE 3M COLOR VERDE",
+      "motivo": "Ya existe la hoja '5411246'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5411246,
+      "item": 3,
+      "descripcion": "CINTA AISLANTE 3M COLOR AMARILLO",
+      "motivo": "Ya existe la hoja '5411246'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5411177,
+      "item": 1,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5411177'"
+    }
+  ]
+}

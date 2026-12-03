@@ -1,0 +1,199 @@
+{
+  "fecha_ejecucion": "09/28/2026 09:25:47 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7",
+    "Texto pegado 8",
+    "Texto pegado 9"
+  ],
+  "estado": "error: el Excel estaba abierto, no se guardó nada",
+  "respaldo": null,
+  "hojas_creadas": [
+    "5396982"
+  ],
+  "words_generados": [
+    "5396982.docx"
+  ],
+  "total_agregados": 2,
+  "total_omitidos": 17,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 9",
+      "hoja": "5396982",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5396982,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "BOMBAS",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/04/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "BOMBA GRUNDFOS MTH 8-8/2 A-W-A-AQQV",
+        "P": "42014676 - BOMBA A TURBINA (CENTRIFUGA); PRESION MAXIMA DE TRABAJO: 10 BAR; CAUDAL: 133 L/MIN; VELOCIDAD NOMINAL: 2855 RPM; TIPO DE MONTAJE: VERTICAL; DIAM ETRO DE SALIDA: 3/4 IN; FLUIDOS: ACEITE - AGUA; B Bomba centrífuga multietapa, inmersible, autocebante para instalación vertical en tanques, etc.La bomba tiene las siguientes características:Longitud de instalación según DIN 5440. Impulsores, cámaras intermedias y estrias los ejes están hechos de acero inoxidable.Sello mecánico del eje según la EN 12756.La bomba está acoplada estrechamente a un motor trifásico. Marca Grundfos, Referencia MTH 8-8/2 A-W-A-AQQV; FABRICANTE 1: GRUNDFOS; N-PARTE 1: MTH 8-8/2 A-W-A-AQQV",
+        "MATERIAL": 42014676,
+        "BRAND": "GRUNDFOS",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 9",
+      "hoja": "5396982",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5396982,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "BOMBAS",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/04/2027",
+        "Comprador": "Marianita GIRALDO",
+        "REFERENCE": "LPH6SA-VTC3-XXX",
+        "DESCRIPTION SHORT": "BOMBA PULSATRON SERIE E+ LPH6SA-VTC3-XXX",
+        "P": "42010657 - BOMBA A DIAFRAGMA; DIAMETRO DE ASPIRACION: 1/2 IN; PRESION MAXIMA DE TRA BAJO: 100 PSI; CAUDAL NOMINAL: 120 GAL/D; TIPO DE FUNCIONAMIENTO: PISTON FLUIDOS: VARIOS; FABRICANTE 1: PULSAFEEDER; N-PARTE 1: LPH6SA-VTC3-XXX; MODELO 1: LPH6SA-VTC3-XXX",
+        "MATERIAL": 42010657,
+        "BRAND": "PULSAFEEDER",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 1,
+      "descripcion": "BOCALLAVE HEX. ENC. 1\" 22X90MM",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 2,
+      "descripcion": "MACHETE PULIDO CON CACHA",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 3,
+      "descripcion": "BIT ALLEN 6 MM SLOKY 0-TPK-B03-H060-50-X",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 4,
+      "descripcion": "CABEZAL P/ROSC.DE 1\"NPT RIDGID 12R(37400",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396926,
+      "item": 5,
+      "descripcion": "PISTOLA_P/PINTAR_SPRAYED",
+      "motivo": "Ya existe la hoja '5396926'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5397007,
+      "item": 1,
+      "descripcion": "CINTA TEFLON",
+      "motivo": "Ya existe la hoja '5397007'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5397157,
+      "item": 1,
+      "descripcion": "ELECTRODO;ARCAIR;1/4 X 12",
+      "motivo": "Ya existe la hoja '5397157'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5397156,
+      "item": 1,
+      "descripcion": "RUEDA CON SOPORTE REF.4PU45A",
+      "motivo": "Ya existe la hoja '5397156'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5397156,
+      "item": 2,
+      "descripcion": "ATOMIZADOR DE 500 ML,DE PLASTICO",
+      "motivo": "Ya existe la hoja '5397156'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5396925,
+      "item": 1,
+      "descripcion": "TORNILLO SOCKET M16X30 MM",
+      "motivo": "Ya existe la hoja '5396925'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5396925,
+      "item": 2,
+      "descripcion": "KIT REP. INSERTOS HELICOIL M12X1.5X1.5D",
+      "motivo": "Ya existe la hoja '5396925'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5396925,
+      "item": 3,
+      "descripcion": "TORNILLO BRISTOL 7/16\" X 2-1/2\"",
+      "motivo": "Ya existe la hoja '5396925'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5396925,
+      "item": 4,
+      "descripcion": "TORNILLO CAB. AVELLANADA M10X 20 MM",
+      "motivo": "Ya existe la hoja '5396925'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5396925,
+      "item": 5,
+      "descripcion": "TORNILLO HEX.NC 5/8\"X3-1/2\" ROS.CORRIDA",
+      "motivo": "Ya existe la hoja '5396925'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5397181,
+      "item": 1,
+      "descripcion": "CORNETA PARA CARRO 24 VDC",
+      "motivo": "Ya existe la hoja '5397181'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5397177,
+      "item": 1,
+      "descripcion": "TORCOMETRO PROTO C/CUADRANTE 1/2 RF-6016",
+      "motivo": "Ya existe la hoja '5397177'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5397159,
+      "item": 1,
+      "descripcion": "LINTERNA MAGLITE MODELO RL1019",
+      "motivo": "Ya existe la hoja '5397159'"
+    }
+  ]
+}

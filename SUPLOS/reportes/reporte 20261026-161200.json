@@ -1,0 +1,38 @@
+{
+  "fecha_ejecucion": "10/26/2026 04:12:00 PM",
+  "plantilla": "Formato comercial procesos de licitación.docx",
+  "planos": [
+    "plano.docx",
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "total_generados": 1,
+  "total_omitidos": 2,
+  "generados": [
+    {
+      "plano": "Texto pegado 2",
+      "proceso": "OSCBT-0724-2026",
+      "archivo": "Formato comercial - OSCBT-0724-2026.docx",
+      "datos": {
+        "Cliente/ Razón social": "Aguas de Cartagena",
+        "Número del proceso / licitación": "OSCBT-0724-2026",
+        "Nombre del proceso": "SUMINISTRO DE ELEMENTOS DE FERRETERÍA PARA EL ÁREA DE GESTIÓN SOCIAL,",
+        "Fecha y hora límite de entrega": "29 de Octubre del 2026 / 15:00:00",
+        "Fecha límite para preguntas": "29 de Octubre del 2026 / 15:00:00",
+        "Nombre comprador": "Liseth Carolina Zuniga Sanchez"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "plano": "plano.docx",
+      "proceso": "OSCBT-0670-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0670-2026.docx'"
+    },
+    {
+      "plano": "Texto pegado 1",
+      "proceso": "OSCBT-0723-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0723-2026.docx'"
+    }
+  ]
+}

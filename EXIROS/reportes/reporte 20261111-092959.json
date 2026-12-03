@@ -1,0 +1,176 @@
+{
+  "fecha_ejecucion": "11/11/2026 09:29:59 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261111-092959.xlsx",
+  "hojas_creadas": [
+    "5419683"
+  ],
+  "words_generados": [
+    "5419613.docx",
+    "5419670.docx",
+    "5419683.docx"
+  ],
+  "imagenes": 6,
+  "total_agregados": 5,
+  "total_omitidos": 4,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5419683",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/11/2026",
+        "Fecha solicitud": "11/11/2026",
+        "No. de Licitacion": 5419683,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/17/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/11/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "LANZA PULVERIZADORA KARCHER 4.112-006",
+        "P": "55051628 - HERRAMIENTA MANUAL OTRO TIPO; TIPO: LANZA PULVERIZADORA; MATERIAL: ACERO INOXIDABLE; Lanz Lanza pulverizadora de 850 mm de longitud. Giratoria bajo presión 360º. Material de acero inoxidable con acoplamiento manual de rosca.Máx. presión de trabajo (bar)300Longitud (mm)840Temperatura (°C)máx. 155Rosca de empalmeEASY!LockEmpuñaduragiratoriaPeso (con embalaje) (kg)0,9; FABRICANTE 1: KARCHER; N-PARTE 1: 4.112-006",
+        "MATERIAL": 55051628,
+        "BRAND": "KARCHER",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5419683",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/11/2026",
+        "Fecha solicitud": "11/11/2026",
+        "No. de Licitacion": 5419683,
+        "Cliente": "Tx Colombia/Puerto Tejada",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/17/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/13/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "PORTA CINCEL MANOS LIBRES MCA. PROTO",
+        "P": "72097247 - HERRAMIENTA MANUAL OTRO TIPO; TIPO: PORTA CINCEL MANOS LIBRES; MATERIAL: METAL- PLASTICO; HERRAMIENTA DE MANO SEGURIDAD; FABRICANTE 1: PROTO; N-PARTE 1: J2108",
+        "MATERIAL": 72097247,
+        "BRAND": "PROTO",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5419683",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "11/11/2026",
+        "Fecha solicitud": "11/11/2026",
+        "No. de Licitacion": 5419683,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/17/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/13/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "LLAVE SPEEDY DOBLE RATCHET 3/4\"",
+        "P": "55050860 - LLAVE FIJA; TIPO: MIXTA DOBLE RACHET; MEDIDA MINIMA: 3/4 \"; FABRICANTE 1: SATA; N-PARTE 1: ST43508",
+        "MATERIAL": 55050860,
+        "BRAND": "SATA",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5419683",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "11/11/2026",
+        "Fecha solicitud": "11/11/2026",
+        "No. de Licitacion": 5419683,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/17/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/13/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "LLAVE MIXTA 1/2'' SPEEDY SATA ST43504",
+        "P": "55050859 - LLAVE FIJA; TIPO: MIXTA DOBLE RACHET; MEDIDA MINIMA: 1/2 IN; Fabricado en Acero Cr-V para mayor resistencia - Acabado cromado tipo espejo que ayuda a evitar la oxidación - Tecnología Surface Drive®, protege la arista del tornillo y la planitud de la herramienta; FABRICANTE 1: SATA; N-PARTE 1: ST43504",
+        "MATERIAL": 55050859,
+        "BRAND": "SATA",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5419683",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "11/11/2026",
+        "Fecha solicitud": "11/11/2026",
+        "No. de Licitacion": 5419683,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/17/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/29/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "PISTOLA_P/PINTAR_SPRAYED",
+        "P": "72123583 - HERRAMIENTA MANUAL OTRO TIPO; TIPO: PISTOLA_P/PINTAR_SPRAYED",
+        "MATERIAL": 72123583,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5419613,
+      "item": 1,
+      "descripcion": "REDUCCION BUJE CONDUIT 3/4 X 1/2",
+      "motivo": "Ya existe la hoja '5419613'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5419613,
+      "item": 2,
+      "descripcion": "REDUCCION BUJE CONDUIT 1 A 3/4\"",
+      "motivo": "Ya existe la hoja '5419613'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5419613,
+      "item": 3,
+      "descripcion": "REDUCCION BUJE CONDUIT 1 A 3/4\"",
+      "motivo": "Ya existe la hoja '5419613'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5419670,
+      "item": 1,
+      "descripcion": "LLAVE TUBERIA 14\"",
+      "motivo": "Ya existe la hoja '5419670'"
+    }
+  ]
+}

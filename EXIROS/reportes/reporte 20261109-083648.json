@@ -1,0 +1,307 @@
+{
+  "fecha_ejecucion": "11/09/2026 08:36:48 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261109-083648.xlsx",
+  "hojas_creadas": [
+    "5418634"
+  ],
+  "words_generados": [
+    "5418640.docx",
+    "5418739.docx",
+    "5418730.docx",
+    "5418727.docx",
+    "5418632.docx",
+    "5418634.docx",
+    "5418634.docx"
+  ],
+  "imagenes": 14,
+  "total_agregados": 7,
+  "total_omitidos": 15,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5418634",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418634,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/22/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "LLAVE MIXTA DE 1/2\"(97) 86-835",
+        "P": "55016545 - LLAVE FIJA; LLAVE MIXTA DE 1/2\"(97) 86-835",
+        "MATERIAL": 55016545,
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5418634",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418634,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/17/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "BROCHA CERDA VULCANIZADA 5\" PICASSO",
+        "P": "55017479 - PINCEL O BROCHA; TIPO: BROCHA RECTA; MATERIAL: CERDA VULCANIZADA; NUMERO : 5; ANCHO/DIAMETRO: 5 IN; FABRICANTE 1: GOYA; FABRICANTE 2: INCOLMA",
+        "MATERIAL": 55017479,
+        "BRAND": "GOYA",
+        "QUANTITY": 8,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5418634",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418634,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/13/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "BROCHA CERDA VULCANIZADA 3\"",
+        "P": "72118099 - PINCEL O BROCHA; TIPO: BROCHA RECTA; MATERIAL: CERDA VULCANIZADA NUMERO: 3; ANCHO/DIAMETRO: 3 IN",
+        "MATERIAL": 72118099,
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5418634",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418634,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/20/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "LLAVE MIXTA 19MM",
+        "P": "72123185 - Llave fija; LLAVE MIXTA 19MM",
+        "MATERIAL": 72123185,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5418634",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418634,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/10/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "LLAVE MIXTA 3/4\"",
+        "P": "55037320 - LLAVE FIJA; TIPO: MIXTA; MEDIDA MINIMA: 3/4 IN; MEDIDA MAXIMA: 3/4 IN; FABRICANTE 1: STANLEY; N-PARTE 1: 86-839",
+        "MATERIAL": 55037320,
+        "BRAND": "STANLEY",
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5418634",
+      "fila": 7,
+      "item_word": 6,
+      "datos": {
+        "Item": 6,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418634,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/10/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "BOLSO PORTA HERRAM. STANLEY FAT MAX 19\"",
+        "P": "55037111 - CARTUCHERA PORTAHERRAMIENTA; MATERIAL: POLIESTER; ANCHO: 15-1/2 IN; LONG ITUD: 8-1/2 IN; USO: PARA PORTAR LAS HERRAMIENTAS MANUALES. LONGITUD 19\" ; ANCHO: 15-1/2\"; ALTO: 8-1/2\"; COLOR: NEGRO, GRIS Y AMARILLO; MATERIAL MANGO AGARRE: GOMA; FABRICANTE 1: STANLEY; N-PARTE 1: 501200M",
+        "MATERIAL": 55037111,
+        "BRAND": "STANLEY",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5418634",
+      "fila": 8,
+      "item_word": 7,
+      "datos": {
+        "Item": 7,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418634,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/12/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "SOCKET BRISTOL IMPACTO 10MM CUADR. 1/2\"",
+        "P": "72140682 - Bocallave o dado; MEDIDA DE BOCA: 10 mm; MEDIDA DE CUADRO: 1/2 \"; ACERO ALEADO - TERMOTRATADO; Marca 1: PROTO; N-parte 1: J7441-10M",
+        "MATERIAL": 72140682,
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5418640,
+      "item": 1,
+      "descripcion": "LIJA AGUA 320",
+      "motivo": "Ya existe la hoja '5418640'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5418640,
+      "item": 2,
+      "descripcion": "FLAPPER WHEEL;4 IN;RUED Y DISC",
+      "motivo": "Ya existe la hoja '5418640'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5418640,
+      "item": 3,
+      "descripcion": "LIJA AGUA 400",
+      "motivo": "Ya existe la hoja '5418640'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5418640,
+      "item": 4,
+      "descripcion": "DISCO FLAPPER GR 80 4-1/2\"X7/8\" 15R458",
+      "motivo": "Ya existe la hoja '5418640'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5418739,
+      "item": 1,
+      "descripcion": "ACTUADOR AJUSTABLE EUCHNER A-C40-113869",
+      "motivo": "Ya existe la hoja '5418739'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5418730,
+      "item": 1,
+      "descripcion": "RELAU SCHRACK RT424024 2NO 2NC",
+      "motivo": "Ya existe la hoja '5418730'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5418727,
+      "item": 1,
+      "descripcion": "INDICADOR TUERCA 41MM CHECKPOINT CPY41",
+      "motivo": "Ya existe la hoja '5418727'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5418632,
+      "item": 1,
+      "descripcion": "HRR ELECTRODO INFERIOR SMA03 32X32X47.6",
+      "motivo": "Ya existe la hoja '5418632'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5418634,
+      "item": 1,
+      "descripcion": "LLAVE MIXTA DE 1/2\"(97) 86-835",
+      "motivo": "Ya existe la hoja '5418634'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5418634,
+      "item": 2,
+      "descripcion": "BROCHA CERDA VULCANIZADA 5\" PICASSO",
+      "motivo": "Ya existe la hoja '5418634'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5418634,
+      "item": 3,
+      "descripcion": "BROCHA CERDA VULCANIZADA 3\"",
+      "motivo": "Ya existe la hoja '5418634'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5418634,
+      "item": 4,
+      "descripcion": "LLAVE MIXTA 19MM",
+      "motivo": "Ya existe la hoja '5418634'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5418634,
+      "item": 5,
+      "descripcion": "LLAVE MIXTA 3/4\"",
+      "motivo": "Ya existe la hoja '5418634'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5418634,
+      "item": 6,
+      "descripcion": "BOLSO PORTA HERRAM. STANLEY FAT MAX 19\"",
+      "motivo": "Ya existe la hoja '5418634'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5418634,
+      "item": 7,
+      "descripcion": "SOCKET BRISTOL IMPACTO 10MM CUADR. 1/2\"",
+      "motivo": "Ya existe la hoja '5418634'"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "fecha_ejecucion": "10/28/2026 09:41:09 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261028-094109.xlsx",
+  "hojas_creadas": [
+    "5413026"
+  ],
+  "words_generados": [
+    "5413027.docx",
+    "5412656.docx",
+    "5413026.docx"
+  ],
+  "imagenes": 3,
+  "total_agregados": 2,
+  "total_omitidos": 7,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5413026",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/28/2026",
+        "Fecha solicitud": "10/28/2026",
+        "No. de Licitacion": 5413026,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/03/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/30/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "MOTOR TOOL DW-887 DEWALT",
+        "P": "72123413 - HERRAMIENTA MANUAL OTRO TIPO; TIPO: MANUAL; MATERIAL: COMERCIAL; RECTIFI CADORA DE MATRIZ DE 1-1/2\" (40MM) USO INDUSTRIAL, VELOCIDAD 25000 RPM, P OTENCIA 350 W, TENSION ELECTRICA 120 VAC / 220 VAC, FRECUENCIA 60 HZ, PE SO 3,25 LB.; FABRICANTE 1: DEWALT; N-PARTE 1: DW-887 1/2\"",
+        "MATERIAL": 72123413,
+        "BRAND": "DEWALT",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5413026",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/28/2026",
+        "Fecha solicitud": "10/28/2026",
+        "No. de Licitacion": 5413026,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/03/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/06/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "BROCHA CERDA VULCANIZADA 4\"",
+        "P": "72118100 - PINCEL O BROCHA; TIPO: BROCHA RECTA; MATERIAL: CERDA VULCANIZADA; NUMERO : 4; ANCHO/DIAMETRO: 4 IN; FABRICANTE 1: PICASSO",
+        "MATERIAL": 72118100,
+        "BRAND": "PICASSO",
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 1,
+      "descripcion": "TOR HEX PUNTA REBAJADA M24X3X80 A2",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 2,
+      "descripcion": "TUERCA EXAG.AUTOBLOQUEANTE M30 DIM 985 8",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 3,
+      "descripcion": "TOR BRISTOL CAB CILINDRICA M16X130 8,8",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 4,
+      "descripcion": "KIT INSERTO ROSC MCMASTER-CARR 91732A961",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 5,
+      "descripcion": "TUERCA EXAG.AUTOBLOQUEANTE M20 DIN 985 8",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 6,
+      "descripcion": "TOR BRISTOL CAB CILINDRICA M16X130 8,8",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5412656,
+      "item": 1,
+      "descripcion": "QUEMADOR PILOTO AST-40",
+      "motivo": "Ya existe la hoja '5412656'"
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "fecha_ejecucion": "11/20/2026 01:27:30 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261120-132730.xlsx",
+  "hojas_creadas": [
+    "5424109"
+  ],
+  "words_generados": [
+    "5424377.docx",
+    "5424109.docx"
+  ],
+  "words_procesados": [
+    "5424377.docx",
+    "5424109.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 4,
+  "total_agregados": 8,
+  "total_omitidos": 2,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5424109",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424109,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "07/07/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "LOCK WASHER MORI SEIKI Y72005A",
+        "P": "Elemento mecanico para maquinas especiales; COMPONENTE: LOCK WASHER; MAQUINA: SL-80; Marca 1: MORI SEIKI; N-parte 1: Y72005A; Modelo 1: AW-05",
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5424109",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424109,
+        "Cliente": "Ferrasa",
+        "Planta": "Barranquilla",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "07/07/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "EJE ROSCA IZQ. NR220",
+        "P": "Elemento mecanico para maquinas especiales; COMPONENTE: EJE ROSCA IZQUIERDA DE BUFFIN; MAQUINA: VITARI MODELO NR220EV MATRICULA 1683 6; Marca 1: VITARI; N-parte 1: 510683590",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5424109",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424109,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/18/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "CUCHILLA PLANA 235 X127.5X35MM",
+        "P": "ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: CUCHILLA PLANA MAQUINA: CIZALLA SINOM; NUMERO DE PLANO: LM.LAC.LAM2.PROC-MDT10135; Cuchillas de 235 X 127.5 X 35mm para corte de material caliente entre 350°C y 750°C con material en movimiento a velocidad entre 2.5 y9 m/Seg.; FABRICANTE 1: VIHA STEEL & FORGING; MODELO 1: Blade - 235x 127.5x35 mm ; FABRICANTE 2: ALLURE ENGINEERING; MODELO 2: AEIPL-235x127.5x35",
+        "BRAND": "VIHA STEEL & FORGING",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5424109",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424109,
+        "Cliente": "Ferrasa",
+        "Planta": "Barranquilla",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "07/07/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "EJE ROSCA IZQ. NR220",
+        "P": "Elemento mecanico para maquinas especiales; COMPONENTE: EJE ROSCA IZQUIERDA DE BUFFIN; MAQUINA: VITARI MODELO NR220EV MATRICULA 1683 6; Marca 1: VITARI; N-parte 1: 510683590",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5424109",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424109,
+        "Cliente": "Ferrasa",
+        "Planta": "Barranquilla",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "03/22/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "EJE ROSCA DER. NR220",
+        "P": "ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: EJE ROSCA DERECH A DE BUFFIN; MAQUINA: VITARI MODELO NR220EV MATRICULA 16836; FABRICANTE 1: VITARI; N-PARTE 1: 510683580",
+        "BRAND": "VITARI",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5424109",
+      "fila": 7,
+      "item_word": 6,
+      "datos": {
+        "Item": 6,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424109,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/20/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "GRA-200325 ACOPLE",
+        "P": "ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: ACOPLE; FABRICANTE 1: GRACO; N-PARTE 1: 200325",
+        "BRAND": "GRACO",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5424109",
+      "fila": 8,
+      "item_word": 7,
+      "datos": {
+        "Item": 7,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424109,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "04/09/2028",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TUBO INSERTO AL6",
+        "P": "ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: TUBO INSERTO; MA QUINA: CMH-3, SISTEMA LUBRICACION; TUBO INSERTO PARA TUBERIA DE 6MM DE D IAMETRO, LARGO 10MM, USADO EN CMH MARCA OKUMA TIPO MA-600HB-R, SERIE 141 260; FABRICANTE 1: SHOWA; N-PARTE 1: AL6; FABRICANTE 2: OKUMA; N-PARTE 2: H0012-0004-35",
+        "BRAND": "SHOWA",
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5424109",
+      "fila": 9,
+      "item_word": 8,
+      "datos": {
+        "Item": 8,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424109,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "07/07/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TUBO INSERTO AL6",
+        "P": "ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: TUBO INSERTO; MA QUINA: CMH-3, SISTEMA LUBRICACION; TUBO INSERTO PARA TUBERIA DE 6MM DE D IAMETRO, LARGO 10MM, USADO EN CMH MARCA OKUMA TIPO MA-600HB-R, SERIE 141 260; FABRICANTE 1: SHOWA; N-PARTE 1: AL6; FABRICANTE 2: OKUMA; N-PARTE 2: H0012-0004-35",
+        "BRAND": "SHOWA",
+        "QUANTITY": 80,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424377,
+      "item": 1,
+      "descripcion": "EJE BOMBA NOWA 10040 D-45",
+      "motivo": "Ya existe la hoja '5424377'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424377,
+      "item": 2,
+      "descripcion": "O-RING PRP158 Ø120.32X2.62 EOV 8-200",
+      "motivo": "Ya existe la hoja '5424377'"
+    }
+  ]
+}

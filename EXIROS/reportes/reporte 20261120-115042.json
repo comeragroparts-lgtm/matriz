@@ -1,0 +1,139 @@
+{
+  "fecha_ejecucion": "11/20/2026 11:50:42 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261120-115042.xlsx",
+  "hojas_creadas": [
+    "5424111"
+  ],
+  "words_generados": [
+    "5421730.docx",
+    "5424111.docx"
+  ],
+  "words_procesados": [
+    "5421730.docx",
+    "5421730.docx",
+    "5424111.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 2,
+  "total_agregados": 4,
+  "total_omitidos": 2,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5424111",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424111,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/27/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "PRENSA DE BANCO NO. 8 MARCA URSUS",
+        "P": "HERRAMIENTA MANUAL OTRO TIPO; TIPO: PRENSA DE BANCO; MATERIAL: HIERRO FU NDIDO; ANCHO DE MORDAZA: 8\"; APERTURA: 8-1/2\"; PESO APROX.: 46 KGS; FABRICANTE 1: STANLEY; N-PARTE 1: 83-132",
+        "BRAND": "STANLEY",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5424111",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424111,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/24/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "REMACHADORA PROFESIONAL 3/32 - 3/16\"",
+        "P": "REMACHADORA MANUAL; TIPO: PROFESIONAL; RANGO DE DIAMETROS: 3/32 - 3/16 \" LARGO 10\", OTRAS MARCAS HOMOLOGADAS: STANLEY, SNAP ON, RIGID.; FABRICANTE 1: SURTEK; N-PARTE 1: 112520; FABRICANTE 2: PROTO; FABRICA NTE 3: STAHLWILLE",
+        "BRAND": "SURTEK",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5424111",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424111,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/16/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "LIMA MEDIA CAÑA 1/2\" X 10\"",
+        "P": "LIMA MANUAL; TIPO: MEDIA CAÑA; LONGITUD: 10 IN; PICADO: BASTARDA; DIAMETRO: 1/2\"; CON MANGO; Otras Marcas: BELLOTA, SURTEK, PROTO, SNAP ON, RIGID, STAHLWILLE; FABRICANTE 1: STANLEY; FABRICANTE 2: BAHCO; FABRICANTE 3: NICHOLSON",
+        "BRAND": "STANLEY",
+        "QUANTITY": 5,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5424111",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424111,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/04/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "JUEGO DE BROCAS CILINDR.1/16\" A 1/22 HSS",
+        "P": "BROCA; JUEGO DE BROCAS CILINDRICAS DE 1/16\" A 1/22 HSS",
+        "QUANTITY": 1,
+        "Unit of measure": "JUE - Kit"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5421730,
+      "item": 1,
+      "descripcion": "MAGNAFLUX REVELADOR SKD-S2 SPOTCHECK",
+      "motivo": "Ya existe la hoja '5421730'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5421730,
+      "item": 1,
+      "descripcion": "MAGNAFLUX REVELADOR SKD-S2 SPOTCHECK",
+      "motivo": "Ya existe la hoja '5421730'"
+    }
+  ]
+}

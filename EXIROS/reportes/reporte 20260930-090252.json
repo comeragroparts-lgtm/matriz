@@ -1,0 +1,154 @@
+{
+  "fecha_ejecucion": "09/30/2026 09:02:52 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6"
+  ],
+  "estado": "error: el Excel estaba abierto, no se guardó nada",
+  "respaldo": null,
+  "hojas_creadas": [
+    "5398469"
+  ],
+  "words_generados": [
+    "5398469.docx"
+  ],
+  "total_agregados": 3,
+  "total_omitidos": 8,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5398469",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398469,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "OTROS INSTRUMENTOS METROLOGICOS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/18/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "FLEXOMETRO 5 M",
+        "P": "72123016 - METRO; TIPO: CINTA METRICA AUTOENROLLABLE; LONGITUD: 5 M; ANCHO: 19 MM MATERIAL: CHAPA METALICA FLEXIBLE - CAJA PLASTICA; FABRICANTE 1: STANLEY; N-PARTE 1: 30-615; FABRICANTE 2: LUFKIN",
+        "MATERIAL": 72123016,
+        "BRAND": "STANLEY",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5398469",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398469,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "OTROS INSTRUMENTOS METROLOGICOS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/18/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "TRANSPORTADOR STARRETT C19",
+        "P": "37002235 - Regla; TRANSPORTADOR; LONGITUD DE REGLA: 6\"; RANGO: 0-180°; Marca 1: STARRETT; N-parte 1: C19",
+        "MATERIAL": 37002235,
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5398469",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398469,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "OTROS INSTRUMENTOS METROLOGICOS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/08/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "FLEXOMETRO 5 M",
+        "P": "72123016 - METRO; TIPO: CINTA METRICA AUTOENROLLABLE; LONGITUD: 5 M; ANCHO: 19 MM MATERIAL: CHAPA METALICA FLEXIBLE - CAJA PLASTICA; FABRICANTE 1: STANLEY; N-PARTE 1: 30-615; FABRICANTE 2: LUFKIN",
+        "MATERIAL": 72123016,
+        "BRAND": "STANLEY",
+        "QUANTITY": 8,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398570,
+      "item": 1,
+      "descripcion": "FILTRO SUCCION FNPT 1/2\"",
+      "motivo": "Ya existe la hoja '5398570'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398570,
+      "item": 2,
+      "descripcion": "PAPEL FILTRANTE DE 50 MIC.",
+      "motivo": "Ya existe la hoja '5398570'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398350,
+      "item": 1,
+      "descripcion": "VENTILADOR NIDEC BETA V M34313-16",
+      "motivo": "Ya existe la hoja '5398350'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5398571,
+      "item": 1,
+      "descripcion": "ACOPLE HIDR 1\" C.C. ACERO",
+      "motivo": "Ya existe la hoja '5398571'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5398571,
+      "item": 2,
+      "descripcion": "SUJETADOR MECANO P/TUBO 1 1/2\"",
+      "motivo": "Ya existe la hoja '5398571'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5398189,
+      "item": 1,
+      "descripcion": "MULTIMETRO FLUKE 117",
+      "motivo": "Ya existe la hoja '5398189'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5398468,
+      "item": 1,
+      "descripcion": "FUSIBLE 170M6301 315 AMP",
+      "motivo": "Ya existe la hoja '5398468'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5398468,
+      "item": 2,
+      "descripcion": "FUSIBLE 170M6712 MCA. BUSSMAN",
+      "motivo": "Ya existe la hoja '5398468'"
+    }
+  ]
+}

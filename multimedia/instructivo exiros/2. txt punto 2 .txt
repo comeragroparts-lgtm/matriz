@@ -1,0 +1,10 @@
+Identificación de nuevas solicitudes en el portal Exiros
+1. Ingresar a Bidding Point: Una vez dentro del portal Supplier Workplace, dirigirse al menú lateral izquierdo, desplegar la opción Biddings y hacer clic en Bidding Point.
+
+2. Consultar las solicitudes abiertas: En la pestaña Open, se visualizará el listado de licitaciones disponibles.
+
+3. Identificar las nuevas solicitudes: Se deberán identificar y abrir las solicitudes correspondientes al día de hoy cuyo número de licitación se encuentre en negrilla.
+
+4. Validar mediante el correo electrónico: Como método alternativo, se pueden consultar las notificaciones de nuevas licitaciones recibidas por correo electrónico y comparar el número de licitación con el registrado en el portal.
+
+5. Abrir la solicitud: Una vez identificada la licitación correspondiente, hacer clic sobre su número para consultar los detalles del requerimiento.

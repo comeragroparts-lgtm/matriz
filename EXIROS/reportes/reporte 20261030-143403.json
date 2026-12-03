@@ -1,0 +1,86 @@
+{
+  "fecha_ejecucion": "10/30/2026 02:34:03 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261030-143403.xlsx",
+  "hojas_creadas": [
+    "5414004"
+  ],
+  "words_generados": [
+    "5414005.docx",
+    "5414004.docx"
+  ],
+  "imagenes": 2,
+  "total_agregados": 2,
+  "total_omitidos": 2,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5414004",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5414004,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ACCESORIOS CONDUIT P/CABLES",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/06/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "CONDULETA COND. T.PESADO T-3/4\" HIERRO",
+        "P": "40027753 - CAJA DE PASO OVALADA SERIE CONDULETS; TIPO DE CONDULET: T; DIAMETRO DE R OSCA: 3/4 IN; TIPO DE ROSCA: NPT; MATERIAL: HIERRO; CON TAPA Y EMPAQUETA DURA; FABRICANTE 1: APPLETON; FABRICANTE 2: CROUSE HINDS; MODELO 2: T28-CG",
+        "MATERIAL": 40027753,
+        "BRAND": "APPLETON",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5414004",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5414004,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "ACCESORIOS CONDUIT P/CABLES",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/15/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "UNION 1/2\" CONDUIT MET",
+        "P": "71644705 - CONEXIÓN U OTRO ACCESORIO PARA CAÑERÍA ELÉCTRICA; COMPONENTE: UNION COND UIT; TALLA/MEDIDA: 1/2 \"; MATERIAL: METALICO",
+        "MATERIAL": 71644705,
+        "QUANTITY": 9,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414005,
+      "item": 1,
+      "descripcion": "KSU-4182032740 SELLO",
+      "motivo": "Ya existe la hoja '5414005'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414005,
+      "item": 2,
+      "descripcion": "KSU-6001853120 FILTRO DE AIRE",
+      "motivo": "Ya existe la hoja '5414005'"
+    }
+  ]
+}

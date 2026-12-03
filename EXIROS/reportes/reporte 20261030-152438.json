@@ -1,0 +1,56 @@
+{
+  "fecha_ejecucion": "10/30/2026 03:24:38 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261030-152438.xlsx",
+  "hojas_creadas": [
+    "5414241"
+  ],
+  "words_generados": [
+    "5414243.docx",
+    "5414241.docx"
+  ],
+  "imagenes": 2,
+  "total_agregados": 1,
+  "total_omitidos": 1,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5414241",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5414241,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "OTROS COMPONENTES OLEONEUMATICOS",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "04/07/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "INDICADOR NIVEL STEED HYDRAULICS LS-3RL",
+        "P": "45088309 - INDICADOR DE NIVEL; TIPO: BARRA PLANA VERTICAL; DIAMETRO DE CONEXIÓN: 79 MM; DIMENSIONES: LARGO: 120MM - ANCHO: 44MM - ESPESOR: 49MM - TEMPERATU RA DE OPERACON: 80ºC; FABRICANTE 1: STEED HYDRAULIC TECHNOLOGY; N-PARTE 1: LS-3RL",
+        "MATERIAL": 45088309,
+        "BRAND": "STEED HYDRAULIC TECHNOLOGY",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414243,
+      "item": 1,
+      "descripcion": "JUNTA ROTATIVA DEUBLIN 2420-023-137",
+      "motivo": "Ya existe la hoja '5414243'"
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "fecha_ejecucion": "11/06/2026 11:59:06 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261106-115906.xlsx",
+  "hojas_creadas": [
+    "5417476"
+  ],
+  "words_generados": [
+    "5417823.docx",
+    "5417477.docx",
+    "5417539.docx",
+    "5417825.docx",
+    "5417766.docx",
+    "5417476.docx"
+  ],
+  "imagenes": 12,
+  "total_agregados": 5,
+  "total_omitidos": 14,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5417476",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/06/2026",
+        "Fecha solicitud": "11/06/2026",
+        "No. de Licitacion": 5417476,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/12/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "07/17/2028",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "PRISIONERO DIN916 M8X12MM",
+        "P": "71747613 - TORNILLO BULON; TYPE: SIN CABEZA CON HEXAGONO INTERIOR Y EXTREMO PLANO THREAD NOMINAL DIAMETER: 8 MM; THREAD TYPE: M8 X 1,25 MM; LENGTH: 12 MM THREAD LENGTH: 12 MM; SCREW NORM: DIN 916; MATERIAL: ACERO ALEADO DE ALT A RESISTENCIA; MECHANICS PROPERTIES TYPE: 12.9; NEGRO",
+        "MATERIAL": 71747613,
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5417476",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/06/2026",
+        "Fecha solicitud": "11/06/2026",
+        "No. de Licitacion": 5417476,
+        "Cliente": "Tx Colombia/Puerto Tejada",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/12/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/23/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TORNILLO AVELLANADO 3/8\" X 1-1/2\"",
+        "P": "72120639 - TORNILLO BULON; TYPE: CABEZA AVELLANADA CON RANURA; THREAD NOMINAL DIAME TER: 3/8 IN; THREAD TYPE: 3/8-16 UNC; LENGTH: 1-1/2 IN; SCREW NORM: ANSI B18.6.3; MATERIAL: ACERO; MECHANICS PROPERTIES TYPE: GRADO 2",
+        "MATERIAL": 72120639,
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5417476",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "11/06/2026",
+        "Fecha solicitud": "11/06/2026",
+        "No. de Licitacion": 5417476,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/12/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/16/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TUERCA HEXAG. AUTOB. M30X1,5 DIN 985",
+        "P": "71736382 - TUERCA; TIPO: HEXAGONAL AUTOBLOCANTE; DIAMETRO NOMINAL ROSCA: 30 MM; TIP O DE ROSCA: M30X1,5; NORMA DE LA TUERCA: DIN 985; MATERIAL: ACERO; TIPOS DE PROPIEDADES MECANICAS: GRADO 2",
+        "MATERIAL": 71736382,
+        "QUANTITY": 12,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5417476",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "11/06/2026",
+        "Fecha solicitud": "11/06/2026",
+        "No. de Licitacion": 5417476,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/12/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/06/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TOR BRISTOL PUNTA CONICA M10X30 45H",
+        "P": "71714877 - TORNILLO BULON; THREAD TYPE: METRICA M10; LENGTH: 30 MM; SCREW NORM: ISO 4027; TOR BRISTOL PUNTA CONICA M10X30 45H",
+        "MATERIAL": 71714877,
+        "QUANTITY": 17,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5417476",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "11/06/2026",
+        "Fecha solicitud": "11/06/2026",
+        "No. de Licitacion": 5417476,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/12/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/08/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TOR BRISTOL CAB CILINDRICA M16X75 8,8",
+        "P": "71714868 - TORNILLO BULON; THREAD TYPE: METRICA M16; LENGTH: 75 MM; SCREW NORM: ISO 4762; TOR BRISTOL CAB CILINDRICA M16X75 8,8",
+        "MATERIAL": 71714868,
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5417823,
+      "item": 1,
+      "descripcion": "UNIDAD COMPRESORA SAMSUNG DS4GJ5080FVA",
+      "motivo": "Ya existe la hoja '5417823'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5417823,
+      "item": 2,
+      "descripcion": "UNIDAD COMPRESORA SAMSUNG DS4GJ5080FVA",
+      "motivo": "Ya existe la hoja '5417823'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5417477,
+      "item": 1,
+      "descripcion": "CUCHILLA PLANA 235 X127.5X35MM",
+      "motivo": "Ya existe la hoja '5417477'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5417477,
+      "item": 2,
+      "descripcion": "SUJETADOR MECANO 2\"",
+      "motivo": "Ya existe la hoja '5417477'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5417477,
+      "item": 3,
+      "descripcion": "CUCHILLO DE CORTE POS.1007 NR350",
+      "motivo": "Ya existe la hoja '5417477'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5417539,
+      "item": 1,
+      "descripcion": "CABLE CON CONECTOR DYNAPAR 1400635 0010",
+      "motivo": "Ya existe la hoja '5417539'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5417539,
+      "item": 2,
+      "descripcion": "CONECTOR ETHERNET PANDUIT CJS6X88TGY",
+      "motivo": "Ya existe la hoja '5417539'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5417539,
+      "item": 3,
+      "descripcion": "CONECTOR ETHERNET PANDUIT CJS6X88TGY",
+      "motivo": "Ya existe la hoja '5417539'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5417825,
+      "item": 1,
+      "descripcion": "CANDADO ROJO PANDUIT 1.5\" GPSL-8MK",
+      "motivo": "Ya existe la hoja '5417825'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5417766,
+      "item": 1,
+      "descripcion": "LLAVE MIXTA 14MM",
+      "motivo": "Ya existe la hoja '5417766'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5417766,
+      "item": 2,
+      "descripcion": "REMACHADORA POP",
+      "motivo": "Ya existe la hoja '5417766'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5417766,
+      "item": 3,
+      "descripcion": "HOMBRESOLO 10\"",
+      "motivo": "Ya existe la hoja '5417766'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5417766,
+      "item": 4,
+      "descripcion": "BROCHA CERDA VULCANIZADA 3\"",
+      "motivo": "Ya existe la hoja '5417766'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5417766,
+      "item": 5,
+      "descripcion": "BROCHA CERDA VULCANIZADA 3\"",
+      "motivo": "Ya existe la hoja '5417766'"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "fecha_ejecucion": "09/28/2026 08:42:22 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "error: el Excel estaba abierto, no se guardó nada",
+  "respaldo": null,
+  "hojas_creadas": [
+    "5396926"
+  ],
+  "words_generados": [
+    "5396926.docx"
+  ],
+  "total_agregados": 5,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5396926",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5396926,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "BOCALLAVE HEX. ENC. 1\" 22X90MM",
+        "P": "55050641 - BOCALLAVE O DADO; TIPO DE BOCA: HEX BIT SOCKET METRIC; MEDIDA DE BOCA: 2 2 MM; MEDIDA DE CUADRO: 1 \"; TIPO DE DADO: METRICA; LARGO TOTAL: 90 MM; FABRICANTE 1: GENIUS TOOLS; N-PARTE 1: 822+2922",
+        "MATERIAL": 55050641,
+        "BRAND": "GENIUS TOOLS",
+        "QUANTITY": 7,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5396926",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5396926,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/01/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "MACHETE PULIDO CON CACHA",
+        "P": "72336437 - HERRAMIENTA MANUAL OTRO TIPO; TIPO: MACHETE; MATERIAL: ACERO LAMINADO Y TEMPLADO; LARGO 14\" CON CACHA.; FABRICANTE 1: TRUPER; N-PARTE 1: T-460-14B",
+        "MATERIAL": 72336437,
+        "BRAND": "TRUPER",
+        "QUANTITY": 5,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5396926",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5396926,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "BIT ALLEN 6 MM SLOKY 0-TPK-B03-H060-50-X",
+        "P": "55051080 - LLAVE TIPO ALLEN; MEDIDA EXTREMO (MM/PLG): 6.0 MM; LONGITUD: 50 MM; BIT ALLEN 6.0MM; FABRICANTE 1: SLOKY; N-PARTE 1: 0-TPK-B03-H060-50-X",
+        "MATERIAL": 55051080,
+        "BRAND": "SLOKY",
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5396926",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5396926,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/01/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "CABEZAL P/ROSC.DE 1\"NPT RIDGID 12R(37400",
+        "P": "72329365 - TERRAJA PARA ROSCAR CON PEINE Y DADO; CABEZAL P/ROSC.DE 1\"NPT RIDGID 12R 37400; FABRICANTE 1: RIDGID; N-PARTE 1: 12R 37400",
+        "MATERIAL": 72329365,
+        "BRAND": "RIDGID",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5396926",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5396926,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/08/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "PISTOLA_P/PINTAR_SPRAYED",
+        "P": "72123583 - HERRAMIENTA MANUAL OTRO TIPO; TIPO: PISTOLA_P/PINTAR_SPRAYED",
+        "MATERIAL": 72123583,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

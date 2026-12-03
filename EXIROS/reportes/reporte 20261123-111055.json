@@ -1,0 +1,83 @@
+{
+  "fecha_ejecucion": "11/23/2026 11:10:55 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261123-111055.xlsx",
+  "hojas_creadas": [
+    "5424896"
+  ],
+  "words_generados": [
+    "5424896.docx"
+  ],
+  "words_procesados": [
+    "5424896.docx"
+  ],
+  "words_eliminados": [
+    "5423997.docx",
+    "5424109.docx",
+    "5424194.docx",
+    "5424227.docx",
+    "5424230.docx",
+    "5424271.docx",
+    "5424373.docx",
+    "5424377.docx",
+    "5424392.docx"
+  ],
+  "imagenes": 1,
+  "total_agregados": 2,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5424896",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/23/2026",
+        "Fecha solicitud": "11/23/2026",
+        "No. de Licitacion": 5424896,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "COMPARADORES",
+        "Fecha de cierre": "11/27/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "03/01/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "RELOJ COMPARADOR",
+        "P": "COMPARADOR; TIPO DE LECTURA: ANALOGICA; RANGO DE MEDICION: 0-400 \"; GRA DUACION: 0.0005 IN; CARACTERISTICAS: TIPO RELOJ; ESCALA DOBLE: 0-50/50-0 CONTINUA.; FABRICANTE 1: SOLESA; N-PARTE 1: 25003 CJ-SOL; FABRICANTE 2: AMES",
+        "BRAND": "SOLESA",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5424896",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/23/2026",
+        "Fecha solicitud": "11/23/2026",
+        "No. de Licitacion": 5424896,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "COMPARADORES",
+        "Fecha de cierre": "11/27/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/03/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "RELOJ COMPARADOR",
+        "P": "COMPARADOR; TIPO DE LECTURA: ANALOGICA; RANGO DE MEDICION: 0-400 \"; GRA DUACION: 0.0005 IN; CARACTERISTICAS: TIPO RELOJ; ESCALA DOBLE: 0-50/50-0 CONTINUA.; FABRICANTE 1: SOLESA; N-PARTE 1: 25003 CJ-SOL; FABRICANTE 2: AMES",
+        "BRAND": "SOLESA",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

@@ -1,0 +1,104 @@
+{
+  "fecha_ejecucion": "11/03/2026 09:15:29 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261103-091529.xlsx",
+  "hojas_creadas": [
+    "5414997"
+  ],
+  "words_generados": [
+    "5414969.docx",
+    "5414851.docx",
+    "5414997.docx"
+  ],
+  "imagenes": 3,
+  "total_agregados": 2,
+  "total_omitidos": 4,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5414997",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/03/2026",
+        "Fecha solicitud": "11/02/2026",
+        "No. de Licitacion": 5414997,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "MATERIALES PARA AISLACION",
+        "Fecha de cierre": "11/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/06/2026",
+        "Comprador": "Marianita GIRALDO",
+        "REFERENCE": "SCOTCH 35",
+        "DESCRIPTION SHORT": "CINTA AISLANTE 3M COLOR AMARILLO",
+        "P": "72129541 - MATERIAL PARA AISLACION; TIPO: AISLANTE ELECTRICA; MATERIAL: POLIVINIL C LORURO; ANCHO: 19 MM; GROSOR: 0.178 MM; LONGITUD: 20 M; COLOR: AMARILLO APLICACION/CAPACIDAD: AISLANTE - CODIFICACION POR COLORES; ELONGACION: 2 25%; TEMPERATURA DE OPERACION CONTINUA: 105°C; TENSION DE OPERACION (UL 510): 600V; FABRICANTE 1: 3M; MODELO 1: SCOTCH 35",
+        "MATERIAL": 72129541,
+        "BRAND": "3M",
+        "QUANTITY": 3,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5414997",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/03/2026",
+        "Fecha solicitud": "11/02/2026",
+        "No. de Licitacion": 5414997,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "MATERIALES PARA AISLACION",
+        "Fecha de cierre": "11/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/06/2026",
+        "Comprador": "Marianita GIRALDO",
+        "REFERENCE": "SCOTCH 35",
+        "DESCRIPTION SHORT": "CINTA AISLANTE 3M COLOR VERDE",
+        "P": "72129540 - MATERIAL PARA AISLACION; TIPO: AISLANTE ELECTRICA; MATERIAL: POLIVINIL C LORURO; ANCHO: 19 MM; GROSOR: 0.178 MM; LONGITUD: 20 M; COLOR: VERDE; AP LICACION/CAPACIDAD: AISLANTE - CODIFICACION POR COLORES; ELONGACION: 225 %; TEMPERATURA DE OPERACION CONTINUA: 105°C; TENSION DE OPERACION (UL 51 0): 600V; FABRICANTE 1: 3M; MODELO 1: SCOTCH 35",
+        "MATERIAL": 72129540,
+        "BRAND": "3M",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414969,
+      "item": 1,
+      "descripcion": "FLEXOMETRO DE 8 MTS",
+      "motivo": "Ya existe la hoja '5414969'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414969,
+      "item": 2,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5414969'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414969,
+      "item": 3,
+      "descripcion": "NIVEL 12\"",
+      "motivo": "Ya existe la hoja '5414969'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414851,
+      "item": 1,
+      "descripcion": "STICKER SUSTANCIAS QUIM.PELIGROSAS 12X15",
+      "motivo": "Ya existe la hoja '5414851'"
+    }
+  ]
+}

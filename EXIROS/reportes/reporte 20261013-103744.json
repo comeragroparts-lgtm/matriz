@@ -1,0 +1,209 @@
+{
+  "fecha_ejecucion": "10/13/2026 10:37:44 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261013-103744.xlsx",
+  "hojas_creadas": [
+    "5404067"
+  ],
+  "words_generados": [
+    "5404067.docx"
+  ],
+  "total_agregados": 4,
+  "total_omitidos": 13,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5404067",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404067,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "PRISIONERO PUNTA PLANA M16X2X50",
+        "P": "71725328 - TORNILLO BULON; TYPE: PRISIONERO HEX. INTERIOR PUNTA PLANA; THREAD NOMIN AL DIAMETER: 16 MM; THREAD TYPE: M16X2; LENGTH: 50 MM; THREAD LENGTH: 50 MM; SCREW NORM: DIN 913-ISO 4026; MATERIAL: ACERO; MECHANICS PROPERTIES TYPE: 8.8",
+        "MATERIAL": 71725328,
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5404067",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404067,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TORNILLO HEX. M8X40MM G8",
+        "P": "72120562 - TORNILLO BULON; TYPE: CABEZA HEXAGONAL; THREAD NOMINAL DIAMETER: 8 MM; T HREAD TYPE: M8X1,25; LENGTH: 40 MM; THREAD LENGTH: 40 MM; SCREW NORM: DI N933-ISO4017; MATERIAL: ACERO; MECHANICS PROPERTIES TYPE: CLASE DE RESIS TENCIA 12,9; TORNILLO HEX. M8X40MM G8",
+        "MATERIAL": 72120562,
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5404067",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404067,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/13/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "PRISIONERO S/CABEZA 6MA X 8",
+        "P": "71720019 - TORNILLO BULON; TYPE: SIN CABEZA CON HEXAGONO INTERIOR Y EXTREMO PLANO THREAD NOMINAL DIAMETER: 6 MM; THREAD TYPE: M6X1; LENGTH: 8 MM; THREAD L ENGTH: 8 MM; SCREW NORM: DIN 913 - ISO 4026; MATERIAL: ACERO AL CARBONO MECHANICS PROPERTIES TYPE: 12.9; PROPIEDADES MECANICAS SEGÚN DIN 267; TO LERANCIA DE ROSCA SEGÚN DIN 13 . CERTIFICACION :DEBERÁ SUMINISTRARSE JUN TO CON CADA LOTE DE MATERIAL UN CERTIFICADO DE COMPOSICIÓN QUÍMICA, CARA CTERÍSTICAS MECÁNICAS",
+        "MATERIAL": 71720019,
+        "QUANTITY": 30,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5404067",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404067,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TUERCA EXAG.AUTOBLOQUEANTE M20 DIN 985 8",
+        "P": "71695919 - TUERCA; TIPO: HEXAGONAL AUTOBLOCANTE; DIAMETRO NOMINAL ROSCA: 20 MM TIPO DE ROSCA: M20X2.5; NORMA DE LA TUERCA: DIN 985-8 MATERIAL: ACERO DIN 267 HOJA 4 GRADO 8; AUTOSEGURO FORMA BAJA; EJECUCION MEDIA (M). ANILLO DE SEGURO POLIAMIDA. CONDICIONES TECNICAS DE SUMINIST RO: SEGUN NORMA DIN 267. EMBALAJE, SE ENTREGARAN ACONDICIONADAS EN CAJAS DE CARTON, RESISTENTE AL MANIPULEO Y APILADO, CON LAS UNIDADES INDICADA S PARA CADA CODIGO. TODA ALTERNATIVA DE EMBALAJE DEBE SER INDICADA EN LA COTIZACION. IDENTIFICACION, EN UNO DE LOS FRENTES DE LAS CAJAS SE COLOC ARA UNA ETIQUETA O UN SELLO QUE INDIQUE CODIGO Y CARACTERISTICAS DE LAS TUERCAS. CANTIDAD POR CAJA 100",
+        "MATERIAL": 71695919,
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 1,
+      "descripcion": "METRIC TAP/DIE SET, RAW STEEL, 41 PIECES",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 2,
+      "descripcion": "BIT ALLEN 6 MM SLOKY 0-TPK-B03-H060-50-X",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 3,
+      "descripcion": "DESTORNILLADOR PALA 3/8\"X10\"",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 4,
+      "descripcion": "JUEGO COPAS 4MM-13MM 18 PZS STANLEY",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 5,
+      "descripcion": "JUEGO LLAVES MIXTAS MM",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5404241,
+      "item": 1,
+      "descripcion": "GASKET V/V ADMI AIRE DENAIR 1507005088",
+      "motivo": "Ya existe la hoja '5404241'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5404241,
+      "item": 2,
+      "descripcion": "GASKET;COMP TORNI;DENAIR 1507005116",
+      "motivo": "Ya existe la hoja '5404241'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5404284,
+      "item": 1,
+      "descripcion": "REFRIGERANTE GULF",
+      "motivo": "Ya existe la hoja '5404284'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5404126,
+      "item": 1,
+      "descripcion": "MOTOBOMBA NIPPON OIL PUMPS TOP-2MY750",
+      "motivo": "Ya existe la hoja '5404126'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5404126,
+      "item": 2,
+      "descripcion": "O-RING PRP158 Ø120.32X2.62 EOV 8-200",
+      "motivo": "Ya existe la hoja '5404126'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5404115,
+      "item": 1,
+      "descripcion": "DISCO CORTE 115X1MM HILTI 2126589",
+      "motivo": "Ya existe la hoja '5404115'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5404115,
+      "item": 2,
+      "descripcion": "DISCO DE CORTE PULIDORA 7\"",
+      "motivo": "Ya existe la hoja '5404115'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5404115,
+      "item": 3,
+      "descripcion": "LIJA AGUA 150",
+      "motivo": "Ya existe la hoja '5404115'"
+    }
+  ]
+}

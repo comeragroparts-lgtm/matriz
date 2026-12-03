@@ -1,0 +1,140 @@
+{
+  "fecha_ejecucion": "10/13/2026 10:10:34 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261013-101034.xlsx",
+  "hojas_creadas": [
+    "5404066"
+  ],
+  "words_generados": [
+    "5404066.docx"
+  ],
+  "total_agregados": 5,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5404066",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404066,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/06/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "METRIC TAP/DIE SET, RAW STEEL, 41 PIECES",
+        "P": "55031540 - MACHO PARA ROSCAR A MANO; TIPO DE ROSCA: BSP, METRIC; PIEZAS POR SERIE: 41; MATERIAL: RAW STEEL; INCLUDES ADJUSTABLE/NONADJUSTABLE T-HANDLE TAP WRENCH, ADJUSTABLE AND PLAIN DIE STOCK, 2-IN-1 TAP WRENCH, 16 LEAF STAND ARD THREAD PITCH GAUGE AND EXTRA PLASTIC CASE, DIE TYPE: 5/8\" HEX SOLID AND 1\" HEX SOLID, SIZES: 3MM-0.50, 4MM-0.70, 4MM-0.75, 5MM-0.80, 5MM-0. 90, 6MM-1.00, 7MM-1.00, 8MM-1.00, 8MM-1.25, 9MM-1.00, 9MM-1.25, 10MM-1.2 5, 10MM-1.50, 11MM-1.50, 12MM-1.50, 12MM-1.75; FABRICANTE 1: IRWIN; N-PARTE 1: 26317",
+        "MATERIAL": 55031540,
+        "BRAND": "IRWIN",
+        "QUANTITY": 1,
+        "Unit of measure": "JUE - Kit"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5404066",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404066,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "BIT ALLEN 6 MM SLOKY 0-TPK-B03-H060-50-X",
+        "P": "55051080 - LLAVE TIPO ALLEN; MEDIDA EXTREMO (MM/PLG): 6.0 MM; LONGITUD: 50 MM; BIT ALLEN 6.0MM; FABRICANTE 1: SLOKY; N-PARTE 1: 0-TPK-B03-H060-50-X",
+        "MATERIAL": 55051080,
+        "BRAND": "SLOKY",
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5404066",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404066,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/22/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "DESTORNILLADOR PALA 3/8\"X10\"",
+        "P": "72123096 - Destornillador; TIPO: PALA; TAMAÑO: 3/8 \"; LARGO TOTAL: 10 \"",
+        "MATERIAL": 72123096,
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5404066",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404066,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/12/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "JUEGO COPAS 4MM-13MM 18 PZS STANLEY",
+        "P": "72126680 - Juego de llaves fijas; TIPO: JUEGO COPAS; CANTIDAD DE LLAVES: 18; MEDIDA MINIMA: 4 mm; MEDIDA MAXIMA: 13 mm; DE 18 PIEZAS CON CUADRA NTE DE 1/4.; Marca 1: STANLEY; N-parte 1: 86-117",
+        "MATERIAL": 72126680,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5404066",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404066,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/16/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "JUEGO LLAVES MIXTAS MM",
+        "P": "72123165 - JUEGO DE LLAVES FIJAS; TIPO: MIXTAS; CANTIDAD DE LLAVES: 14; MEDIDA MINI MA: 10 MM; MEDIDA MAXIMA: 32 MM; FABRICANTE 1: STANLEY; N-PARTE 1: 86-082",
+        "MATERIAL": 72123165,
+        "BRAND": "STANLEY",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

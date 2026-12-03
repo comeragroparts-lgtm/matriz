@@ -1,0 +1,164 @@
+{
+  "fecha_ejecucion": "10/30/2026 03:30:27 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261030-153027.xlsx",
+  "hojas_creadas": [
+    "5413975"
+  ],
+  "words_generados": [
+    "5414243.docx",
+    "5414241.docx",
+    "5413975.docx"
+  ],
+  "imagenes": 6,
+  "total_agregados": 5,
+  "total_omitidos": 2,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5413975",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413975,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/03/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "KIT LIMPIEZA BOQUILLAS USA TOOLS TC-08W",
+        "P": "55046692 - REPUESTO PARA HERRAMIENTAS DE CORTE,DESBASTE,AGUJEREADO Y ROSCADO; COMPO NENTE: KIT DE LIMPIEZA; UTILIZACION: LIMPIEZA DE BOQUILLA DE OXICORTE; Limpia boquillas para soldadores.; FABRICANTE 1: USA TOOLS; N-PARTE 1: TC-08W",
+        "MATERIAL": 55046692,
+        "BRAND": "USA TOOLS",
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5413975",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413975,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/13/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "JUEGO DESTORNILLADORES RELOJERIA",
+        "P": "55037811 - DESTORNILLADOR; TIPO: DE RELOJERO; TALLA/MEDIDA: 1,5 MM / 2,0 MM / 2,5 M M / 3,0 MM / NO. 00 / NO. 0 / NO. 1; LARGO TOTAL: 140 MM - 160 MM; JUEGO DE 7 PIEZAS; MANGO FLEXIBLE; PUNTAS TEMPLADAS EN ACERO AL MOLIBDENO, CR OMO Y VANADIO; FABRICANTE 1: STARRETT; N-PARTE 1: S551Z-7; FABRICANTE 2: PROTO; FABRICANTE 3: STANLEY",
+        "MATERIAL": 55037811,
+        "BRAND": "STARRETT",
+        "QUANTITY": 1,
+        "Unit of measure": "JUE - Kit"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5413975",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413975,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/03/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "MACHUELO 1/2\" UNC",
+        "P": "72123425 - MACHO PARA ROSCAR A MANO; TIPO DE ROSCA: UNC; DIAMETRO DE ROSCA: 1/2 IN PASO: 13 TPI; PIEZAS POR SERIE: 1; MATERIAL: ACERO RAPIDO; Otras Marcas: DORMER, CLE-LINE; FABRICANTE 1: KEX; FABRICANTE 2: POLAND; FABRICANTE 3: SOMTA",
+        "MATERIAL": 72123425,
+        "BRAND": "KEX",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5413975",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413975,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/03/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "ADAPTADOR 1/2 A 3/4, URREA, 7652",
+        "P": "55050307 - HERRAMIENTA MANUAL OTRO TIPO; TIPO: ADAPTADOR DE IMPACTO; ADAPTADOR DE I MPACTO DE 1/2 A 3/4\"; FABRICANTE 1: URREA; N-PARTE 1: 7652",
+        "MATERIAL": 55050307,
+        "BRAND": "URREA",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5413975",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413975,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "03/07/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "JUEGO LLAVES ALLEN EKLIND 33910",
+        "P": "55028206 - JUEGO DE LLAVES TIPO ALLEN; PRESENTACIÓN: JUEGO DE LLAVES ALLEN TIPO T MEDIDA EXTREMO (MM/PLG): VARIAS; RANGO DE DIMENSIONES: 3/32\" A 3/8 \"; CA NTIDAD DE LLAVES: 10; FABRICANTE 1: EKLIND; N-PARTE 1: 33910",
+        "MATERIAL": 55028206,
+        "BRAND": "EKLIND",
+        "QUANTITY": 2,
+        "Unit of measure": "JUE - Kit"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414243,
+      "item": 1,
+      "descripcion": "JUNTA ROTATIVA DEUBLIN 2420-023-137",
+      "motivo": "Ya existe la hoja '5414243'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414241,
+      "item": 1,
+      "descripcion": "INDICADOR NIVEL STEED HYDRAULICS LS-3RL",
+      "motivo": "Ya existe la hoja '5414241'"
+    }
+  ]
+}

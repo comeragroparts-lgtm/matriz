@@ -1,0 +1,144 @@
+{
+  "fecha_ejecucion": "11/20/2026 01:57:53 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261120-135753.xlsx",
+  "hojas_creadas": [
+    "5424271"
+  ],
+  "words_generados": [],
+  "words_procesados": [
+    "5424377.docx",
+    "5424109.docx",
+    "5424271.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 0,
+  "total_agregados": 2,
+  "total_omitidos": 10,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5424271",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424271,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "FUSIBLES Y ACCESORIOS",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/17/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "FUSIBLE PROT. SEMICOND. 600 AMP 500 V",
+        "P": "FUSIBLE DE FIJACION A TORNILLO; CLASE DE SERVICIO: AR; CORRIENTE ELECTRI CA: 600 A; TIPO DE MONTAJE DEL FUSIBLE: FIXED SCREW; TAMAÑO CONSTRUCTIVO : NH; TENSION ELECTRICA: 500 V; DIAMETRO X LARGO TOTAL O ANCHO (MM): 50. 8X114; APLICACIÓN: MOTOR DRIVES, UPS, INVERTERS PROTECTION; NORMA DE DIS EÑO: CSA CERTIFIED, LR12636; FORMA: CILINDRICO; FUSION FUSIBLE: ULTRAFAS T; AC INTERRUPTING CURRENT: 200 KA; DC INTERRUPTING CURRENT: 100 KA; FUSE BLOCK: P266C; REPLACES A50P300; FABRICANTE 1: FERRAZ SHAWMUT; N-PARTE 1: A50QS600-4; FABRICANTE 2: LITTELFUSE; N-PARTE 2: L50S600; F ABRICANTE 3: BUSSMANN; N-PARTE 3: FWH-600A",
+        "BRAND": "FERRAZ SHAWMUT",
+        "QUANTITY": 3,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5424271",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424271,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "FUSIBLES Y ACCESORIOS",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/17/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "FUSIBLE 16 A 500 V CERAMICA 10X38",
+        "P": "FUSIBLE CILINDRICO; CORRIENTE ELECTRICA: 16 A; TENSION ELECTRICA: 500 V TIPO: ESTANDAR (CARTUCHO); MATERIAL: CERAMICA; CLASE DE SERVICIO: AM:MAN T - COLD - ELEC; APLICACIÓN: PROTECCION DE LINEAS Y USO GENERAL; FUSION FUSIBLE: LENTOS; TAMAÑO (MM): 10 X 38; NORMA DE DISEÑO: IEC 269-2; FABRICANTE 1: FERRAZ SHAWMUT; N-PARTE 1: F214618",
+        "BRAND": "FERRAZ SHAWMUT",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424377,
+      "item": 1,
+      "descripcion": "EJE BOMBA NOWA 10040 D-45",
+      "motivo": "Ya existe la hoja '5424377'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424377,
+      "item": 2,
+      "descripcion": "O-RING PRP158 Ø120.32X2.62 EOV 8-200",
+      "motivo": "Ya existe la hoja '5424377'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424109,
+      "item": 1,
+      "descripcion": "LOCK WASHER MORI SEIKI Y72005A",
+      "motivo": "Ya existe la hoja '5424109'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424109,
+      "item": 2,
+      "descripcion": "EJE ROSCA IZQ. NR220",
+      "motivo": "Ya existe la hoja '5424109'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424109,
+      "item": 3,
+      "descripcion": "CUCHILLA PLANA 235 X127.5X35MM",
+      "motivo": "Ya existe la hoja '5424109'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424109,
+      "item": 4,
+      "descripcion": "EJE ROSCA IZQ. NR220",
+      "motivo": "Ya existe la hoja '5424109'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424109,
+      "item": 5,
+      "descripcion": "EJE ROSCA DER. NR220",
+      "motivo": "Ya existe la hoja '5424109'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424109,
+      "item": 6,
+      "descripcion": "GRA-200325 ACOPLE",
+      "motivo": "Ya existe la hoja '5424109'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424109,
+      "item": 7,
+      "descripcion": "TUBO INSERTO AL6",
+      "motivo": "Ya existe la hoja '5424109'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424109,
+      "item": 8,
+      "descripcion": "TUBO INSERTO AL6",
+      "motivo": "Ya existe la hoja '5424109'"
+    }
+  ]
+}

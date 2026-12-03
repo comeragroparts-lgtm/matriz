@@ -1,0 +1,70 @@
+{
+  "fecha_ejecucion": "10/15/2026 09:00:58 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "error: el Excel estaba abierto, no se guardó nada",
+  "respaldo": null,
+  "hojas_creadas": [
+    "5405586"
+  ],
+  "words_generados": [
+    "5405590.docx",
+    "5405586.docx"
+  ],
+  "imagenes": 2,
+  "total_agregados": 1,
+  "total_omitidos": 3,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5405586",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/15/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405586,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "CALIBRES DE PRECISION",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/26/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "CALIBRE DIGITAL",
+        "P": "37001899 - CALIBRE O CALIBRADOR DE PRECISIÓN; TIPO: CALIBRE; TIPO DE LECTURA: 0,001 MM; RANGO DE MEDICION: 0-200 MM; TIPO DE AJUSTE: DIGITAL; NUMERO DE PLA NO: EFRI1225; CALIBRE DE PROFUNDIDAD DIGITAL PARA MEDICION DE DISTANCIAS DEL FRENTE EN TUBOS Y CUPLAS PREMIUM; POSICION 1 DE PLANO; FABRICANTE 1: G&G; N-PARTE 1: I CDP 0300.1; FABRICANTE 2: SOLESA; N-PART E 2: 7000-753; FABRICANTE 3: ADIBAK",
+        "MATERIAL": 37001899,
+        "BRAND": "G&G",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405590,
+      "item": 1,
+      "descripcion": "MULTIMETRO FLUKE 117",
+      "motivo": "Ya existe la hoja '5405590'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405590,
+      "item": 2,
+      "descripcion": "MULTIMETRO FLUKE 117",
+      "motivo": "Ya existe la hoja '5405590'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405590,
+      "item": 3,
+      "descripcion": "MULTIMETRO FLUKE 117",
+      "motivo": "Ya existe la hoja '5405590'"
+    }
+  ]
+}

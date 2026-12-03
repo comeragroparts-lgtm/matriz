@@ -1,0 +1,57 @@
+{
+  "fecha_ejecucion": "11/20/2026 01:08:28 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "sin cambios",
+  "respaldo": null,
+  "hojas_creadas": [],
+  "words_generados": [
+    "5424372.docx",
+    "5424267.docx",
+    "5424379.docx"
+  ],
+  "words_procesados": [
+    "5424372.docx",
+    "5424267.docx",
+    "5424379.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 3,
+  "total_agregados": 0,
+  "total_omitidos": 4,
+  "agregados": [],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424372,
+      "item": 1,
+      "descripcion": "REFLECTOR LED 100W SILVANIA JETA 100W DL",
+      "motivo": "Ya existe la hoja '5424372'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424267,
+      "item": 1,
+      "descripcion": "ALCOHOL ANTISEPTICO 70% BIDON 20 LTS",
+      "motivo": "Ya existe la hoja '5424267'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424267,
+      "item": 2,
+      "descripcion": "TUBO CENTRIFUGADO CAPACIDAD 100 ML.",
+      "motivo": "Ya existe la hoja '5424267'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5424379,
+      "item": 1,
+      "descripcion": "TRANSMISOR DE IMPULSOS 350PP",
+      "motivo": "Ya existe la hoja '5424379'"
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "fecha_ejecucion": "10/07/2026 11:45:38 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261007-114538.xlsx",
+  "hojas_creadas": [
+    "5402092"
+  ],
+  "words_generados": [
+    "5402092.docx"
+  ],
+  "total_agregados": 5,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5402092",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/07/2026",
+        "Fecha solicitud": "10/07/2026",
+        "No. de Licitacion": 5402092,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/11/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "GRATA CIRCULAR TRENZADA 4\"DIAM.X5/8\"ORIF",
+        "P": "72117893 - CEPILLO CIRCULAR; DIAMETRO: 4 IN; ANCHO: 1/2 IN; BARRENO: 5/8 IN; VELOCI DAD MAXIMA: 20000 RPM; MATERIAL: ACERO; CALIBRE DE ALAMBRE: 0,020 \"; FOR MA DEL CABLE: TRENZADO; TIPO: GRATA CIRCULAR; BARRENO ROSCADO DE 5/8\" - 11 UNC; FABRICANTE 1: WESTWARD; N-PARTE 1: 1GBJ4; FABRICANTE 2: WEILER; N-PARTE 2: 13120; MODELO 2: DEWALT",
+        "MATERIAL": 72117893,
+        "BRAND": "WESTWARD",
+        "QUANTITY": 22,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5402092",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/07/2026",
+        "Fecha solicitud": "10/07/2026",
+        "No. de Licitacion": 5402092,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/09/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "EXTENSION ENCASTRE 3/8\" X 8\"",
+        "P": "55037223 - ACCESORIO PARA LLAVE DE TUBO; TIPO: DE EXTENSIÓN; TAMAÑO DE CUADRO: 3/8 \"; LARGO TOTAL: 8 IN; FABRICANTE 1: SNAP-ON; N-PARTE 1: FXK8",
+        "MATERIAL": 55037223,
+        "BRAND": "SNAP-ON",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5402092",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "10/07/2026",
+        "Fecha solicitud": "10/07/2026",
+        "No. de Licitacion": 5402092,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/22/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "MACHOSOLO DE 6\" PROTO",
+        "P": "55016476 - PINZA; MACHOSOLO DE 6\" PROTO",
+        "MATERIAL": 55016476,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5402092",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "10/07/2026",
+        "Fecha solicitud": "10/07/2026",
+        "No. de Licitacion": 5402092,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/09/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "ESPATULA MULTIUSOS ACERO 7\" MANG.PLAST",
+        "P": "55051779 - RASQUETA; TIPO: ESPATULA FLEJE ACERO; MATERIAL: MANGO PLASTICO - CUCHILL A ACERO; TAMAÑO DE CORTE: 3 \"; LONGITUD: 7 \"; Espatua multiuso en acero inoxidable",
+        "MATERIAL": 55051779,
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5402092",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "10/07/2026",
+        "Fecha solicitud": "10/07/2026",
+        "No. de Licitacion": 5402092,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "10/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/18/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "CUCHILLA PARA EXACTOS INDUSTRIALES",
+        "P": "55017161 - CUTTER; TIPO: CUCHILLA PARA EXACTOS INDUSTRIALES; LONGITUD: 61.91 MM; AN CHO DE HOJA: 19 MM; MATERIAL DEL MANGO: N/A; ESPESOR: 0,024\"; FABRICANTE 1: STANLEY; N-PARTE 1: 11921",
+        "MATERIAL": 55017161,
+        "BRAND": "STANLEY",
+        "QUANTITY": 20,
+        "Unit of measure": "KI - Crate"
+      }
+    }
+  ],
+  "omitidos": []
+}

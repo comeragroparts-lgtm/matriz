@@ -1,0 +1,145 @@
+{
+  "fecha_ejecucion": "09/30/2026 09:18:10 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7",
+    "Texto pegado 8",
+    "Texto pegado 9"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260930-091810.xlsx",
+  "hojas_creadas": [
+    "5398190"
+  ],
+  "words_generados": [
+    "5398190.docx"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 13,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 9",
+      "hoja": "5398190",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398190,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "MOTORES ELECTRICOS Y ACCESORIOS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/14/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "TE1BFOXO$",
+        "DESCRIPTION SHORT": "MOTOR TRIF. 2.2KW 1740 RPM 100L",
+        "P": "78696444 - MOTOR TRIFASICO ROTOR JAULA ARDILLA; POTENCIA NOMINAL 1: 2.2 KW; POTENCI A NOMINAL 2: 3 HP; VELOCIDAD: 1740 RPM; TENSION ELECTRICA NOMINAL: 220/4 40 V; FRECUENCIA: 60 HZ; TAMAÑO CONSTRUCTIVO: 100L; CLASE DE SERVICIO: 1 ,25; CLASE DE AISLAMIENTO: F; TIPO DE PROTECCION: IP55; VALOR MINIMO EFI CIENCIA: 89.5%; WEG W22 PREMIUM; FABRICANTE 1: WEG; N-PARTE 1: 240CT2019 1051335306; MODELO 1: TE1BFOXO$",
+        "MATERIAL": 78696444,
+        "BRAND": "WEG",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398570,
+      "item": 1,
+      "descripcion": "FILTRO SUCCION FNPT 1/2\"",
+      "motivo": "Ya existe la hoja '5398570'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398570,
+      "item": 2,
+      "descripcion": "PAPEL FILTRANTE DE 50 MIC.",
+      "motivo": "Ya existe la hoja '5398570'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398350,
+      "item": 1,
+      "descripcion": "VENTILADOR NIDEC BETA V M34313-16",
+      "motivo": "Ya existe la hoja '5398350'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5398571,
+      "item": 1,
+      "descripcion": "ACOPLE HIDR 1\" C.C. ACERO",
+      "motivo": "Ya existe la hoja '5398571'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5398571,
+      "item": 2,
+      "descripcion": "SUJETADOR MECANO P/TUBO 1 1/2\"",
+      "motivo": "Ya existe la hoja '5398571'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5398189,
+      "item": 1,
+      "descripcion": "MULTIMETRO FLUKE 117",
+      "motivo": "Ya existe la hoja '5398189'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5398468,
+      "item": 1,
+      "descripcion": "FUSIBLE 170M6301 315 AMP",
+      "motivo": "Ya existe la hoja '5398468'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5398468,
+      "item": 2,
+      "descripcion": "FUSIBLE 170M6712 MCA. BUSSMAN",
+      "motivo": "Ya existe la hoja '5398468'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5398469,
+      "item": 1,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5398469'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5398469,
+      "item": 2,
+      "descripcion": "TRANSPORTADOR STARRETT C19",
+      "motivo": "Ya existe la hoja '5398469'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5398469,
+      "item": 3,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5398469'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5398584,
+      "item": 1,
+      "descripcion": "MOLYBKOMBIN UMFT 4 SPRAY (400 ML)",
+      "motivo": "Ya existe la hoja '5398584'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5398472,
+      "item": 1,
+      "descripcion": "GAS REFRI 11,35KG CHEMOURS R410A",
+      "motivo": "Ya existe la hoja '5398472'"
+    }
+  ]
+}

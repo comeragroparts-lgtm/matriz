@@ -1,0 +1,56 @@
+{
+  "fecha_ejecucion": "09/25/2026 05:20:05 PM",
+  "plantilla": "Formato comercial procesos de licitación.docx",
+  "planos": [
+    "plano.docx",
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5"
+  ],
+  "total_generados": 1,
+  "total_omitidos": 5,
+  "generados": [
+    {
+      "plano": "Texto pegado 5",
+      "proceso": "OSCBT-0672-2026",
+      "archivo": "Formato comercial - OSCBT-0672-2026.docx",
+      "datos": {
+        "Cliente/ Razón social": "Aguas de Cartagena",
+        "Número del proceso / licitación": "OSCBT-0672-2026",
+        "Nombre del proceso": "SUMINISTRO DE QUIMICOS PARA LABORATORIO DE PRODUCCIÓN",
+        "Fecha y hora límite de entrega": "2 de Octubre del 2026 / 13:00:00",
+        "Fecha límite para preguntas": "2 de Octubre del 2026 / 13:00:00",
+        "Nombre comprador": "Juan Camilo Quijano Sanin"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "plano": "plano.docx",
+      "proceso": "OSCBT-0670-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0670-2026.docx'"
+    },
+    {
+      "plano": "Texto pegado 1",
+      "proceso": "OSCBT-0674-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0674-2026.docx'"
+    },
+    {
+      "plano": "Texto pegado 2",
+      "proceso": "OSCBT-0673-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0673-2026.docx'"
+    },
+    {
+      "plano": "Texto pegado 3",
+      "proceso": "OSCBT-0675-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0675-2026.docx'"
+    },
+    {
+      "plano": "Texto pegado 4",
+      "proceso": "OSCBT-0676-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0676-2026.docx'"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+4. Capturar y pegar el detalle de las referencias
+
+En esta etapa se explica cómo extraer visualmente los ítems de la solicitud para adjuntarlos al documento:
+
+Ubique el detalle de los ítems: Localiza en la solicitud el recuadro donde aparece el listado de referencias (Detalle de los ítems).
+
+Tome una captura completa: Abre la herramienta Recortes (Snipping Tool) de Windows y selecciona todo el cuadro del listado, asegurándote de incluir encabezados, descripciones y controles.
+
+Copie la captura: Dentro de la ventana de Recortes, haz clic en el botón Copiar (o presiona Ctrl + C).
+
+Pegue la imagen: Ve al campo de imágenes de la solicitud (Imágenes para el Word de la solicitud) y haz clic en Pegar imagen (Ctrl + V).
+
+Resultado: La imagen con el detalle de las referencias quedará adjunta. (Nota: Si hay varios ítems o páginas, debes repetir el proceso haciendo una captura completa por cada cuadro).

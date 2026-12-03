@@ -1,0 +1,32 @@
+{
+  "fecha_ejecucion": "11/20/2026 05:09:59 PM",
+  "plantilla": "Formato comercial procesos de licitación.docx",
+  "planos": [
+    "plano.docx",
+    "Texto pegado 1"
+  ],
+  "total_generados": 1,
+  "total_omitidos": 1,
+  "generados": [
+    {
+      "plano": "Texto pegado 1",
+      "proceso": "OSCBT-0771-2026",
+      "archivo": "Formato comercial - OSCBT-0771-2026.docx",
+      "datos": {
+        "Cliente/ Razón social": "Aguas de Cartagena",
+        "Número del proceso / licitación": "OSCBT-0771-2026",
+        "Nombre del proceso": "SUMINISTRO DE UNA VÁLVULA DE RETENCIÓN CON BRIDA PROFLEX DN 600 Y DOS VALV CHECKMATE ULTRAFLEX DN 1000mm",
+        "Fecha y hora límite de entrega": "25 de Noviembre del 2026 / 14:00:00",
+        "Fecha límite para preguntas": "25 de Noviembre del 2026 / 14:00:00",
+        "Nombre comprador": "Karen Peñate Simancas"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "plano": "plano.docx",
+      "proceso": "OSCBT-0670-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0670-2026.docx'"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "fecha_ejecucion": "11/25/2026 09:42:22 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "sin cambios",
+  "respaldo": null,
+  "hojas_creadas": [],
+  "words_generados": [
+    "5424194.docx"
+  ],
+  "words_procesados": [
+    "5424194.docx"
+  ],
+  "words_eliminados": [
+    "5424893.docx",
+    "5424895.docx",
+    "5425086.docx"
+  ],
+  "imagenes": 1,
+  "total_agregados": 0,
+  "total_omitidos": 2,
+  "agregados": [],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424194,
+      "item": 1,
+      "descripcion": "CINTA AISLANTE 3M COLOR AMARILLO",
+      "motivo": "Ya existe la hoja '5424194'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424194,
+      "item": 2,
+      "descripcion": "CINTA AISLANTE 3M COLOR VERDE",
+      "motivo": "Ya existe la hoja '5424194'"
+    }
+  ]
+}

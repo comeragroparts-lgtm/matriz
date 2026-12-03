@@ -1,0 +1,48 @@
+{
+  "fecha_ejecucion": "11/17/2026 09:09:11 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261117-090911.xlsx",
+  "hojas_creadas": [
+    "5421581"
+  ],
+  "words_generados": [
+    "5421581.docx"
+  ],
+  "words_procesados": [
+    "5421581.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 1,
+  "total_agregados": 1,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5421581",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/17/2026",
+        "Fecha solicitud": "11/16/2026",
+        "No. de Licitacion": 5421581,
+        "Cliente": "Tx Colombia/Puerto Tejada",
+        "Nombre petición": "MATERIALES ABRASIVOS",
+        "Fecha de cierre": "11/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/27/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "FLAP 3\"X1\"X1/4\"G80",
+        "P": "RUEDA Y DISCO ABRASIVO; TIPO: RUEDA FLAP; DIAMETRO: 3 IN; GROSOR: 1 IN BARRENO: 1/4 IN; ABRASIVO: ALUMINUM OXIDE; GRANO: 80; VELOCIDAD MAXIMA: 26000 RPM; FABRICANTE 1: CARBORUNDUM; N-PARTE 1: 5539543789; FABRICANTE 2: KLINGSPOR; N-PARTE 2: KM6130807525E",
+        "BRAND": "CARBORUNDUM",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

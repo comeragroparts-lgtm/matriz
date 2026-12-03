@@ -1,0 +1,87 @@
+{
+  "fecha_ejecucion": "10/30/2026 02:44:20 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261030-144420.xlsx",
+  "hojas_creadas": [
+    "5414008"
+  ],
+  "words_generados": [
+    "5414005.docx",
+    "5414004.docx",
+    "5414269.docx",
+    "5414008.docx"
+  ],
+  "imagenes": 4,
+  "total_agregados": 1,
+  "total_omitidos": 5,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 4",
+      "hoja": "5414008",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5414008,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "BLOCK TERMINALES Y ACCESORIOS",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/20/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "BORNE EN BRONCE PARA BATERIA",
+        "P": "40028986 - BORNERA; MATERIAL: BRONCE; BORNE PARA BATERIA",
+        "MATERIAL": 40028986,
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414005,
+      "item": 1,
+      "descripcion": "KSU-4182032740 SELLO",
+      "motivo": "Ya existe la hoja '5414005'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414005,
+      "item": 2,
+      "descripcion": "KSU-6001853120 FILTRO DE AIRE",
+      "motivo": "Ya existe la hoja '5414005'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414004,
+      "item": 1,
+      "descripcion": "CONDULETA COND. T.PESADO T-3/4\" HIERRO",
+      "motivo": "Ya existe la hoja '5414004'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414004,
+      "item": 2,
+      "descripcion": "UNION 1/2\" CONDUIT MET",
+      "motivo": "Ya existe la hoja '5414004'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5414269,
+      "item": 1,
+      "descripcion": "RODAMIENTO 6209 2RS",
+      "motivo": "Ya existe la hoja '5414269'"
+    }
+  ]
+}

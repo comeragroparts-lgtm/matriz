@@ -1,0 +1,143 @@
+{
+  "fecha_ejecucion": "11/03/2026 09:25:54 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261103-092554.xlsx",
+  "hojas_creadas": [
+    "5415014"
+  ],
+  "words_generados": [
+    "5414969.docx",
+    "5414851.docx",
+    "5414997.docx",
+    "5414853.docx",
+    "5414855.docx",
+    "5415015.docx",
+    "5415014.docx"
+  ],
+  "imagenes": 7,
+  "total_agregados": 2,
+  "total_omitidos": 9,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 7",
+      "hoja": "5415014",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/03/2026",
+        "Fecha solicitud": "11/02/2026",
+        "No. de Licitacion": 5415014,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/22/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TORNILLO HEX. M8X40MM G8",
+        "P": "72120562 - TORNILLO BULON; TYPE: CABEZA HEXAGONAL; THREAD NOMINAL DIAMETER: 8 MM; T HREAD TYPE: M8X1,25; LENGTH: 40 MM; THREAD LENGTH: 40 MM; SCREW NORM: DI N933-ISO4017; MATERIAL: ACERO; MECHANICS PROPERTIES TYPE: CLASE DE RESIS TENCIA 12,9; TORNILLO HEX. M8X40MM G8",
+        "MATERIAL": 72120562,
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "hoja": "5415014",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/03/2026",
+        "Fecha solicitud": "11/02/2026",
+        "No. de Licitacion": 5415014,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/06/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TOR HEX PUNTA REBAJADA M24X3X110 8.8",
+        "P": "71725309 - TORNILLO BULON; TYPE: HEXAGONAL PUNTA REBAJADA; THREAD NOMINAL DIAMETER: 24 MM; THREAD TYPE: M24X3; LENGTH: 110 MM; SCREW NORM: DIN 561; MATERIA L: ACERO; MECHANICS PROPERTIES TYPE: 8.8",
+        "MATERIAL": 71725309,
+        "QUANTITY": 3,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414969,
+      "item": 1,
+      "descripcion": "FLEXOMETRO DE 8 MTS",
+      "motivo": "Ya existe la hoja '5414969'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414969,
+      "item": 2,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5414969'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414969,
+      "item": 3,
+      "descripcion": "NIVEL 12\"",
+      "motivo": "Ya existe la hoja '5414969'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414851,
+      "item": 1,
+      "descripcion": "STICKER SUSTANCIAS QUIM.PELIGROSAS 12X15",
+      "motivo": "Ya existe la hoja '5414851'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5414997,
+      "item": 1,
+      "descripcion": "CINTA AISLANTE 3M COLOR AMARILLO",
+      "motivo": "Ya existe la hoja '5414997'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5414997,
+      "item": 2,
+      "descripcion": "CINTA AISLANTE 3M COLOR VERDE",
+      "motivo": "Ya existe la hoja '5414997'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5414853,
+      "item": 1,
+      "descripcion": "KIT ELECTROIMAN 600LB YALE 0010960",
+      "motivo": "Ya existe la hoja '5414853'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5414855,
+      "item": 1,
+      "descripcion": "JUEGO COPAS 1/2\" STANLEY 86-737 25 PZS",
+      "motivo": "Ya existe la hoja '5414855'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5415015,
+      "item": 1,
+      "descripcion": "TUBO SOPORTE PARA BOQUILLA METALIZACION",
+      "motivo": "Ya existe la hoja '5415015'"
+    }
+  ]
+}

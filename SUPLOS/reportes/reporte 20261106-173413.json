@@ -1,0 +1,32 @@
+{
+  "fecha_ejecucion": "11/06/2026 05:34:13 PM",
+  "plantilla": "Formato comercial procesos de licitación.docx",
+  "planos": [
+    "plano.docx",
+    "Texto pegado 1"
+  ],
+  "total_generados": 1,
+  "total_omitidos": 1,
+  "generados": [
+    {
+      "plano": "Texto pegado 1",
+      "proceso": "OSCBT-0745-2026",
+      "archivo": "Formato comercial - OSCBT-0745-2026.docx",
+      "datos": {
+        "Cliente/ Razón social": "Aguas de Cartagena",
+        "Número del proceso / licitación": "OSCBT-0745-2026",
+        "Nombre del proceso": "SUMINISTRO DE INSUMOS DE ASEO Y CAFETERÍA",
+        "Fecha y hora límite de entrega": "11 de Noviembre del 2026 / 14:00:00",
+        "Fecha límite para preguntas": "11 de Noviembre del 2026 / 14:00:00",
+        "Nombre comprador": "Karen Peñate Simancas"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "plano": "plano.docx",
+      "proceso": "OSCBT-0670-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0670-2026.docx'"
+    }
+  ]
+}

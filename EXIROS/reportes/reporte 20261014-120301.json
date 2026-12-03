@@ -1,0 +1,196 @@
+{
+  "fecha_ejecucion": "10/14/2026 12:03:01 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261014-120301.xlsx",
+  "hojas_creadas": [
+    "5405421"
+  ],
+  "words_generados": [
+    "5405561.docx",
+    "5405421.docx"
+  ],
+  "imagenes": 4,
+  "total_agregados": 4,
+  "total_omitidos": 10,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5405421",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405421,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES P/PROTECCIONPERSONAL",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/26/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "REFERENCE": "EYESAVER",
+        "DESCRIPTION SHORT": "LAVA OJOS Y ROST SPEAKMAN EYESAVER SE580",
+        "P": "52008827 - ELEMENTO DE SEGURIDAD; LAVAOJOS Y ROSTRO EYESAVER SE-580; FABRICANTE 1: SPEAKMAN; N-PARTE 1: SE-580; MODELO 1: EYESAVER",
+        "MATERIAL": 52008827,
+        "BRAND": "SPEAKMAN",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5405421",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405421,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES P/PROTECCIONPERSONAL",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/26/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "REFERENCE": "620056",
+        "DESCRIPTION SHORT": "CARETA FOTOSENSIBLE SWARM A-20",
+        "P": "52014394 - CARETA PARA PROTECCION; TIPO: FOTOSENSIBLE; Careta fotosensible para sol dar SWARM A-20; FABRICANTE 1: ESAB; N-PARTE 1: 0700102010; MODELO 1: 620056",
+        "MATERIAL": 52014394,
+        "BRAND": "ESAB",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5405421",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405421,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES P/PROTECCIONPERSONAL",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/05/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "OVEROL TYVEK QC (TYCHEM QC)",
+        "P": "52004832 - ROPA DE PROTECCION CONTRA ACIDOS; TIPO: TRAJE TYVEK QC (TYCHEM QC); MATE RIAL ANTIACIDO: TELA NO TEJIDA DE TYVEK CUBIERTO CON PELICULA DE POLIETI LENO DE 1.25MILS; TALLA/MEDIDA: L; PROTECCION CONTRA SALPICADURAS LIQUID AS Y CONTACTO OCASIONAL CON PESTICIDAS, BASES, ACIDOS INOGANICOS Y ALCAL IS, USO PLANTA REVESTIMIENTO; FABRICANTE 1: DUPONT; N-PARTE 1: 5428",
+        "MATERIAL": 52004832,
+        "BRAND": "DUPONT",
+        "QUANTITY": 35,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5405421",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405421,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES P/PROTECCIONPERSONAL",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/26/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "DUCHA LAVA OJOS WG6000AC",
+        "P": "52014201 - ACCESORIO PARA PROTECCION DEL CUERPO; TIPO: DUCHA LAVAOJOS; MATERIAL: AB S; FABRICANTE 1: STEEL PRO; N-PARTE 1: WG6000AC",
+        "MATERIAL": 52014201,
+        "BRAND": "STEEL PRO",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 1,
+      "descripcion": "LIMA ROTATIVA - SB-5DC",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 2,
+      "descripcion": "LIMA ROTATIVA - SB-5DC",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 3,
+      "descripcion": "LIMA ROTATIVA - SB-5DC",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 4,
+      "descripcion": "DADO 12 PUNTAS 15/16\"X1/2\", CORTO",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 5,
+      "descripcion": "BURIL TUNGSTENO E8 P40 1/2\" PARA ROSCAR",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 6,
+      "descripcion": "BROCHA CERDA VULCANIZADA 3\"",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 7,
+      "descripcion": "BURIL TUNGSTENO AL8 P40 1/2\" IZQUIERDO",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 8,
+      "descripcion": "MAZO 3 LB ACERO AL CARBONO",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 9,
+      "descripcion": "LLAVE SERVICIO URREA U3555M",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 10,
+      "descripcion": "BURIL DE TUNGSTENO AR8 P40 1/2\" DERECHO",
+      "motivo": "Ya existe la hoja '5405561'"
+    }
+  ]
+}

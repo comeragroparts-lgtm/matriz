@@ -1,0 +1,128 @@
+{
+  "fecha_ejecucion": "10/15/2026 09:21:14 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261015-092114.xlsx",
+  "hojas_creadas": [
+    "5405384"
+  ],
+  "words_generados": [
+    "5405590.docx",
+    "5405586.docx",
+    "5405585.docx",
+    "5405383.docx",
+    "5405388.docx",
+    "5405384.docx"
+  ],
+  "imagenes": 6,
+  "total_agregados": 1,
+  "total_omitidos": 10,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5405384",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/15/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405384,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "PAPELERIA DE USO GENERAL",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/28/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "MM-WML 3 (EX10)R C1 WH/BK",
+        "DESCRIPTION SHORT": "ETIQUETA MARCADOR CABLES PHOENIX 0803931",
+        "P": "51018670 - ETIQUETA; TIPO: MARCADOR DE CABLES; DIMENSION: 18 MM X 6,5 MT; COLOR: BL ANCO; Etiqueta de marcador de cables; FABRICANTE 1: PHOENIX CONTACT; N-PARTE 1: 0803931; MODELO 1: MM-WML 3 (EX10)R C1 WH/BK",
+        "MATERIAL": 51018670,
+        "BRAND": "PHOENIX CONTACT",
+        "QUANTITY": 5,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405590,
+      "item": 1,
+      "descripcion": "MULTIMETRO FLUKE 117",
+      "motivo": "Ya existe la hoja '5405590'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405590,
+      "item": 2,
+      "descripcion": "MULTIMETRO FLUKE 117",
+      "motivo": "Ya existe la hoja '5405590'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405590,
+      "item": 3,
+      "descripcion": "MULTIMETRO FLUKE 117",
+      "motivo": "Ya existe la hoja '5405590'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5405586,
+      "item": 1,
+      "descripcion": "CALIBRE DIGITAL",
+      "motivo": "Ya existe la hoja '5405586'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405585,
+      "item": 1,
+      "descripcion": "CANDADO ROJO PANDUIT 1.5\" GPSL-8MK",
+      "motivo": "Ya existe la hoja '5405585'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5405383,
+      "item": 1,
+      "descripcion": "FUSIBLE VEHICULO 5AMP COLOR BEIGE",
+      "motivo": "Ya existe la hoja '5405383'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5405383,
+      "item": 2,
+      "descripcion": "FUSIBLE VEHICULO 15AMP COLOR AZUL",
+      "motivo": "Ya existe la hoja '5405383'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5405383,
+      "item": 3,
+      "descripcion": "FUSIBLE VEHICULO 20AMP COLOR AMARILLO",
+      "motivo": "Ya existe la hoja '5405383'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5405383,
+      "item": 4,
+      "descripcion": "FUSIBLE VEHICULO 10AMP COLOR ROJO",
+      "motivo": "Ya existe la hoja '5405383'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5405388,
+      "item": 1,
+      "descripcion": "TEFLON CINTA INDUSTRIAL 3/4\"X15MX0.2MM",
+      "motivo": "Ya existe la hoja '5405388'"
+    }
+  ]
+}

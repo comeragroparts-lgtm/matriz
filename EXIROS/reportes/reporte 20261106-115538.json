@@ -1,0 +1,210 @@
+{
+  "fecha_ejecucion": "11/06/2026 11:55:38 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261106-115538.xlsx",
+  "hojas_creadas": [
+    "5417766"
+  ],
+  "words_generados": [
+    "5417823.docx",
+    "5417477.docx",
+    "5417539.docx",
+    "5417825.docx",
+    "5417766.docx"
+  ],
+  "imagenes": 10,
+  "total_agregados": 5,
+  "total_omitidos": 9,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5417766",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/06/2026",
+        "Fecha solicitud": "11/06/2026",
+        "No. de Licitacion": 5417766,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/12/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/07/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "LLAVE MIXTA 14MM",
+        "P": "72123179 - Llave fija; LLAVE MIXTA 14MM",
+        "MATERIAL": 72123179,
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5417766",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/06/2026",
+        "Fecha solicitud": "11/06/2026",
+        "No. de Licitacion": 5417766,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/12/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/11/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "REMACHADORA POP",
+        "P": "72123256 - REMACHADORA MANUAL; TIPO: TENAZAS O ALICATE; RANGO DE DIAMETROS: 3/32\", 1/8\", 5/32\" Y 3/16 \"; FABRICANTE 1: STANLEY; N-PARTE 1: MR77C; FABRICANTE 2: POP; N-PARTE 2: PS15",
+        "MATERIAL": 72123256,
+        "BRAND": "STANLEY",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5417766",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "11/06/2026",
+        "Fecha solicitud": "11/06/2026",
+        "No. de Licitacion": 5417766,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/12/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/07/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "HOMBRESOLO 10\"",
+        "P": "72123220 - PINZA; TIPO: DE PRESION; LONGITUD: 10 IN; AISLACION DEL MANGO: NO; FABRICANTE 1: STANLEY; N-PARTE 1: 84-371",
+        "MATERIAL": 72123220,
+        "BRAND": "STANLEY",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5417766",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "11/06/2026",
+        "Fecha solicitud": "11/06/2026",
+        "No. de Licitacion": 5417766,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/12/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/13/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "BROCHA CERDA VULCANIZADA 3\"",
+        "P": "72118099 - PINCEL O BROCHA; TIPO: BROCHA RECTA; MATERIAL: CERDA VULCANIZADA NUMERO: 3; ANCHO/DIAMETRO: 3 IN",
+        "MATERIAL": 72118099,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5417766",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "11/06/2026",
+        "Fecha solicitud": "11/06/2026",
+        "No. de Licitacion": 5417766,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/12/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/14/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "BROCHA CERDA VULCANIZADA 3\"",
+        "P": "72118099 - PINCEL O BROCHA; TIPO: BROCHA RECTA; MATERIAL: CERDA VULCANIZADA NUMERO: 3; ANCHO/DIAMETRO: 3 IN",
+        "MATERIAL": 72118099,
+        "QUANTITY": 18,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5417823,
+      "item": 1,
+      "descripcion": "UNIDAD COMPRESORA SAMSUNG DS4GJ5080FVA",
+      "motivo": "Ya existe la hoja '5417823'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5417823,
+      "item": 2,
+      "descripcion": "UNIDAD COMPRESORA SAMSUNG DS4GJ5080FVA",
+      "motivo": "Ya existe la hoja '5417823'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5417477,
+      "item": 1,
+      "descripcion": "CUCHILLA PLANA 235 X127.5X35MM",
+      "motivo": "Ya existe la hoja '5417477'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5417477,
+      "item": 2,
+      "descripcion": "SUJETADOR MECANO 2\"",
+      "motivo": "Ya existe la hoja '5417477'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5417477,
+      "item": 3,
+      "descripcion": "CUCHILLO DE CORTE POS.1007 NR350",
+      "motivo": "Ya existe la hoja '5417477'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5417539,
+      "item": 1,
+      "descripcion": "CABLE CON CONECTOR DYNAPAR 1400635 0010",
+      "motivo": "Ya existe la hoja '5417539'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5417539,
+      "item": 2,
+      "descripcion": "CONECTOR ETHERNET PANDUIT CJS6X88TGY",
+      "motivo": "Ya existe la hoja '5417539'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5417539,
+      "item": 3,
+      "descripcion": "CONECTOR ETHERNET PANDUIT CJS6X88TGY",
+      "motivo": "Ya existe la hoja '5417539'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5417825,
+      "item": 1,
+      "descripcion": "CANDADO ROJO PANDUIT 1.5\" GPSL-8MK",
+      "motivo": "Ya existe la hoja '5417825'"
+    }
+  ]
+}

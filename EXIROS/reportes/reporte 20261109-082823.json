@@ -1,0 +1,87 @@
+{
+  "fecha_ejecucion": "11/09/2026 08:28:23 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261109-082823.xlsx",
+  "hojas_creadas": [
+    "5418730"
+  ],
+  "words_generados": [
+    "5418640.docx",
+    "5418739.docx",
+    "5418730.docx"
+  ],
+  "imagenes": 3,
+  "total_agregados": 1,
+  "total_omitidos": 5,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5418730",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418730,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "RELES Y ACCESORIOS",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/20/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "6-1393243-8",
+        "DESCRIPTION SHORT": "RELAU SCHRACK RT424024 2NO 2NC",
+        "P": "40039160 - RELE OTRO TIPO; TIPO: RELEU SCHRACK 2NO 2NC; CARACTERISTICAS: 2NO 2NC 25 0 VAC 8 A; FABRICANTE 1: SCHRACK; N-PARTE 1: RT424024; MODELO 1: 6-1393243-8",
+        "MATERIAL": 40039160,
+        "BRAND": "SCHRACK",
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5418640,
+      "item": 1,
+      "descripcion": "LIJA AGUA 320",
+      "motivo": "Ya existe la hoja '5418640'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5418640,
+      "item": 2,
+      "descripcion": "FLAPPER WHEEL;4 IN;RUED Y DISC",
+      "motivo": "Ya existe la hoja '5418640'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5418640,
+      "item": 3,
+      "descripcion": "LIJA AGUA 400",
+      "motivo": "Ya existe la hoja '5418640'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5418640,
+      "item": 4,
+      "descripcion": "DISCO FLAPPER GR 80 4-1/2\"X7/8\" 15R458",
+      "motivo": "Ya existe la hoja '5418640'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5418739,
+      "item": 1,
+      "descripcion": "ACTUADOR AJUSTABLE EUCHNER A-C40-113869",
+      "motivo": "Ya existe la hoja '5418739'"
+    }
+  ]
+}

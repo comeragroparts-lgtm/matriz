@@ -1,0 +1,95 @@
+{
+  "fecha_ejecucion": "09/24/2026 10:57:51 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "PLANO.docx"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260924-105751.xlsx",
+  "hojas_creadas": [
+    "5394657"
+  ],
+  "total_agregados": 3,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "PLANO.docx",
+      "hoja": "5394657",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/24/2026",
+        "Fecha solicitud": "09/23/2026",
+        "No. de Licitacion": 5394657,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES ABRASIVOS",
+        "Fecha de cierre": "09/29/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "10/18/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "REFERENCE": "5635",
+        "DESCRIPTION SHORT": "LIJA DE AGUA GRANO #400",
+        "P": "55017367 - HOJA ABRASIVA; GRANO: 400; ANCHO: 9 IN; LONGITUD: 11 IN; DORSO: PAPEL IM PERMEABLE; MINERAL: CARBURO DE SILICIO NEGRO; ADHESIVO: RESINA SOBRE RES INA; FABRICANTE 1: 3M; MODELO 1: 5635; FABRICANTE 2: ABRACOL",
+        "MATERIAL": 55017367,
+        "BRAND": "3M",
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "PLANO.docx",
+      "hoja": "5394657",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "09/24/2026",
+        "Fecha solicitud": "09/23/2026",
+        "No. de Licitacion": 5394657,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES ABRASIVOS",
+        "Fecha de cierre": "09/29/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/05/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "REFERENCE": "8A MED SCOTCH-BRITE",
+        "DESCRIPTION SHORT": "PIEDRA FIBRA VEGETAL 8AMED-3M.3X3/4X3/8",
+        "P": "55017398 - RUEDA Y DISCO ABRASIVO; TIPO: FIBRA VEGETAL; DIAMETRO: 3 IN; GROSOR: 3/4 IN; BARRENO: 3/8 IN; ABRASIVO: OXIDO DE ALUMINIO; DENSIDAD: 8; GRADO: M ED; FABRICANTE 1: 3M; N-PARTE 1: 61000039851; MODELO 1: 8A MED SCOTCH-BRITE",
+        "MATERIAL": 55017398,
+        "BRAND": "3M",
+        "QUANTITY": 15,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "PLANO.docx",
+      "hoja": "5394657",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "09/24/2026",
+        "Fecha solicitud": "09/23/2026",
+        "No. de Licitacion": 5394657,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES ABRASIVOS",
+        "Fecha de cierre": "09/29/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/05/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "REFERENCE": "8A MED SCOTCH-BRITE",
+        "DESCRIPTION SHORT": "PIEDRA FIBRA VEGETAL 8AMED-3M.3X3/4X3/8",
+        "P": "55017398 - RUEDA Y DISCO ABRASIVO; TIPO: FIBRA VEGETAL; DIAMETRO: 3 IN; GROSOR: 3/4 IN; BARRENO: 3/8 IN; ABRASIVO: OXIDO DE ALUMINIO; DENSIDAD: 8; GRADO: M ED; FABRICANTE 1: 3M; N-PARTE 1: 61000039851; MODELO 1: 8A MED SCOTCH-BRITE",
+        "MATERIAL": 55017398,
+        "BRAND": "3M",
+        "QUANTITY": 15,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

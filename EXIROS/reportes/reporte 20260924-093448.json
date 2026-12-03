@@ -1,0 +1,38 @@
+{
+  "fecha_ejecucion": "09/24/2026 09:34:48 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "PLANO.docx"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260924-093448.xlsx",
+  "total_agregados": 1,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "PLANO.docx",
+      "fila": 5,
+      "item_word": 1,
+      "datos": {
+        "Item": 6,
+        "Fecha de descarga": "09/24/2026",
+        "Fecha solicitud": "09/23/2026",
+        "No. de Licitacion": 5394893,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "VENTILADORES",
+        "Fecha de cierre": "09/29/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/28/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "VENTILADOR NIDEC BETA V M34313-16",
+        "P": "45085910 - VENTILADOR; TIPO: VENTILADOR; TIPO DE MONTAJE: AXIAL; CAUDAL: 45 CM3/MIN POTENCIA: 1.2 W; VELOCIDAD: 2500 RPM; TENSION ELECTRICA: 24 VDC; DIAMETR O DE ASPA: 300 MM; NIDEC BETA V; VENTILADOR PARA DRIVE POXERFLEX 753 Y 7 55.; FABRICANTE 1: NIDEC; N-PARTE 1: M34313-16",
+        "MATERIAL": 45085910,
+        "BRAND": "NIDEC",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

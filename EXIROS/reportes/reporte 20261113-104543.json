@@ -1,0 +1,156 @@
+{
+  "fecha_ejecucion": "11/13/2026 10:45:43 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6"
+  ],
+  "estado": "error: el Excel estaba abierto, no se guardó nada",
+  "respaldo": null,
+  "hojas_creadas": [
+    "5420961"
+  ],
+  "words_generados": [
+    "5420656.docx",
+    "5420652.docx",
+    "5420734.docx",
+    "5420832.docx",
+    "5420974.docx",
+    "5420961.docx"
+  ],
+  "imagenes": 6,
+  "total_agregados": 3,
+  "total_omitidos": 7,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5420961",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/13/2026",
+        "Fecha solicitud": "11/13/2026",
+        "No. de Licitacion": 5420961,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "VALVULAS",
+        "Fecha de cierre": "11/19/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/10/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "VALVULA BOLA ROSCADA 1/4\"",
+        "P": "71643571 - VALVULA ESFERICA; TAMAÑO NOMINAL: 1/4 IN; TIPO DE MONTAJE: ROSCADA NPT S EGÚN ANSI B1.20.1; FLUIDOS: AGUA, AIRE, ACEITE, GAS. RANGO DE TEMPERATU RA DESDE -20 °C HASTA +80 °C; MATERIAL DE ESFERA: BRONCE; MATERIAL CUERP O: BRONCE FUNDIDO; TIPO DE PASO: TOTAL; PRESION: 150 PSI",
+        "MATERIAL": 71643571,
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5420961",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/13/2026",
+        "Fecha solicitud": "11/13/2026",
+        "No. de Licitacion": 5420961,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "VALVULAS",
+        "Fecha de cierre": "11/19/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/27/2026",
+        "Comprador": "Marianita GIRALDO",
+        "REFERENCE": "3/2-DIRECTIONAL VALVE, SERIES CD12",
+        "DESCRIPTION SHORT": "AVENTICS 5724550220 ELECTROVALVULA",
+        "P": "41018253 - VALVULA ELECTROVALVULA DIRECCIONAL; TAMAÑO NOMINAL: 1/2 IN; PRESION MAXI MA DE TRABAJO: 10 BAR; TIPO DE MONTAJE: ROSCADA; FLUIDOS: AIRE; NUMERO D E VIAS: 3/2; TENSION ELECTRICA: 24 VDC; REF. CD12-3/2NC-G012-024DC; FABRICANTE 1: AVENTICS; N-PARTE 1: 5724550220; MODELO 1: 3/2-DIRECTIONAL VALVE, SERIES CD12",
+        "MATERIAL": 41018253,
+        "BRAND": "AVENTICS",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5420961",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "11/13/2026",
+        "Fecha solicitud": "11/13/2026",
+        "No. de Licitacion": 5420961,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "VALVULAS",
+        "Fecha de cierre": "11/19/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/27/2026",
+        "Comprador": "Marianita GIRALDO",
+        "REFERENCE": "3/2-DIRECTIONAL VALVE, SERIES CD12",
+        "DESCRIPTION SHORT": "AVENTICS 5724550220 ELECTROVALVULA",
+        "P": "41018253 - VALVULA ELECTROVALVULA DIRECCIONAL; TAMAÑO NOMINAL: 1/2 IN; PRESION MAXI MA DE TRABAJO: 10 BAR; TIPO DE MONTAJE: ROSCADA; FLUIDOS: AIRE; NUMERO D E VIAS: 3/2; TENSION ELECTRICA: 24 VDC; REF. CD12-3/2NC-G012-024DC; FABRICANTE 1: AVENTICS; N-PARTE 1: 5724550220; MODELO 1: 3/2-DIRECTIONAL VALVE, SERIES CD12",
+        "MATERIAL": 41018253,
+        "BRAND": "AVENTICS",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5420656,
+      "item": 1,
+      "descripcion": "RELEVO 11 PINES 220 VAC",
+      "motivo": "Ya existe la hoja '5420656'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5420652,
+      "item": 1,
+      "descripcion": "LIJA ESMERIL A60 8\"",
+      "motivo": "Ya existe la hoja '5420652'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5420652,
+      "item": 2,
+      "descripcion": "RUEDA TELA ESMERIL C/VASTAGO",
+      "motivo": "Ya existe la hoja '5420652'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5420734,
+      "item": 1,
+      "descripcion": "TALONARIO ANALISIS PREVIO DE RIESGOS",
+      "motivo": "Ya existe la hoja '5420734'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5420832,
+      "item": 1,
+      "descripcion": "BATERIA LI-ION 1600MAH P/MANDO DE GRUA",
+      "motivo": "Ya existe la hoja '5420832'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5420832,
+      "item": 2,
+      "descripcion": "BATERIA LI-ION 1600MAH P/MANDO DE GRUA",
+      "motivo": "Ya existe la hoja '5420832'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5420974,
+      "item": 1,
+      "descripcion": "FUSIBLE VIDRIO 5X20MM 2 AMP, 250V",
+      "motivo": "Ya existe la hoja '5420974'"
+    }
+  ]
+}

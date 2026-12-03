@@ -1,0 +1,62 @@
+{
+  "fecha_ejecucion": "11/03/2026 05:30:15 PM",
+  "plantilla": "Formato comercial procesos de licitación.docx",
+  "planos": [
+    "plano.docx",
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6"
+  ],
+  "total_generados": 1,
+  "total_omitidos": 6,
+  "generados": [
+    {
+      "plano": "Texto pegado 6",
+      "proceso": "OSCBT-0738-2026",
+      "archivo": "Formato comercial - OSCBT-0738-2026.docx",
+      "datos": {
+        "Cliente/ Razón social": "Aguas de Cartagena",
+        "Número del proceso / licitación": "OSCBT-0738-2026",
+        "Nombre del proceso": "PROCESO PARA ADQUISICIÓN DE ACCESORIOS, TUBERÍA Y MANGUERA EN POLIETILENO: ADAPTADOR MACHO PF+UAD DE 1/2\" - ADAPT TOPE BRIDA 110 PN-10 RDE17 - ADAPT TOPE BRIDA 250MM - ADAPT TOPE BRIDA 315MM - ADAPT TOPE BRIDA 90MM - BRIDA LOCA HD 250MM - BRIDA LOCA HD 315 MM - CODO A TOPE PEAD 63 X 90° - CODO A TOPE PEAD 90 X 90° - MANGUITO DE POLIPROPILENO REPARACIÓN PE DN 110mm, MANGUITO POLIPROPILENO DE REPARACIÓN PARA TUBERÍA DE 63 MM. - TAPON A TOPE PEAD 110MM - TAPON A TOPE PEAD 63MM PE100 - TEE PEAD TERMOEN 200X90MM - TUBO POLIETILENO 110MM RDE 17 - TUBERÍA / MANGUERA DN 1/2\" - 20mm PEAD PE100 PN16. PRESENTACIÓN, ROLLO DE 100 mts",
+        "Fecha y hora límite de entrega": "6 de Noviembre del 2026 / 16:00:00",
+        "Fecha límite para preguntas": "6 de Noviembre del 2026 / 16:00:00",
+        "Nombre comprador": "Mildred Puello Arévalo"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "plano": "plano.docx",
+      "proceso": "OSCBT-0670-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0670-2026.docx'"
+    },
+    {
+      "plano": "Texto pegado 1",
+      "proceso": "OSCBT-0733-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0733-2026.docx'"
+    },
+    {
+      "plano": "Texto pegado 2",
+      "proceso": "OSCBT-0739-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0739-2026.docx'"
+    },
+    {
+      "plano": "Texto pegado 3",
+      "proceso": "OSCBT-0737-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0737-2026.docx'"
+    },
+    {
+      "plano": "Texto pegado 4",
+      "proceso": "OSCBT-0735-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0735-2026.docx'"
+    },
+    {
+      "plano": "Texto pegado 5",
+      "proceso": "OSCBT-0742-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0742-2026.docx'"
+    }
+  ]
+}

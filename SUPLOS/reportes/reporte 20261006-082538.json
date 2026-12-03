@@ -1,0 +1,32 @@
+{
+  "fecha_ejecucion": "10/06/2026 08:25:38 AM",
+  "plantilla": "Formato comercial procesos de licitación.docx",
+  "planos": [
+    "plano.docx",
+    "Texto pegado 1"
+  ],
+  "total_generados": 1,
+  "total_omitidos": 1,
+  "generados": [
+    {
+      "plano": "Texto pegado 1",
+      "proceso": "OSCBT-0696-2026",
+      "archivo": "Formato comercial - OSCBT-0696-2026.docx",
+      "datos": {
+        "Cliente/ Razón social": "Aguas de Cartagena",
+        "Número del proceso / licitación": "OSCBT-0696-2026",
+        "Nombre del proceso": "SUMINISTRO E INSTALACIÓN DE MOBILIARIO TÉCNICO ESPECIALIZADO PARA LABORATORIOS",
+        "Fecha y hora límite de entrega": "19 de Octubre del 2026 / 16:00:00",
+        "Fecha límite para preguntas": "19 de Octubre del 2026 / 16:00:00",
+        "Nombre comprador": "Ronald Hernandez Salas"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "plano": "plano.docx",
+      "proceso": "OSCBT-0670-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0670-2026.docx'"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "fecha_ejecucion": "09/25/2026 10:43:49 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260925-104349.xlsx",
+  "hojas_creadas": [
+    "5396014"
+  ],
+  "total_agregados": 2,
+  "total_omitidos": 2,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5396014",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/25/2026",
+        "Fecha solicitud": "09/25/2026",
+        "No. de Licitacion": 5396014,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "OTROS INSTRUMENTOS METROLOGICOS",
+        "Fecha de cierre": "10/01/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/16/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "FLEXOMETRO 5 M",
+        "P": "72123016 - METRO; TIPO: CINTA METRICA AUTOENROLLABLE; LONGITUD: 5 M; ANCHO: 19 MM MATERIAL: CHAPA METALICA FLEXIBLE - CAJA PLASTICA; FABRICANTE 1: STANLEY; N-PARTE 1: 30-615; FABRICANTE 2: LUFKIN",
+        "MATERIAL": 72123016,
+        "BRAND": "STANLEY",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5396014",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "09/25/2026",
+        "Fecha solicitud": "09/25/2026",
+        "No. de Licitacion": 5396014,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "OTROS INSTRUMENTOS METROLOGICOS",
+        "Fecha de cierre": "10/01/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/12/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "FLEXOMETRO 5 M",
+        "P": "72123016 - METRO; TIPO: CINTA METRICA AUTOENROLLABLE; LONGITUD: 5 M; ANCHO: 19 MM MATERIAL: CHAPA METALICA FLEXIBLE - CAJA PLASTICA; FABRICANTE 1: STANLEY; N-PARTE 1: 30-615; FABRICANTE 2: LUFKIN",
+        "MATERIAL": 72123016,
+        "BRAND": "STANLEY",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5395917,
+      "item": 1,
+      "descripcion": "ADAPTADOR CAMPANA MP FILTRI FR1023S025",
+      "motivo": "Ya existe la hoja '5395917'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5395917,
+      "item": 2,
+      "descripcion": "SOPORTE DE PIE MP FILTRI PDMA200",
+      "motivo": "Ya existe la hoja '5395917'"
+    }
+  ]
+}

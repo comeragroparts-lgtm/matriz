@@ -1,0 +1,80 @@
+{
+  "fecha_ejecucion": "11/17/2026 01:26:57 PM",
+  "plantilla": "Formato comercial procesos de licitación.docx",
+  "planos": [
+    "plano.docx",
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5"
+  ],
+  "total_generados": 4,
+  "total_omitidos": 2,
+  "generados": [
+    {
+      "plano": "plano.docx",
+      "proceso": "OSCBT-0670-2026",
+      "archivo": "Formato comercial - OSCBT-0670-2026.docx",
+      "datos": {
+        "Cliente/ Razón social": "Aguas de Cartagena",
+        "Número del proceso / licitación": "OSCBT-0670-2026",
+        "Nombre del proceso": "SUMINISTRO DE SET GAVETERO ORGANIZADORES DE 8 PZA",
+        "Fecha y hora límite de entrega": "28 de Septiembre del 2026 / 13:00:00",
+        "Fecha límite para preguntas": "28 de Septiembre del 2026 / 13:00:00",
+        "Nombre comprador": "Juan Camilo Quijano Sanin"
+      }
+    },
+    {
+      "plano": "Texto pegado 1",
+      "proceso": "OSCBT-0757-2026",
+      "archivo": "Formato comercial - OSCBT-0757-2026.docx",
+      "datos": {
+        "Cliente/ Razón social": "Aguas de Cartagena",
+        "Número del proceso / licitación": "OSCBT-0757-2026",
+        "Nombre del proceso": "SUMINISTRO DE MATERIALES Y EQUIPOS ELÉCTRICOS DE CONTROL E INSTRUMENTACIÓN",
+        "Fecha y hora límite de entrega": "18 de Noviembre del 2026 / 15:00:00",
+        "Fecha límite para preguntas": "18 de Noviembre del 2026 / 15:00:00",
+        "Nombre comprador": "Karen Peñate Simancas"
+      }
+    },
+    {
+      "plano": "Texto pegado 2",
+      "proceso": "OSCBT-0756-2026",
+      "archivo": "Formato comercial - OSCBT-0756-2026.docx",
+      "datos": {
+        "Cliente/ Razón social": "Aguas de Cartagena",
+        "Número del proceso / licitación": "OSCBT-0756-2026",
+        "Nombre del proceso": "SUMINISTRO DE EQUIPOS DE TELECOMUNICACIONES Y VIDEOVIGILANCIA",
+        "Fecha y hora límite de entrega": "18 de Noviembre del 2026 / 13:00:00",
+        "Fecha límite para preguntas": "18 de Noviembre del 2026 / 13:00:00",
+        "Nombre comprador": "Karen Peñate Simancas"
+      }
+    },
+    {
+      "plano": "Texto pegado 5",
+      "proceso": "OSCBT-0766-2026",
+      "archivo": "Formato comercial - OSCBT-0766-2026.docx",
+      "datos": {
+        "Cliente/ Razón social": "Aguas de Cartagena",
+        "Número del proceso / licitación": "OSCBT-0766-2026",
+        "Nombre del proceso": "SUMINISTRO DE BATERIA PARA VEHICULO CAMEL",
+        "Fecha y hora límite de entrega": "20 de Noviembre del 2026 / 09:15:00",
+        "Fecha límite para preguntas": "20 de Noviembre del 2026 / 09:15:00",
+        "Nombre comprador": "Juan Camilo Quijano Sanin"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "plano": "Texto pegado 3",
+      "proceso": "OSCBT-0762-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0762-2026.docx'"
+    },
+    {
+      "plano": "Texto pegado 4",
+      "proceso": "OSCBT-761-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-761-2026.docx'"
+    }
+  ]
+}

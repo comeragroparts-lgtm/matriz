@@ -1,0 +1,67 @@
+{
+  "fecha_ejecucion": "11/23/2026 11:14:16 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261123-111416.xlsx",
+  "hojas_creadas": [
+    "5424998"
+  ],
+  "words_generados": [
+    "5424896.docx",
+    "5424998.docx"
+  ],
+  "words_procesados": [
+    "5424896.docx",
+    "5424998.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 2,
+  "total_agregados": 1,
+  "total_omitidos": 2,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5424998",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/23/2026",
+        "Fecha solicitud": "11/23/2026",
+        "No. de Licitacion": 5424998,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "CINTAS TRANSPORTADORAS Y OTROS EQUIPOS P/TRANSPORTE DE SOLID",
+        "Fecha de cierre": "11/27/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/02/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "BANDA TRANSP 350MMX7M HABASIT M2533-3500",
+        "P": "CINTA TRANSPORTADORA; TIPO: BANDA TRANSPORTADORA ABIERTA; ANCHO: 350 MM GROSOR: 5 MM; LONGITUD: 7000 MM; 35% DE ÁREA ABIERTA; 60% DE ÁREA ABIERTA DE CONTACTO; MAYOR APERTURA POSIBLE: 5,5X7 MM (0,22\"X0,28\") EXCELENTES PROPIEDADES DE REFRIGERACIÓN Y DRENAJE ARTICULACIÓN ABIERTA MATERIALES APTOS PARA USO ALIMENTARIO DISPONIBLES DIÁMETRO DE LA VARILLA: 5 MM (0,2\") PIÑONES DE \"VENTANA ABIERTA\" - HABASIT LINK M2533 FLUSH GRID 1\"; FABRICANTE 1: HABASIT; N-PARTE 1: M2533-3500",
+        "BRAND": "HABASIT",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424896,
+      "item": 1,
+      "descripcion": "RELOJ COMPARADOR",
+      "motivo": "Ya existe la hoja '5424896'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424896,
+      "item": 2,
+      "descripcion": "RELOJ COMPARADOR",
+      "motivo": "Ya existe la hoja '5424896'"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "fecha_ejecucion": "09/25/2026 10:59:25 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4"
+  ],
+  "estado": "error: el Excel estaba abierto, no se guardó nada",
+  "respaldo": null,
+  "hojas_creadas": [
+    "5396195"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 6,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 4",
+      "hoja": "5396195",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/25/2026",
+        "Fecha solicitud": "09/25/2026",
+        "No. de Licitacion": 5396195,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "MATERIALES ABRASIVOS",
+        "Fecha de cierre": "10/01/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "10/12/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "GRATA TRENZADA 5/8\"",
+        "P": "72118624 - Abrasivo otro tipo; TIPO: GRATA TRENZADA; MATERIAL: ACERO; PRESENTACION: UNIDAD; UTILIZACION: SOLDADURAS; CEPILLO,TIPO DE CERDA ALAM BRE TRENZADO,DIÁ. DE CEPILLO 4 PULG.,DIÁMETRO DE ALAMBRE 0.014 PULG.,ANCHO DE LA CARA 1/2 PULG.,MATERIAL DEL RELLENO ACERO AL CARBÓN ,LONGITUD DE CERDA 7/8 PULG.,ORIFICIO PARA EJE 5/8 PULG.-11,MULTI-ROSCA,RPM MÁXIMO 20,000; Marca 1: WEILER; N-parte 1: W38409",
+        "MATERIAL": 72118624,
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5395917,
+      "item": 1,
+      "descripcion": "ADAPTADOR CAMPANA MP FILTRI FR1023S025",
+      "motivo": "Ya existe la hoja '5395917'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5395917,
+      "item": 2,
+      "descripcion": "SOPORTE DE PIE MP FILTRI PDMA200",
+      "motivo": "Ya existe la hoja '5395917'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5396014,
+      "item": 1,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5396014'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5396014,
+      "item": 2,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5396014'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5395976,
+      "item": 1,
+      "descripcion": "TUBO TERMOENCOGIBLE REF:FP-301 DE 3/16\"",
+      "motivo": "Ya existe la hoja '5395976'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5395976,
+      "item": 2,
+      "descripcion": "TUBO TERMOENCOGIBLE REF:FP-301 DE 1/4\"",
+      "motivo": "Ya existe la hoja '5395976'"
+    }
+  ]
+}

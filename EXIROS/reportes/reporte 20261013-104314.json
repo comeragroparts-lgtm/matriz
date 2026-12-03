@@ -1,0 +1,170 @@
+{
+  "fecha_ejecucion": "10/13/2026 10:43:14 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7"
+  ],
+  "estado": "error: el Excel estaba abierto, no se guardó nada",
+  "respaldo": null,
+  "hojas_creadas": [
+    "5404127"
+  ],
+  "words_generados": [
+    "5404127.docx"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 17,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 7",
+      "hoja": "5404127",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404127,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "REPUESTOS MECANICOS P/EQUIPOS MOVILES",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/30/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "KSU-6001853120 FILTRO DE AIRE",
+        "P": "72125164 - REPUESTO HIDRÁULICO/NEUMÁTICO PARA AUTOMOTOR; COMPONENTE: FILTRO DE AIRE; FABRICANTE 1: KOMATSU; N-PARTE 1: 6001853120",
+        "MATERIAL": 72125164,
+        "BRAND": "KOMATSU",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 1,
+      "descripcion": "METRIC TAP/DIE SET, RAW STEEL, 41 PIECES",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 2,
+      "descripcion": "BIT ALLEN 6 MM SLOKY 0-TPK-B03-H060-50-X",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 3,
+      "descripcion": "DESTORNILLADOR PALA 3/8\"X10\"",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 4,
+      "descripcion": "JUEGO COPAS 4MM-13MM 18 PZS STANLEY",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 5,
+      "descripcion": "JUEGO LLAVES MIXTAS MM",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5404241,
+      "item": 1,
+      "descripcion": "GASKET V/V ADMI AIRE DENAIR 1507005088",
+      "motivo": "Ya existe la hoja '5404241'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5404241,
+      "item": 2,
+      "descripcion": "GASKET;COMP TORNI;DENAIR 1507005116",
+      "motivo": "Ya existe la hoja '5404241'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5404284,
+      "item": 1,
+      "descripcion": "REFRIGERANTE GULF",
+      "motivo": "Ya existe la hoja '5404284'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5404126,
+      "item": 1,
+      "descripcion": "MOTOBOMBA NIPPON OIL PUMPS TOP-2MY750",
+      "motivo": "Ya existe la hoja '5404126'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5404126,
+      "item": 2,
+      "descripcion": "O-RING PRP158 Ø120.32X2.62 EOV 8-200",
+      "motivo": "Ya existe la hoja '5404126'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5404115,
+      "item": 1,
+      "descripcion": "DISCO CORTE 115X1MM HILTI 2126589",
+      "motivo": "Ya existe la hoja '5404115'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5404115,
+      "item": 2,
+      "descripcion": "DISCO DE CORTE PULIDORA 7\"",
+      "motivo": "Ya existe la hoja '5404115'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5404115,
+      "item": 3,
+      "descripcion": "LIJA AGUA 150",
+      "motivo": "Ya existe la hoja '5404115'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5404067,
+      "item": 1,
+      "descripcion": "PRISIONERO PUNTA PLANA M16X2X50",
+      "motivo": "Ya existe la hoja '5404067'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5404067,
+      "item": 2,
+      "descripcion": "TORNILLO HEX. M8X40MM G8",
+      "motivo": "Ya existe la hoja '5404067'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5404067,
+      "item": 3,
+      "descripcion": "PRISIONERO S/CABEZA 6MA X 8",
+      "motivo": "Ya existe la hoja '5404067'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5404067,
+      "item": 4,
+      "descripcion": "TUERCA EXAG.AUTOBLOQUEANTE M20 DIN 985 8",
+      "motivo": "Ya existe la hoja '5404067'"
+    }
+  ]
+}

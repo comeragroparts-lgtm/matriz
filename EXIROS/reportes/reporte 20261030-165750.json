@@ -1,0 +1,189 @@
+{
+  "fecha_ejecucion": "10/30/2026 04:57:50 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7",
+    "Texto pegado 8"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261030-165750.xlsx",
+  "hojas_creadas": [
+    "5414208"
+  ],
+  "words_generados": [
+    "5414243.docx",
+    "5414241.docx",
+    "5413975.docx",
+    "5413976.docx",
+    "5414239.docx",
+    "5414238.docx",
+    "5414201.docx",
+    "5414208.docx"
+  ],
+  "imagenes": 8,
+  "total_agregados": 2,
+  "total_omitidos": 15,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 8",
+      "hoja": "5414208",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5414208,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TARJETAS Y MODULOS ELECTRONICOS",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/21/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "TARJETA DIVISOR DE SEÑAL ELECTRONICA",
+        "P": "71730864 - TARJETA Y MODULO ELECTRONICO; CARACTERISTICAS: DIVISOR DE SEÑAL EQUIPO: UNIDAD PROCESADORA DE SEÑAL InterfazDivisor de señal de interfaz eléctrica.; FABRICANTE 1: ELTRA; N-PARTE 1: EMB8 / 24L8 / 24L5L.1V",
+        "MATERIAL": 71730864,
+        "BRAND": "ELTRA",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "hoja": "5414208",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5414208,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "TARJETAS Y MODULOS ELECTRONICOS",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/21/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "MODULO ENTRADA ANALOG BMX AMI 0810",
+        "P": "71691237 - TARJETA Y MODULO ELECTRONICO; CARACTERISTICAS: MODULO DE ENTRADAS ANALOG ICAS 8 CANALES; EQUIPO: PLC; COMPONENTE: OPTOACOPLADOR DE SEÑAL ENCODER ENTRADAS: 8 CANALES AISLADOS DE ALTA DENSIDAD;RESISTENCIAS INTERNAS PROT EGIDAS 250 OHM;RESOLUCION DE VISUALIZACION 16 BITS;RANGO DE MEDICION +/- 10V;+/-5V; 0 A 10 V;0 A 5 V; 1 A 5 V; +/- 20MA; 0 A 20 MA; 4 A 20 MA; FABRICANTE 1: SCHNEIDER ELECTRIC; N-PARTE 1: BMX AMI0810",
+        "MATERIAL": 71691237,
+        "BRAND": "SCHNEIDER ELECTRIC",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414243,
+      "item": 1,
+      "descripcion": "JUNTA ROTATIVA DEUBLIN 2420-023-137",
+      "motivo": "Ya existe la hoja '5414243'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414241,
+      "item": 1,
+      "descripcion": "INDICADOR NIVEL STEED HYDRAULICS LS-3RL",
+      "motivo": "Ya existe la hoja '5414241'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 1,
+      "descripcion": "KIT LIMPIEZA BOQUILLAS USA TOOLS TC-08W",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 2,
+      "descripcion": "JUEGO DESTORNILLADORES RELOJERIA",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 3,
+      "descripcion": "MACHUELO 1/2\" UNC",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 4,
+      "descripcion": "ADAPTADOR 1/2 A 3/4, URREA, 7652",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 5,
+      "descripcion": "JUEGO LLAVES ALLEN EKLIND 33910",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5413976,
+      "item": 1,
+      "descripcion": "SERVICE KIT ALFA LAVAL 55856403",
+      "motivo": "Ya existe la hoja '5413976'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5413976,
+      "item": 2,
+      "descripcion": "CUBO MEP C5C0526",
+      "motivo": "Ya existe la hoja '5413976'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5414239,
+      "item": 1,
+      "descripcion": "LIJA AGUA 320",
+      "motivo": "Ya existe la hoja '5414239'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5414238,
+      "item": 1,
+      "descripcion": "BOTA CAUCHO PUNTERA PLATINA T.40",
+      "motivo": "Ya existe la hoja '5414238'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5414238,
+      "item": 2,
+      "descripcion": "BOTA CAUCHO PUNTERA PLATINA T.42",
+      "motivo": "Ya existe la hoja '5414238'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5414238,
+      "item": 3,
+      "descripcion": "BOTA CAUCHO PUNTERA PLATINA T.41",
+      "motivo": "Ya existe la hoja '5414238'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5414201,
+      "item": 1,
+      "descripcion": "CORNETA PARA CARRO 24 VDC",
+      "motivo": "Ya existe la hoja '5414201'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5414201,
+      "item": 2,
+      "descripcion": "BATERIA 4D1300 MAC ARRANQUE 1300A",
+      "motivo": "Ya existe la hoja '5414201'"
+    }
+  ]
+}

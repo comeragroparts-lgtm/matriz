@@ -1,0 +1,41 @@
+{
+  "fecha_ejecucion": "09/28/2026 08:23:52 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260928-082352.xlsx",
+  "hojas_creadas": [
+    "5397204"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5397204",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5397204,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "CONDUCTORES ELECTRICOS",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/27/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "CABLE MULTICOND 12X16 AWG CARRETE 500 M",
+        "P": "71616868 - CABLE ELECTRICO; NUMERO DE CONDUCTORES: 12; SECCIÓN: 1.3 MM2; DIAMETRO D EL CABLE: 0.53 MM; DIAMETRO EXTERIOR: 16.4 MM; TIPO: INSTALACION FIJA; C LASE DE AISLAMIENTO: TERMOPLASTICO ANTILLAMA; MATERIAL DE LAS VAINAS: TE RMOPLASTICO ANTILLAMA; TENSION ELECTRICA: 600 V; TEMPERATURA DEL CABLE: 70 - 80 C; CALIBRE: 16 AWG; APLICACIÓN: CONTROL; IDENTIFICACION DEL COND UCTOR: COLORES; FLEXIBILIDAD: CLASE C; FORMATO DE ENTREGA CARRETE DE 500 METROS; Otras Marcas: ARGOS, PRYSMIAN, MARLEW, CIMET, IMSA, DECKER-INDELQUI, ICONEL, CENTELSA, PROCABLE, NEXANS, COFIBAM, TECNO INDUSIL; DRAKA; TAPPAN; TPC WIRE, LAPP KABEL, SAB KABEL; TPC WIRE; FABRICANTE 1: CONDUMEX; FABRICANTE 2: VIAKON; FABRICANTE 3: GENERAL CABLE; MODELO 3: CAROL BRAND",
+        "MATERIAL": 71616868,
+        "BRAND": "CONDUMEX",
+        "QUANTITY": 100,
+        "Unit of measure": "M - Meter"
+      }
+    }
+  ],
+  "omitidos": []
+}

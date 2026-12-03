@@ -1,0 +1,94 @@
+{
+  "fecha_ejecucion": "10/15/2026 08:55:48 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261015-085548.xlsx",
+  "hojas_creadas": [
+    "5405590"
+  ],
+  "words_generados": [],
+  "imagenes": 0,
+  "total_agregados": 3,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5405590",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/15/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405590,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "INSTRUMENTOS MANUALES DE MEDICION ELECTRICA",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/06/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "MULTIMETRO FLUKE 117",
+        "P": "37004180 - MULTIMETRO; TIPO: DIGITAL; RANGO DE VDC: 0,6 V - 600 V; RANGO DE VAC: 0, 6 V - 600 V; RANGO DE CORRIENTE: 6 A - 20 A; RANGO OHMICO: 600 OHMS - 40 MOHMS; SE ALIMENTA CON BATERIA DE 9 V; FABRICANTE 1: FLUKE; N-PARTE 1: 117",
+        "MATERIAL": 37004180,
+        "BRAND": "FLUKE",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5405590",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/15/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405590,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "INSTRUMENTOS MANUALES DE MEDICION ELECTRICA",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/06/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "MULTIMETRO FLUKE 117",
+        "P": "37004180 - MULTIMETRO; TIPO: DIGITAL; RANGO DE VDC: 0,6 V - 600 V; RANGO DE VAC: 0, 6 V - 600 V; RANGO DE CORRIENTE: 6 A - 20 A; RANGO OHMICO: 600 OHMS - 40 MOHMS; SE ALIMENTA CON BATERIA DE 9 V; FABRICANTE 1: FLUKE; N-PARTE 1: 117",
+        "MATERIAL": 37004180,
+        "BRAND": "FLUKE",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5405590",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "10/15/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405590,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "INSTRUMENTOS MANUALES DE MEDICION ELECTRICA",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/06/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "MULTIMETRO FLUKE 117",
+        "P": "37004180 - MULTIMETRO; TIPO: DIGITAL; RANGO DE VDC: 0,6 V - 600 V; RANGO DE VAC: 0, 6 V - 600 V; RANGO DE CORRIENTE: 6 A - 20 A; RANGO OHMICO: 600 OHMS - 40 MOHMS; SE ALIMENTA CON BATERIA DE 9 V; FABRICANTE 1: FLUKE; N-PARTE 1: 117",
+        "MATERIAL": 37004180,
+        "BRAND": "FLUKE",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

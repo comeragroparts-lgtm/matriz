@@ -1,0 +1,40 @@
+{
+  "fecha_ejecucion": "09/25/2026 09:04:49 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "PLANO.docx"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260925-090449.xlsx",
+  "hojas_creadas": [
+    "5396132"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "PLANO.docx",
+      "hoja": "5396132",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/25/2026",
+        "Fecha solicitud": "09/25/2026",
+        "No. de Licitacion": 5396132,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "OTROS ELEMENTOS DE UNION",
+        "Fecha de cierre": "10/01/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "10/27/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "PASADOR D20X70MM ROSCA INTERIOR ISO 8735",
+        "P": "71721095 - Espina; TIPO: CILINDRICO ROSCA INTERNA; DIAMETRO NOMINAL: 20 mm; LARGO: 70 mm; DIMENSIONES SEGUN NORMA: ISO 8735 - DIN 7979; NORMA D E MATERIAL: ACERO ENDURECIDO 60HRC; ROSCA M10",
+        "MATERIAL": 71721095,
+        "QUANTITY": 3,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

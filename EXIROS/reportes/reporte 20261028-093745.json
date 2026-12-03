@@ -1,0 +1,91 @@
+{
+  "fecha_ejecucion": "10/28/2026 09:37:45 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261028-093745.xlsx",
+  "hojas_creadas": [
+    "5412656"
+  ],
+  "words_generados": [
+    "5413027.docx",
+    "5412656.docx"
+  ],
+  "imagenes": 2,
+  "total_agregados": 1,
+  "total_omitidos": 6,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5412656",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/28/2026",
+        "Fecha solicitud": "10/28/2026",
+        "No. de Licitacion": 5412656,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "QUEMADORES",
+        "Fecha de cierre": "11/03/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Marianita GIRALDO",
+        "REFERENCE": "AST40HB-300/23 5",
+        "DESCRIPTION SHORT": "QUEMADOR PILOTO AST-40",
+        "P": "78681689 - REPUESTO PARA QUEMADOR; COMPONENTE: PILOTO DE QUEMADOR; CARCASA DE AIRE: ALUMINIO FUNDIDO A PRESION - TEMP MAX HORNO PARA APLICACION: 1050°C - MATERIAL DE TUBERIA FUEGO: SUS 310S -POTENCIA: 20KW - PRESION ENTRADA AIRE: 50 MBAR - PRESION ENTRADA GAS : 30 MBAR - COMBUSTIBLE: GAS NATURAL/GLP/COG - REALCION AJUSTE: 1/6.; FABRICANTE 1: ASTECHNIC; N-PARTE 1: 101010400005; MODELO 1: AST40HB-300/23 5",
+        "MATERIAL": 78681689,
+        "BRAND": "ASTECHNIC",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 1,
+      "descripcion": "TOR HEX PUNTA REBAJADA M24X3X80 A2",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 2,
+      "descripcion": "TUERCA EXAG.AUTOBLOQUEANTE M30 DIM 985 8",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 3,
+      "descripcion": "TOR BRISTOL CAB CILINDRICA M16X130 8,8",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 4,
+      "descripcion": "KIT INSERTO ROSC MCMASTER-CARR 91732A961",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 5,
+      "descripcion": "TUERCA EXAG.AUTOBLOQUEANTE M20 DIN 985 8",
+      "motivo": "Ya existe la hoja '5413027'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413027,
+      "item": 6,
+      "descripcion": "TOR BRISTOL CAB CILINDRICA M16X130 8,8",
+      "motivo": "Ya existe la hoja '5413027'"
+    }
+  ]
+}

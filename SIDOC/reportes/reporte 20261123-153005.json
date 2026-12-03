@@ -1,0 +1,32 @@
+{
+  "fecha_ejecucion": "11/23/2026 03:30:05 PM",
+  "plantilla": "Formato comercial procesos de licitación.docx",
+  "planos": [
+    "plano.docx",
+    "Texto pegado 1"
+  ],
+  "total_generados": 1,
+  "total_omitidos": 1,
+  "generados": [
+    {
+      "plano": "Texto pegado 1",
+      "proceso": "SC-00071054",
+      "archivo": "Formato comercial - SC-00071054.docx",
+      "datos": {
+        "Cliente/ Razón social": "SIDOC",
+        "Número del proceso / licitación": "SC-00071054",
+        "Nombre del proceso": "Solicitud de cotización SC-00071054 — SIDOC",
+        "Fecha y hora límite de entrega": "24/11/2026 / 10:00:00 am",
+        "Fecha límite para preguntas": "24/11/2026 / 10:00:00 am",
+        "Nombre comprador": "Abastyc · SIDOC SIDOC"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "plano": "plano.docx",
+      "proceso": "SC-00071022",
+      "motivo": "Ya existe 'Formato comercial - SC-00071022.docx'"
+    }
+  ]
+}

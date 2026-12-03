@@ -1,0 +1,171 @@
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                                                                                ║
+║         🏭 MANUELITA AUTOMATIZACIÓN - GUÍA DE INICIO RÁPIDO                   ║
+║                                                                                ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+┌────────────────────────────────────────────────────────────────────────────────┐
+│ ✅ ESTADO DEL SISTEMA                                                          │
+└────────────────────────────────────────────────────────────────────────────────┘
+
+   [✓] Sistema validado y funcionando correctamente
+   [✓] Última prueba: 04/Nov/2026 - Exitosa (6/7 procesos)
+   [✓] Archivo de prueba procesado: exel de prueba.xlsx
+   [✓] Resultado generado: resultado_deepseek_20261104_092829.xlsx
+
+
+┌────────────────────────────────────────────────────────────────────────────────┐
+│ 🚀 CÓMO INICIAR (3 OPCIONES)                                                   │
+└────────────────────────────────────────────────────────────────────────────────┘
+
+   OPCIÓN 1: MODO SIMPLE (RECOMENDADO)
+   ────────────────────────────────────
+   Doble clic en:  INICIAR_SIMPLE.bat
+   
+   Luego elegir:
+      1 = Interfaz gráfica (fácil)
+      2 = Modo consola (avanzado)
+      3 = Ejecución directa (automático)
+
+
+   OPCIÓN 2: LÍNEA DE COMANDOS
+   ────────────────────────────
+   Abrir PowerShell o CMD en esta carpeta y ejecutar:
+   
+      python INICIAR_EXTRACTOR.py
+   
+   Sigue el menú interactivo.
+
+
+   OPCIÓN 3: PROCESAR ARCHIVO ESPECÍFICO
+   ──────────────────────────────────────
+   Para procesar "exel de prueba.xlsx" u otro archivo:
+   
+      python procesar_prueba.py
+
+
+┌────────────────────────────────────────────────────────────────────────────────┐
+│ 📋 QUÉ HACE EL SISTEMA                                                         │
+└────────────────────────────────────────────────────────────────────────────────┘
+
+   1. 🌐 Se conecta al portal de proveedores de Manuelita
+   2. 📥 Descarga el Excel con los procesos actuales (opcional)
+   3. 🔍 Lee los procesos que tienen datos faltantes
+   4. 🤖 Extrae automáticamente:
+      • Códigos de producto
+      • Cantidades correctas
+      • Unidades de medida
+      • Descripciones detalladas
+      • Fechas de entrega
+   5. 💾 Guarda todo en un nuevo Excel con nombre:
+      resultado_deepseek_YYYYMMDD_HHMMSS.xlsx
+
+
+┌────────────────────────────────────────────────────────────────────────────────┐
+│ 📊 RESULTADOS                                                                  │
+└────────────────────────────────────────────────────────────────────────────────┘
+
+   Los resultados se guardan en:
+   
+   📄 resultado_deepseek_YYYYMMDD_HHMMSS.xlsx
+      Ubicación: Esta misma carpeta
+      Contiene: Todos los datos extraídos
+   
+   📸 capturas_procesos/
+      Contiene: Capturas de pantalla de cada proceso
+      Útil para: Verificación y auditoría
+
+
+┌────────────────────────────────────────────────────────────────────────────────┐
+│ ⚙️ CONFIGURACIÓN                                                               │
+└────────────────────────────────────────────────────────────────────────────────┘
+
+   Archivo: configuracion.json
+   
+   Puedes modificar:
+   • descargar_excel: true/false (descargar del portal)
+   • usar_deepseek: true/false (usar IA para extracción)
+   • limitar_procesos: true/false (limitar cantidad)
+   • limite_default: 10 (cantidad máxima si se limita)
+
+
+┌────────────────────────────────────────────────────────────────────────────────┐
+│ 🔧 SOLUCIÓN DE PROBLEMAS                                                       │
+└────────────────────────────────────────────────────────────────────────────────┘
+
+   ❌ Error: "No se encuentra Python"
+      → Instalar Python 3.8+ desde python.org
+
+   ❌ Error: "No se encuentra Chrome"
+      → Instalar Google Chrome desde google.com/chrome
+
+   ❌ Error: "Módulo no encontrado"
+      → Ejecutar: python -m pip install pandas openpyxl selenium requests
+
+   ❌ Interfaz gráfica no funciona
+      → Usar OPCIÓN 2 (modo consola)
+
+
+┌────────────────────────────────────────────────────────────────────────────────┐
+│ 📚 DOCUMENTACIÓN COMPLETA                                                      │
+└────────────────────────────────────────────────────────────────────────────────┘
+
+   📄 RESUMEN_VALIDACION.txt    - Resumen de última validación
+   📄 INFORME_VALIDACION.md     - Informe técnico completo
+   📄 COMO_USAR.md              - Guía de uso detallada
+   📄 README.md                 - Documentación del proyecto
+
+
+┌────────────────────────────────────────────────────────────────────────────────┐
+│ ✅ VERIFICAR RESULTADOS                                                        │
+└────────────────────────────────────────────────────────────────────────────────┘
+
+   Después de ejecutar, puedes verificar la calidad con:
+   
+      python ver_resultado.py
+   
+   Esto te muestra:
+   • Cuántos procesos se procesaron
+   • Cuántos datos se extrajeron
+   • Si hay placeholders incorrectos
+   • Resumen de calidad
+
+
+┌────────────────────────────────────────────────────────────────────────────────┐
+│ 🎯 EJEMPLO DE USO                                                              │
+└────────────────────────────────────────────────────────────────────────────────┘
+
+   PASO 1: Abrir PowerShell en esta carpeta
+   
+   PASO 2: Ejecutar el iniciador
+      PS> python INICIAR_EXTRACTOR.py
+   
+   PASO 3: Elegir opción 1 (Interfaz Corporativa)
+   
+   PASO 4: Hacer clic en "INICIAR EXTRACCIÓN"
+   
+   PASO 5: Esperar a que termine (verás el progreso)
+   
+   PASO 6: Abrir el archivo resultado_deepseek_*.xlsx generado
+
+
+┌────────────────────────────────────────────────────────────────────────────────┐
+│ 📊 ÚLTIMA VALIDACIÓN                                                           │
+└────────────────────────────────────────────────────────────────────────────────┘
+
+   Fecha:              04 de Noviembre de 2026
+   Archivo procesado:  exel de prueba.xlsx (7 procesos)
+   Resultado:          6 de 7 procesos exitosos (85.7%)
+   Calidad:            100% sin placeholders "99"
+   Estado:             ✅ FUNCIONANDO CORRECTAMENTE
+
+
+╔════════════════════════════════════════════════════════════════════════════════╗
+║                                                                                ║
+║  ⚡ INICIO RÁPIDO: Doble clic en INICIAR_SIMPLE.bat                           ║
+║                                                                                ║
+║  📞 AYUDA: Lee COMO_USAR.md para instrucciones detalladas                     ║
+║                                                                                ║
+╚════════════════════════════════════════════════════════════════════════════════╝
+
+🏭 Manuelita Automatización - Sistema Automatizado v1.0

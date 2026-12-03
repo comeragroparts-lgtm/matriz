@@ -1,0 +1,20 @@
+onsulta de la información y detalle de la solicitud
+Una vez abierta la solicitud, se deben identificar dos secciones clave
+
+1. Información general de la solicitud
+
+En la parte superior se encuentra la información general de la licitación, donde se deben identificar los siguientes datos
+- Número de solicitud.
+- Nombre de la solicitud.
+- Comprador.
+- Fecha de creación o inicio.
+- Fecha y hora de cierre.
+2. Información detallada de los ítems
+
+En la parte inferior se encuentra el listado de los ítems solicitados. Se debe hacer clic sobre cada ítem para desplegar su detalle y consultar la siguiente información
+- Cantidad solicitada.
+- Unidad de medida.
+- Descripción detallada del material.
+- Referencia y fabricante, cuando estén especificados.
+- Información técnica relevante.
+Es importante desplegar el detalle de todos los ítems para garantizar que se recopile la información completa de cada referencia solicitada.

@@ -1,0 +1,285 @@
+{
+  "fecha_ejecucion": "09/30/2026 10:30:52 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260930-103052.xlsx",
+  "hojas_creadas": [
+    "5398348"
+  ],
+  "words_generados": [
+    "5398348.docx"
+  ],
+  "total_agregados": 3,
+  "total_omitidos": 27,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5398348",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398348,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "05/18/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "GASKET V/V ADMI AIRE DENAIR 1507005088",
+        "P": "78690789 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: GASKET; MAQUINA: COMPRESOR DE TORNILLO; FABRICANTE 1: DENAIR; N-PARTE 1: 1507005088",
+        "MATERIAL": 78690789,
+        "BRAND": "DENAIR",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5398348",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398348,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "05/18/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "GASKET;COMP TORNI;DENAIR 1507005116",
+        "P": "78690785 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: GASKET; MAQUINA: COMPRESOR DE TORNILLO; Gasket tuberia aceite intercambaidor; FABRICANTE 1: DENAIR; N-PARTE 1: 1507005116",
+        "MATERIAL": 78690785,
+        "BRAND": "DENAIR",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5398348",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398348,
+        "Cliente": "Ferrasa",
+        "Planta": "Barranquilla",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/18/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "CUCHILLO DE CORTE POS.1007 NR350",
+        "P": "71654033 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: CUCHILLO DE CORT E POSICION 1007; MAQUINA: VITARI MODELO NR350 MATRICULA 16787; POSICION: 1007; FABRICANTE 1: VITARI; N-PARTE 1: 533657170",
+        "MATERIAL": 71654033,
+        "BRAND": "VITARI",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 1,
+      "descripcion": "KIT REPARACION HELICOIL PLUS M10X1.50",
+      "motivo": "Ya existe la hoja '5398349'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 2,
+      "descripcion": "TOR HEX PUNTA REBAJADA M20X2,5X80 A2",
+      "motivo": "Ya existe la hoja '5398349'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 3,
+      "descripcion": "TORNILLO SOCKET M12 X 1.75 X 110 MM",
+      "motivo": "Ya existe la hoja '5398349'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 4,
+      "descripcion": "ARANDELA DE PRESION;M20; DIN 127",
+      "motivo": "Ya existe la hoja '5398349'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 5,
+      "descripcion": "TORNILLO M8X1,25X25 MM DIN933-ISO4762",
+      "motivo": "Ya existe la hoja '5398349'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 6,
+      "descripcion": "TORNILLO BRISTOL INOX M12X50 UNI 5931",
+      "motivo": "Ya existe la hoja '5398349'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 7,
+      "descripcion": "TORNILLO M5X0,8X25 MM DIN912-ISO4762",
+      "motivo": "Ya existe la hoja '5398349'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 8,
+      "descripcion": "TORNILLO M5X0,8X25 MM DIN912-ISO4762",
+      "motivo": "Ya existe la hoja '5398349'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398349,
+      "item": 9,
+      "descripcion": "TORNILLO M5X0,8X25 MM DIN912-ISO4762",
+      "motivo": "Ya existe la hoja '5398349'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 1,
+      "descripcion": "PORTA CINCEL MANOS LIBRES MCA. PROTO",
+      "motivo": "Ya existe la hoja '5398347'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 2,
+      "descripcion": "COPA DE IMPACTO 46MM",
+      "motivo": "Ya existe la hoja '5398347'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 3,
+      "descripcion": "COPA DE IMPACTO 46MM",
+      "motivo": "Ya existe la hoja '5398347'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 4,
+      "descripcion": "JUEGO LLAVES ALLEN EKLIND 33910",
+      "motivo": "Ya existe la hoja '5398347'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 5,
+      "descripcion": "ESCALERA TIPO TIJERA C/PLATAFORMA 1.2MT",
+      "motivo": "Ya existe la hoja '5398347'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 6,
+      "descripcion": "ESCALERA TIPO TIJERA C/PLATAFORMA 1.2MT",
+      "motivo": "Ya existe la hoja '5398347'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 7,
+      "descripcion": "SOCKET BRISTOL IMPACTO 8MM CUADR. 1/2\"",
+      "motivo": "Ya existe la hoja '5398347'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 8,
+      "descripcion": "SOCKET BRISTOL IMPACTO 10MM CUADR. 1/2\"",
+      "motivo": "Ya existe la hoja '5398347'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 9,
+      "descripcion": "DADO DE IMPACTO ENT 3/4\" X ALLEN 17MM",
+      "motivo": "Ya existe la hoja '5398347'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 10,
+      "descripcion": "LLAVE MIXTA 19MM",
+      "motivo": "Ya existe la hoja '5398347'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 11,
+      "descripcion": "BROCHA CERDA VULCANIZADA 1\" PICASSO",
+      "motivo": "Ya existe la hoja '5398347'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 12,
+      "descripcion": "ESCALERA ALUMINIO TIJERA 2,1M",
+      "motivo": "Ya existe la hoja '5398347'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 13,
+      "descripcion": "PINZA SACA CLIP 7\" REF.393 PROTO EXTER.",
+      "motivo": "Ya existe la hoja '5398347'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 14,
+      "descripcion": "PINZA PRENSA TIPO C L.8\"",
+      "motivo": "Ya existe la hoja '5398347'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 15,
+      "descripcion": "BROCHA CERDA VULCANIZADA 4\"",
+      "motivo": "Ya existe la hoja '5398347'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 16,
+      "descripcion": "MACHUELO 1/2\" UNC",
+      "motivo": "Ya existe la hoja '5398347'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 17,
+      "descripcion": "PINZA PINES HAZET 1846B-1",
+      "motivo": "Ya existe la hoja '5398347'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398347,
+      "item": 18,
+      "descripcion": "LLAVE TUBERIA 36\"",
+      "motivo": "Ya existe la hoja '5398347'"
+    }
+  ]
+}

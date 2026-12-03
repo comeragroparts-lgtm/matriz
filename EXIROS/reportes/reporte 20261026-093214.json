@@ -1,0 +1,145 @@
+{
+  "fecha_ejecucion": "10/26/2026 09:32:14 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261026-093214.xlsx",
+  "hojas_creadas": [
+    "5411246"
+  ],
+  "words_generados": [
+    "5411250.docx",
+    "5411248.docx",
+    "5411438.docx",
+    "5411176.docx",
+    "5411246.docx"
+  ],
+  "imagenes": 5,
+  "total_agregados": 3,
+  "total_omitidos": 6,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5411246",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/26/2026",
+        "Fecha solicitud": "10/26/2026",
+        "No. de Licitacion": 5411246,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "MATERIALES PARA AISLACION",
+        "Fecha de cierre": "10/30/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "PLACA AISL GPO3 1150X75X75X6 ANGULAR",
+        "P": "72141287 - MATERIAL PARA AISLACION; TIPO: ANGULAR; MATERIAL: FIBRA DE VIDRIO Y RESI NA DE POLIESTER; ANCHO: 75 MM; GROSOR: 6 MM; LONGITUD: 1150 MM; APLICACI ON/CAPACIDAD: PLACA AISLANTE HORNO ELECTRICO DE ARCO; PLACA PARA CIERRE DESLIZANTE; APLICACION: PLACA AISLANTE HORNO ELECTRICO DE ARCO; MATERIAL CONSTRUCTIVO: FIBRA DE VIDRIO Y RESINA DE POLIESTER; TIPO: ANGULAR; CAL IDAD DEL MATERIAL: NEMA GPO-3; DIMENSIONES: 1150 MMS LARGO X 75 MMS X 75 MMS X 6 MMS ESPESOR",
+        "MATERIAL": 72141287,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5411246",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/26/2026",
+        "Fecha solicitud": "10/26/2026",
+        "No. de Licitacion": 5411246,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "MATERIALES PARA AISLACION",
+        "Fecha de cierre": "10/30/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Marianita GIRALDO",
+        "REFERENCE": "SCOTCH 35",
+        "DESCRIPTION SHORT": "CINTA AISLANTE 3M COLOR VERDE",
+        "P": "72129540 - MATERIAL PARA AISLACION; TIPO: AISLANTE ELECTRICA; MATERIAL: POLIVINIL C LORURO; ANCHO: 19 MM; GROSOR: 0.178 MM; LONGITUD: 20 M; COLOR: VERDE; AP LICACION/CAPACIDAD: AISLANTE - CODIFICACION POR COLORES; ELONGACION: 225 %; TEMPERATURA DE OPERACION CONTINUA: 105°C; TENSION DE OPERACION (UL 51 0): 600V; FABRICANTE 1: 3M; MODELO 1: SCOTCH 35",
+        "MATERIAL": 72129540,
+        "BRAND": "3M",
+        "QUANTITY": 8,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5411246",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "10/26/2026",
+        "Fecha solicitud": "10/26/2026",
+        "No. de Licitacion": 5411246,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "MATERIALES PARA AISLACION",
+        "Fecha de cierre": "10/30/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Marianita GIRALDO",
+        "REFERENCE": "SCOTCH 35",
+        "DESCRIPTION SHORT": "CINTA AISLANTE 3M COLOR AMARILLO",
+        "P": "72129541 - MATERIAL PARA AISLACION; TIPO: AISLANTE ELECTRICA; MATERIAL: POLIVINIL C LORURO; ANCHO: 19 MM; GROSOR: 0.178 MM; LONGITUD: 20 M; COLOR: AMARILLO APLICACION/CAPACIDAD: AISLANTE - CODIFICACION POR COLORES; ELONGACION: 2 25%; TEMPERATURA DE OPERACION CONTINUA: 105°C; TENSION DE OPERACION (UL 510): 600V; FABRICANTE 1: 3M; MODELO 1: SCOTCH 35",
+        "MATERIAL": 72129541,
+        "BRAND": "3M",
+        "QUANTITY": 9,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5411250,
+      "item": 1,
+      "descripcion": "BOMBA INMERSIÓN TC 63/560-Z + 002",
+      "motivo": "Ya existe la hoja '5411250'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5411250,
+      "item": 2,
+      "descripcion": "TAPON 1\" GAS (TO DRAW)",
+      "motivo": "Ya existe la hoja '5411250'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5411248,
+      "item": 1,
+      "descripcion": "INDICADOR TUERCA 40MM CHECKPOINT CPY40",
+      "motivo": "Ya existe la hoja '5411248'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5411438,
+      "item": 1,
+      "descripcion": "REJILLA P/COPLE FALK TIPO T10-1070T,",
+      "motivo": "Ya existe la hoja '5411438'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5411438,
+      "item": 2,
+      "descripcion": "REJILLA P/COPLE FALK TIPO T10-1070T,",
+      "motivo": "Ya existe la hoja '5411438'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5411176,
+      "item": 1,
+      "descripcion": "MONITOR CORRIENTE METALTEX DCI2AD-W",
+      "motivo": "Ya existe la hoja '5411176'"
+    }
+  ]
+}

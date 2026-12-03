@@ -1,0 +1,155 @@
+{
+  "fecha_ejecucion": "10/30/2026 03:18:45 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "error: el Excel estaba abierto, no se guardó nada",
+  "respaldo": null,
+  "hojas_creadas": [
+    "5414243"
+  ],
+  "words_generados": [
+    "5414273.docx",
+    "5414240.docx",
+    "5414243.docx"
+  ],
+  "imagenes": 3,
+  "total_agregados": 1,
+  "total_omitidos": 15,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5414243",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5414243,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "UNIONES GIRATORIAS",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/01/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "JUNTA ROTATIVA DEUBLIN 2420-023-137",
+        "P": "71742193 - UNION GIRATORIA; DIAMETRO DE ENTRADA: 45.9 MM; TIPO DE ROSCA ENTRADA: GA S 1\"-11; DIAMETRO DE SALIDA: 17.5 MM; PRESION MAXIMA DE TRABAJO: 10 BAR; FABRICANTE 1: DEUBLIN; N-PARTE 1: 2420-023-137",
+        "MATERIAL": 71742193,
+        "BRAND": "DEUBLIN",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414273,
+      "item": 1,
+      "descripcion": "MONITOR LED 23'' FULL HD",
+      "motivo": "Ya existe la hoja '5414273'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414240,
+      "item": 1,
+      "descripcion": "TORNILLO M5X0,8X25 MM DIN912-ISO4762",
+      "motivo": "Ya existe la hoja '5414240'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414240,
+      "item": 2,
+      "descripcion": "PRISIONERO DIN916 M8X12MM",
+      "motivo": "Ya existe la hoja '5414240'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414240,
+      "item": 3,
+      "descripcion": "TUERCA AUTOBLOQUEANTE M10",
+      "motivo": "Ya existe la hoja '5414240'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414240,
+      "item": 4,
+      "descripcion": "PRISIONERO PUNTA PLANA M16X2X50",
+      "motivo": "Ya existe la hoja '5414240'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414240,
+      "item": 5,
+      "descripcion": "TORNILLO M12X1,75X30 MM DIN912-ISO4762",
+      "motivo": "Ya existe la hoja '5414240'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414240,
+      "item": 6,
+      "descripcion": "TORNILLO SOCKET M20 X 2.5 X 40 MM .",
+      "motivo": "Ya existe la hoja '5414240'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414240,
+      "item": 7,
+      "descripcion": "KIT REP. INSERTOS HELICOIL M12X1.5X1.5D",
+      "motivo": "Ya existe la hoja '5414240'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414240,
+      "item": 8,
+      "descripcion": "KIT REPARACION HELICOIL PLUS M10X1.50",
+      "motivo": "Ya existe la hoja '5414240'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414240,
+      "item": 9,
+      "descripcion": "TUERCA AUTOBLOQUEANTE M10",
+      "motivo": "Ya existe la hoja '5414240'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414240,
+      "item": 10,
+      "descripcion": "TORNILLO M5X0,8X25 MM DIN912-ISO4762",
+      "motivo": "Ya existe la hoja '5414240'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414240,
+      "item": 11,
+      "descripcion": "TUERCA HEXAG. AUTOB. M30X1,5 DIN 985",
+      "motivo": "Ya existe la hoja '5414240'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414240,
+      "item": 12,
+      "descripcion": "TORNILLO M5X0,8X25 MM DIN912-ISO4762",
+      "motivo": "Ya existe la hoja '5414240'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414240,
+      "item": 13,
+      "descripcion": "TOR BRISTOL PUNTA CONICA M10X30 45H",
+      "motivo": "Ya existe la hoja '5414240'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414240,
+      "item": 14,
+      "descripcion": "TORNILLO BRISTOL NF 1/4\" X 1/2\"",
+      "motivo": "Ya existe la hoja '5414240'"
+    }
+  ]
+}

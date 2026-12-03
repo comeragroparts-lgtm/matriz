@@ -1,0 +1,77 @@
+{
+  "fecha_ejecucion": "11/13/2026 11:29:30 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5"
+  ],
+  "estado": "sin cambios",
+  "respaldo": null,
+  "hojas_creadas": [],
+  "words_generados": [
+    "5420901.docx",
+    "5420851.docx",
+    "5420827.docx",
+    "5420655.docx",
+    "5420679.docx"
+  ],
+  "words_procesados": [
+    "5420901.docx",
+    "5420851.docx",
+    "5420827.docx",
+    "5420655.docx",
+    "5420679.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 10,
+  "total_agregados": 0,
+  "total_omitidos": 6,
+  "agregados": [],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5420901,
+      "item": 1,
+      "descripcion": "TARJETA DE LIBRANZA",
+      "motivo": "Ya existe la hoja '5420901'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5420851,
+      "item": 1,
+      "descripcion": "CABLE CON CONECTOR IFM EFECTOR EVC 189",
+      "motivo": "Ya existe la hoja '5420851'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5420851,
+      "item": 2,
+      "descripcion": "CONECTOR IFM EVC935",
+      "motivo": "Ya existe la hoja '5420851'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5420827,
+      "item": 1,
+      "descripcion": "VENTILADOR NIDEC BETA V M34313-16",
+      "motivo": "Ya existe la hoja '5420827'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5420655,
+      "item": 1,
+      "descripcion": "BROCHA CERDA VULCANIZADA 4\"",
+      "motivo": "Ya existe la hoja '5420655'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5420679,
+      "item": 1,
+      "descripcion": "TEE GALVANIZADA DE 1/4\"",
+      "motivo": "Ya existe la hoja '5420679'"
+    }
+  ]
+}

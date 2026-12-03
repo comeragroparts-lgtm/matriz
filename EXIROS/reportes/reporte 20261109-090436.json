@@ -1,0 +1,113 @@
+{
+  "fecha_ejecucion": "11/09/2026 09:04:36 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261109-090436.xlsx",
+  "hojas_creadas": [
+    "5418734"
+  ],
+  "words_generados": [
+    "5418738.docx",
+    "5418734.docx"
+  ],
+  "imagenes": 2,
+  "total_agregados": 3,
+  "total_omitidos": 2,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5418734",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418734,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ACCESORIOS P/CABLES",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/08/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "CANDADO ROJO PANDUIT 1.5\" GPSL-8MK",
+        "P": "40054933 - ACCESORIO DE MONTAJE PARA EQUIPO ELÉCTRICO; DIMENSIONES: DIAMETRO GRILLE TES: 0.26 PULG, ANCHO CUERPO DEL CANDADO: 40.0 MM, ALTURA CUERPO DEL CAN DADO: 45.0 MM, ANCHO GRILLETES: 0.75 PULG, ALTURA GRILLETES: 1.50 PULG COMPONENTE: CANDADO PANDUIT 1.5 \"; CANDADO PARA LLAVE MAESTRA NUMERO 222 321; MATERIAL CUERPO: ALUMINIO RECUBIERTO DE VINILO; COLOR: ROJO; FABRICANTE 1: PANDUIT; N-PARTE 1: GPSL-8MK",
+        "MATERIAL": 40054933,
+        "BRAND": "PANDUIT",
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5418734",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418734,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ACCESORIOS P/CABLES",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/08/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "CANALETA RANURADA 60X60MM DEXSON",
+        "P": "40080034 - CABLECANAL; ALTURA: 60 MM; ANCHO: 60 MM; PROFUNDIDAD: 2 M; MATERIAL: PLA STICO; RANURADA; COLOR: GRIS; TEMPERATURA DE SERVICIO: -40°C A +85°C; FABRICANTE 1: DEXSON; N-PARTE 1: DXN10092",
+        "MATERIAL": 40080034,
+        "BRAND": "DEXSON",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5418734",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418734,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ACCESORIOS P/CABLES",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/08/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "CANDADO ROJO PANDUIT 1.5\" GPSL-8MK",
+        "P": "40054933 - ACCESORIO DE MONTAJE PARA EQUIPO ELÉCTRICO; DIMENSIONES: DIAMETRO GRILLE TES: 0.26 PULG, ANCHO CUERPO DEL CANDADO: 40.0 MM, ALTURA CUERPO DEL CAN DADO: 45.0 MM, ANCHO GRILLETES: 0.75 PULG, ALTURA GRILLETES: 1.50 PULG COMPONENTE: CANDADO PANDUIT 1.5 \"; CANDADO PARA LLAVE MAESTRA NUMERO 222 321; MATERIAL CUERPO: ALUMINIO RECUBIERTO DE VINILO; COLOR: ROJO; FABRICANTE 1: PANDUIT; N-PARTE 1: GPSL-8MK",
+        "MATERIAL": 40054933,
+        "BRAND": "PANDUIT",
+        "QUANTITY": 6,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5418738,
+      "item": 1,
+      "descripcion": "INTERRUPTOR DE SEGURIDAD, EUCHNER, TP3 4",
+      "motivo": "Ya existe la hoja '5418738'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5418738,
+      "item": 2,
+      "descripcion": "INTERRUPTOR DE SEGURIDAD, EUCHNER, TP3 4",
+      "motivo": "Ya existe la hoja '5418738'"
+    }
+  ]
+}

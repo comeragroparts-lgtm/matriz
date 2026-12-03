@@ -1,0 +1,517 @@
+"""
+Sistema de Actualización Centralizado - Interfaz Matriz
+Actualiza todo el ecosistema: Matriz + EXIROS + SUPLOS + SIDOC + RIOPAILA + MANUELITA
+Versión: 1.0.0
+"""
+
+import os
+import sys
+import json
+import shutil
+import subprocess
+import requests
+from pathlib import Path
+import tkinter as tk
+from tkinter import messagebox, ttk
+from datetime import datetime
+
+# Configuración
+GITHUB_RAW_URL = "https://raw.githubusercontent.com/comeragroparts-lgtm/matriz/main/"
+VERSION_FILE = "version_matriz.json"
+
+# Estructura del proyecto
+BASE_DIR = Path(__file__).parent.resolve()
+
+MODULOS = {
+    "matriz": {
+        "nombre": "Interfaz Matriz",
+        "path": BASE_DIR,
+        "archivos": [
+            "interfaz_matriz.py",
+            "version_matriz.json"
+        ],
+        "icono": "🏢",
+        "color": "#002A66"
+    },
+    "exiros": {
+        "nombre": "EXIROS",
+        "path": BASE_DIR / "EXIROS",
+        "archivos": [
+            "EXIROS/interfaz_planos.py",
+            "EXIROS/leer_planos.py",
+            "EXIROS/version.json"
+        ],
+        "icono": "📋",
+        "color": "#004B9B"
+    },
+    "suplos": {
+        "nombre": "SUPLOS",
+        "path": BASE_DIR,
+        "archivos": [
+            "interfaz_suplos.py",
+            "version_suplos.json"
+        ],
+        "icono": "🌱",
+        "color": "#006837"
+    },
+    "sidoc": {
+        "nombre": "SIDOC",
+        "path": BASE_DIR,
+        "archivos": [
+            "interfaz_sidoc.py",
+            "version_sidoc.json"
+        ],
+        "icono": "📦",
+        "color": "#B84308"
+    },
+    "riopaila": {
+        "nombre": "RIOPAILA",
+        "path": BASE_DIR / "PROYECTO DESCARGAS RIOPAILAa",
+        "archivos": [
+            "PROYECTO DESCARGAS RIOPAILAa/main.py",
+            "PROYECTO DESCARGAS RIOPAILAa/src/interfaz_procesos.py",
+            "PROYECTO DESCARGAS RIOPAILAa/src/actualizador.py",
+            "PROYECTO DESCARGAS RIOPAILAa/version.json"
+        ],
+        "icono": "🍬",
+        "color": "#6B21A8"
+    },
+    "manuelita": {
+        "nombre": "MANUELITA",
+        "path": Path(r"c:\Users\gestion.ti\Desktop\MANUELITA AUTOMATITACION"),
+        "archivos": [
+            "interfaz_manuelita_azul_blanco.py",
+            "version.json"
+        ],
+        "icono": "🌾",
+        "color": "#0F766E"
+    }
+}
+
+
+class ActualizadorMatriz:
+    def __init__(self):
+        self.versiones_locales = {}
+        self.versiones_remotas = {}
+        self.actualizaciones_disponibles = []
+        
+    def obtener_version_local(self, modulo):
+        """Obtener versión local de un módulo"""
+        try:
+            # Buscar archivo de versión en la carpeta del módulo
+            modulo_info = MODULOS[modulo]
+            version_file = None
+            
+            # Buscar el archivo version.json en los archivos del módulo
+            for archivo in modulo_info["archivos"]:
+                if "version" in archivo.lower() and archivo.endswith(".json"):
+                    version_file = BASE_DIR / archivo
+                    break
+            
+            if version_file and version_file.exists():
+                with open(version_file, 'r', encoding='utf-8') as f:
+                    data = json.load(f)
+                    return data.get('version', '0.0.0'), data.get('fecha', 'Desconocida')
+        except Exception as e:
+            print(f"Error al leer versión de {modulo}: {e}")
+        
+        return "0.0.0", "Desconocida"
+    
+    def obtener_version_remota(self, modulo):
+        """Obtener versión remota de un módulo"""
+        try:
+            # Buscar archivo de versión remoto
+            modulo_info = MODULOS[modulo]
+            version_file = None
+            
+            for archivo in modulo_info["archivos"]:
+                if "version" in archivo.lower() and archivo.endswith(".json"):
+                    version_file = archivo
+                    break
+            
+            if version_file:
+                url = f"{GITHUB_RAW_URL}{version_file}"
+                response = requests.get(url, timeout=10)
+                
+                if response.status_code == 200:
+                    data = response.json()
+                    return (
+                        data.get('version', '0.0.0'),
+                        data.get('fecha', 'Desconocida'),
+                        data.get('cambios', [])
+                    )
+        except Exception as e:
+            print(f"Error al obtener versión remota de {modulo}: {e}")
+        
+        return None, None, []
+    
+    def comparar_versiones(self, v1, v2):
+        """Comparar dos versiones (formato: X.Y.Z)"""
+        try:
+            v1_parts = [int(x) for x in v1.split('.')]
+            v2_parts = [int(x) for x in v2.split('.')]
+            
+            for i in range(3):
+                if v2_parts[i] > v1_parts[i]:
+                    return True  # v2 es mayor
+                elif v2_parts[i] < v1_parts[i]:
+                    return False
+            return False  # Son iguales
+        except:
+            return False
+    
+    def verificar_actualizaciones(self):
+        """Verificar actualizaciones para todos los módulos"""
+        self.actualizaciones_disponibles = []
+        
+        for modulo_id, modulo_info in MODULOS.items():
+            # Obtener versiones
+            v_local, fecha_local = self.obtener_version_local(modulo_id)
+            v_remota, fecha_remota, cambios = self.obtener_version_remota(modulo_id)
+            
+            self.versiones_locales[modulo_id] = {
+                "version": v_local,
+                "fecha": fecha_local
+            }
+            
+            if v_remota:
+                self.versiones_remotas[modulo_id] = {
+                    "version": v_remota,
+                    "fecha": fecha_remota,
+                    "cambios": cambios
+                }
+                
+                # Verificar si hay actualización
+                if self.comparar_versiones(v_local, v_remota):
+                    self.actualizaciones_disponibles.append({
+                        "modulo": modulo_id,
+                        "nombre": modulo_info["nombre"],
+                        "v_actual": v_local,
+                        "v_nueva": v_remota,
+                        "cambios": cambios,
+                        "icono": modulo_info["icono"],
+                        "color": modulo_info["color"]
+                    })
+        
+        return len(self.actualizaciones_disponibles) > 0
+    
+    def descargar_modulo(self, modulo_id, progress_callback=None):
+        """Descargar archivos de un módulo"""
+        try:
+            modulo_info = MODULOS[modulo_id]
+            update_dir = BASE_DIR / "actualizaciones" / modulo_id
+            update_dir.mkdir(parents=True, exist_ok=True)
+            
+            total = len(modulo_info["archivos"])
+            for i, archivo in enumerate(modulo_info["archivos"]):
+                if progress_callback:
+                    progress_callback(i + 1, total, f"Descargando {archivo}...")
+                
+                url = f"{GITHUB_RAW_URL}{archivo}"
+                response = requests.get(url, timeout=30)
+                
+                if response.status_code == 200:
+                    # Crear estructura de carpetas
+                    archivo_local = update_dir / Path(archivo).name
+                    
+                    # Guardar archivo
+                    if archivo.endswith(('.png', '.jpg', '.ico', '.exe')):
+                        with open(archivo_local, 'wb') as f:
+                            f.write(response.content)
+                    else:
+                        with open(archivo_local, 'w', encoding='utf-8') as f:
+                            f.write(response.text)
+                    
+                    print(f"✓ Descargado: {archivo}")
+                else:
+                    print(f"✗ Error al descargar: {archivo}")
+                    return False
+            
+            return True
+        except Exception as e:
+            print(f"Error en descarga de {modulo_id}: {e}")
+            return False
+    
+    def aplicar_actualizacion(self, modulo_id):
+        """Aplicar actualización de un módulo"""
+        try:
+            modulo_info = MODULOS[modulo_id]
+            update_dir = BASE_DIR / "actualizaciones" / modulo_id
+            
+            if not update_dir.exists():
+                return False
+            
+            # Crear respaldo
+            version_local = self.versiones_locales[modulo_id]["version"]
+            backup_dir = BASE_DIR / f"respaldo_{modulo_id}_{version_local}"
+            backup_dir.mkdir(parents=True, exist_ok=True)
+            
+            # Aplicar archivos
+            for archivo in modulo_info["archivos"]:
+                archivo_name = Path(archivo).name
+                origen = update_dir / archivo_name
+                destino = BASE_DIR / archivo
+                
+                if not origen.exists():
+                    continue
+                
+                # Hacer respaldo
+                if destino.exists():
+                    shutil.copy2(destino, backup_dir / archivo_name)
+                
+                # Crear carpetas si no existen
+                destino.parent.mkdir(parents=True, exist_ok=True)
+                
+                # Copiar archivo actualizado
+                shutil.copy2(origen, destino)
+                print(f"✓ Actualizado: {archivo}")
+            
+            # Limpiar carpeta de actualizaciones
+            shutil.rmtree(update_dir)
+            
+            return True
+        except Exception as e:
+            print(f"Error al aplicar actualización de {modulo_id}: {e}")
+            return False
+
+
+class VentanaActualizacion(tk.Toplevel):
+    def __init__(self, parent, actualizador):
+        super().__init__(parent)
+        
+        self.actualizador = actualizador
+        self.modulos_seleccionados = []
+        
+        self.title("Actualizaciones Disponibles")
+        self.geometry("700x600")
+        self.resizable(False, False)
+        self.configure(bg="#F5F5F5")
+        
+        # Centrar ventana
+        self.update_idletasks()
+        x = (self.winfo_screenwidth() // 2) - (700 // 2)
+        y = (self.winfo_screenheight() // 2) - (600 // 2)
+        self.geometry(f"700x600+{x}+{y}")
+        
+        self._crear_ui()
+        
+        self.transient(parent)
+        self.grab_set()
+    
+    def _crear_ui(self):
+        # Header
+        header = tk.Frame(self, bg="#002A66", height=70)
+        header.pack(fill="x")
+        header.pack_propagate(False)
+        
+        tk.Label(header, text="🔄 Actualizaciones del Sistema", 
+                 font=("Segoe UI", 16, "bold"), bg="#002A66", fg="white"
+                 ).pack(pady=20)
+        
+        # Contenido
+        contenido = tk.Frame(self, bg="#F5F5F5", padx=30, pady=20)
+        contenido.pack(fill="both", expand=True)
+        
+        tk.Label(contenido, text="Selecciona los módulos que deseas actualizar:", 
+                 font=("Segoe UI", 11, "bold"), bg="#F5F5F5", fg="#333333"
+                 ).pack(anchor="w", pady=(0, 15))
+        
+        # Frame con scroll para módulos
+        canvas_frame = tk.Frame(contenido, bg="white", relief="solid", bd=1)
+        canvas_frame.pack(fill="both", expand=True, pady=(0, 20))
+        
+        canvas = tk.Canvas(canvas_frame, bg="white", highlightthickness=0)
+        scrollbar = tk.Scrollbar(canvas_frame, orient="vertical", command=canvas.yview)
+        scrollable_frame = tk.Frame(canvas, bg="white")
+        
+        scrollable_frame.bind(
+            "<Configure>",
+            lambda e: canvas.configure(scrollregion=canvas.bbox("all"))
+        )
+        
+        canvas.create_window((0, 0), window=scrollable_frame, anchor="nw")
+        canvas.configure(yscrollcommand=scrollbar.set)
+        
+        canvas.pack(side="left", fill="both", expand=True)
+        scrollbar.pack(side="right", fill="y")
+        
+        # Listar actualizaciones
+        self.checkboxes = {}
+        for actualizacion in self.actualizador.actualizaciones_disponibles:
+            self._crear_tarjeta_modulo(scrollable_frame, actualizacion)
+        
+        # Botones
+        frame_botones = tk.Frame(contenido, bg="#F5F5F5")
+        frame_botones.pack(fill="x")
+        
+        self.btn_actualizar = tk.Button(
+            frame_botones, text="⬇ Actualizar Seleccionados", 
+            font=("Segoe UI", 11, "bold"), bg="#002A66", fg="white",
+            command=self.iniciar_actualizacion, cursor="hand2", padx=25, pady=12, relief="flat"
+        )
+        self.btn_actualizar.pack(side="right")
+        
+        tk.Button(
+            frame_botones, text="Cancelar", 
+            font=("Segoe UI", 10), bg="white", fg="#666666",
+            command=self.destroy, cursor="hand2", padx=20, pady=10, relief="solid", bd=1
+        ).pack(side="right", padx=(0, 10))
+    
+    def _crear_tarjeta_modulo(self, parent, act):
+        frame = tk.Frame(parent, bg="white", relief="solid", bd=1)
+        frame.pack(fill="x", padx=10, pady=5)
+        
+        # Checkbox y header
+        header_frame = tk.Frame(frame, bg=act["color"])
+        header_frame.pack(fill="x")
+        
+        var = tk.BooleanVar(value=True)
+        self.checkboxes[act["modulo"]] = var
+        
+        cb = tk.Checkbutton(
+            header_frame, variable=var, bg=act["color"], 
+            activebackground=act["color"], selectcolor=act["color"]
+        )
+        cb.pack(side="left", padx=10, pady=8)
+        
+        tk.Label(
+            header_frame, text=f"{act['icono']} {act['nombre']}", 
+            font=("Segoe UI", 11, "bold"), bg=act["color"], fg="white"
+        ).pack(side="left", pady=8)
+        
+        # Versiones
+        info_frame = tk.Frame(frame, bg="white", padx=15, pady=10)
+        info_frame.pack(fill="x")
+        
+        tk.Label(
+            info_frame, text=f"Versión actual: {act['v_actual']}  →  Nueva: {act['v_nueva']}", 
+            font=("Segoe UI", 9), bg="white", fg="#666666"
+        ).pack(anchor="w")
+        
+        # Cambios
+        if act["cambios"]:
+            tk.Label(
+                info_frame, text="Cambios:", 
+                font=("Segoe UI", 9, "bold"), bg="white", fg="#333333"
+            ).pack(anchor="w", pady=(5, 2))
+            
+            for cambio in act["cambios"][:3]:  # Mostrar solo 3 primeros
+                tk.Label(
+                    info_frame, text=f"  • {cambio}", 
+                    font=("Segoe UI", 8), bg="white", fg="#555555"
+                ).pack(anchor="w")
+    
+    def iniciar_actualizacion(self):
+        # Obtener módulos seleccionados
+        self.modulos_seleccionados = [
+            modulo for modulo, var in self.checkboxes.items() if var.get()
+        ]
+        
+        if not self.modulos_seleccionados:
+            messagebox.showwarning("Sin Selección", "Selecciona al menos un módulo para actualizar")
+            return
+        
+        # Crear ventana de progreso
+        self.ventana_progreso = tk.Toplevel(self)
+        self.ventana_progreso.title("Actualizando...")
+        self.ventana_progreso.geometry("500x300")
+        self.ventana_progreso.resizable(False, False)
+        self.ventana_progreso.configure(bg="#F5F5F5")
+        
+        # Centrar
+        self.ventana_progreso.update_idletasks()
+        x = (self.ventana_progreso.winfo_screenwidth() // 2) - (500 // 2)
+        y = (self.ventana_progreso.winfo_screenheight() // 2) - (300 // 2)
+        self.ventana_progreso.geometry(f"500x300+{x}+{y}")
+        
+        tk.Label(
+            self.ventana_progreso, text="Actualizando Módulos...", 
+            font=("Segoe UI", 14, "bold"), bg="#F5F5F5", fg="#333333"
+        ).pack(pady=20)
+        
+        self.progreso_label = tk.Label(
+            self.ventana_progreso, text="Preparando...", 
+            font=("Segoe UI", 10), bg="#F5F5F5", fg="#666666"
+        )
+        self.progreso_label.pack(pady=10)
+        
+        self.progreso_bar = ttk.Progressbar(
+            self.ventana_progreso, length=400, mode='determinate'
+        )
+        self.progreso_bar.pack(pady=20)
+        
+        self.ventana_progreso.transient(self)
+        self.ventana_progreso.grab_set()
+        
+        # Iniciar actualización en thread
+        import threading
+        threading.Thread(target=self._proceso_actualizacion, daemon=True).start()
+    
+    def _proceso_actualizacion(self):
+        total_modulos = len(self.modulos_seleccionados)
+        exito = True
+        
+        for i, modulo in enumerate(self.modulos_seleccionados):
+            self.progreso_label.config(text=f"Actualizando {MODULOS[modulo]['nombre']}...")
+            self.progreso_bar['value'] = (i / total_modulos) * 100
+            
+            # Descargar
+            if not self.actualizador.descargar_modulo(modulo):
+                exito = False
+                break
+            
+            # Aplicar
+            if not self.actualizador.aplicar_actualizacion(modulo):
+                exito = False
+                break
+        
+        self.progreso_bar['value'] = 100
+        self.ventana_progreso.after(500, self.ventana_progreso.destroy)
+        
+        if exito:
+            self.after(600, lambda: messagebox.showinfo(
+                "Actualización Completa", 
+                f"✓ Se actualizaron {total_modulos} módulos correctamente.\n\n"
+                "Se recomienda reiniciar la aplicación."
+            ))
+            self.after(700, self.destroy)
+        else:
+            self.after(600, lambda: messagebox.showerror(
+                "Error", 
+                "Ocurrió un error durante la actualización.\n"
+                "Revisa los respaldos en caso de problemas."
+            ))
+
+
+def verificar_y_actualizar(parent):
+    """Función principal para verificar y actualizar"""
+    try:
+        actualizador = ActualizadorMatriz()
+        
+        # Mostrar mensaje de verificación
+        messagebox.showinfo("Verificando", "Verificando actualizaciones...\nEsto puede tardar unos segundos.")
+        
+        # Verificar
+        hay_actualizaciones = actualizador.verificar_actualizaciones()
+        
+        if not hay_actualizaciones:
+            messagebox.showinfo(
+                "Sin Actualizaciones", 
+                "✓ Todos los módulos están actualizados"
+            )
+            return
+        
+        # Mostrar ventana de actualización
+        ventana = VentanaActualizacion(parent, actualizador)
+        ventana.wait_window()
+        
+    except Exception as e:
+        messagebox.showerror("Error", f"Error al verificar actualizaciones:\n{e}")
+
+
+if __name__ == "__main__":
+    # Prueba del módulo
+    root = tk.Tk()
+    root.withdraw()
+    verificar_y_actualizar(root)
+    root.mainloop()

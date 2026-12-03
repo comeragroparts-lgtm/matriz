@@ -1,0 +1,95 @@
+{
+  "fecha_ejecucion": "10/07/2026 03:05:34 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261007-150534.xlsx",
+  "hojas_creadas": [
+    "5402106"
+  ],
+  "words_generados": [
+    "5402106.docx"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 7,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5402106",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/07/2026",
+        "Fecha solicitud": "10/07/2026",
+        "No. de Licitacion": 5402106,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "PAPELERIA DE USO GENERAL",
+        "Fecha de cierre": "10/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/08/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "TALONARIO CHECK LIST GRUAS FYASEG00017",
+        "P": "72145433 - FORMULARIO PREIMPRESO; CODIGO: FYASEG00017; DENOMINACION: CHECK LIST DE GRUAS; TIPO: BLOCK; ANCHO: 21.59 CM; ALTURA: 28 CM; TANTOS: 100 HOJAS; C OLOR: FULL COLOR; HOJAS DE LLENADO, IMPRESO A FULL COLOR EN PAPEL ECOLOGICO DE 72 G/M2. TAMAÑO CARTA, GRAPADO, CINTILLA DE ADHESIVO. ( Validar la Última versión vigente en el DPP. CÓDIGO DPP: FYASEG00017)",
+        "MATERIAL": 72145433,
+        "QUANTITY": 5,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5402092,
+      "item": 1,
+      "descripcion": "GRATA CIRCULAR TRENZADA 4\"DIAM.X5/8\"ORIF",
+      "motivo": "Ya existe la hoja '5402092'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5402092,
+      "item": 2,
+      "descripcion": "EXTENSION ENCASTRE 3/8\" X 8\"",
+      "motivo": "Ya existe la hoja '5402092'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5402092,
+      "item": 3,
+      "descripcion": "MACHOSOLO DE 6\" PROTO",
+      "motivo": "Ya existe la hoja '5402092'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5402092,
+      "item": 4,
+      "descripcion": "ESPATULA MULTIUSOS ACERO 7\" MANG.PLAST",
+      "motivo": "Ya existe la hoja '5402092'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5402092,
+      "item": 5,
+      "descripcion": "CUCHILLA PARA EXACTOS INDUSTRIALES",
+      "motivo": "Ya existe la hoja '5402092'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5402188,
+      "item": 1,
+      "descripcion": "SACO ALUMINIZADO TALLA XL",
+      "motivo": "Ya existe la hoja '5402188'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5402188,
+      "item": 2,
+      "descripcion": "TYVEK JACKET CON CAPUCHA TALLA M",
+      "motivo": "Ya existe la hoja '5402188'"
+    }
+  ]
+}

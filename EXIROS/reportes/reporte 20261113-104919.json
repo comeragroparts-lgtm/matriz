@@ -1,0 +1,27 @@
+{
+  "fecha_ejecucion": "11/13/2026 10:49:19 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "plano_5545665.docx"
+  ],
+  "estado": "sin cambios",
+  "respaldo": null,
+  "hojas_creadas": [],
+  "words_generados": [],
+  "words_eliminados": [
+    "5545665.docx"
+  ],
+  "imagenes": 0,
+  "total_agregados": 0,
+  "total_omitidos": 1,
+  "agregados": [],
+  "omitidos": [
+    {
+      "archivo_word": "plano_5545665.docx",
+      "licitacion": 5545665,
+      "item": 1,
+      "descripcion": "LIJA ESMERIL A60 8\"",
+      "motivo": "Ya existe la hoja '5545665'"
+    }
+  ]
+}

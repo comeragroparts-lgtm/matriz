@@ -1,0 +1,128 @@
+{
+  "fecha_ejecucion": "10/30/2026 03:39:42 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261030-153942.xlsx",
+  "hojas_creadas": [
+    "5413976"
+  ],
+  "words_generados": [
+    "5414243.docx",
+    "5414241.docx",
+    "5413975.docx",
+    "5413976.docx"
+  ],
+  "imagenes": 4,
+  "total_agregados": 2,
+  "total_omitidos": 7,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 4",
+      "hoja": "5413976",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413976,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "06/16/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "SERVICE KIT ALFA LAVAL 55856403",
+        "P": "49112044 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: INTERMEDIATE SER VICE KIT; MAQUINA: LIMPIADORA DE ACEITE OCM 103; FABRICANTE 1: ALFA LAVAL; N-PARTE 1: 55856403",
+        "MATERIAL": 49112044,
+        "BRAND": "ALFA LAVAL",
+        "QUANTITY": 1,
+        "Unit of measure": "JUE - Kit"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "hoja": "5413976",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413976,
+        "Cliente": "Ferrasa",
+        "Planta": "Itag�i",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "06/16/2027",
+        "Comprador": "Oswaldo RIBON",
+        "REFERENCE": "192007",
+        "DESCRIPTION SHORT": "CUBO MEP C5C0526",
+        "P": "78688065 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: CUBO; MAQUINA: E STRIBADORA MEP FOCUS 12 MATRICULA 192007 DEL 2006; MATRICULA: 2005 SERIE : 192007 -MAQUINA: MEP FOCUS 12 - POSICION: 27 - GRUPO: PLEGADOR; FABRICANTE 1: MEP; N-PARTE 1: C5C0526; MODELO 1: 192007",
+        "MATERIAL": 78688065,
+        "BRAND": "MEP",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414243,
+      "item": 1,
+      "descripcion": "JUNTA ROTATIVA DEUBLIN 2420-023-137",
+      "motivo": "Ya existe la hoja '5414243'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414241,
+      "item": 1,
+      "descripcion": "INDICADOR NIVEL STEED HYDRAULICS LS-3RL",
+      "motivo": "Ya existe la hoja '5414241'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 1,
+      "descripcion": "KIT LIMPIEZA BOQUILLAS USA TOOLS TC-08W",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 2,
+      "descripcion": "JUEGO DESTORNILLADORES RELOJERIA",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 3,
+      "descripcion": "MACHUELO 1/2\" UNC",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 4,
+      "descripcion": "ADAPTADOR 1/2 A 3/4, URREA, 7652",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 5,
+      "descripcion": "JUEGO LLAVES ALLEN EKLIND 33910",
+      "motivo": "Ya existe la hoja '5413975'"
+    }
+  ]
+}

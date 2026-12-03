@@ -1,0 +1,100 @@
+{
+  "fecha_ejecucion": "09/25/2026 10:54:17 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260925-105417.xlsx",
+  "hojas_creadas": [
+    "5395976"
+  ],
+  "total_agregados": 2,
+  "total_omitidos": 4,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5395976",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/25/2026",
+        "Fecha solicitud": "09/25/2026",
+        "No. de Licitacion": 5395976,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ACCESORIOS P/CABLES",
+        "Fecha de cierre": "10/01/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/15/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "FP-301",
+        "DESCRIPTION SHORT": "TUBO TERMOENCOGIBLE REF:FP-301 DE 3/16\"",
+        "P": "40028005 - ESPAGUETI PARA AISLACION DE CONDUCTOR; MATERIAL: POLIOLEFINA FLEXIBLE TE RMOCONTRAIBLE; RECUBRIMIENTO: N/A; DIAMETRO: 3/16 IN; FABRICANTE 1: 3M; N-PARTE 1: FP301 3/16; MODELO 1: FP-301",
+        "MATERIAL": 40028005,
+        "BRAND": "3M",
+        "QUANTITY": 1,
+        "Unit of measure": "M - Meter"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5395976",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "09/25/2026",
+        "Fecha solicitud": "09/25/2026",
+        "No. de Licitacion": 5395976,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ACCESORIOS P/CABLES",
+        "Fecha de cierre": "10/01/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/15/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "FP-301",
+        "DESCRIPTION SHORT": "TUBO TERMOENCOGIBLE REF:FP-301 DE 1/4\"",
+        "P": "40028006 - ESPAGUETI PARA AISLACION DE CONDUCTOR; MATERIAL: POLIOLEFINA FLEXIBLE TE RMOCONTRAIBLE; RECUBRIMIENTO: N/A; DIAMETRO: 1/4 IN; FABRICANTE 1: 3M; MODELO 1: FP-301",
+        "MATERIAL": 40028006,
+        "BRAND": "3M",
+        "QUANTITY": 1,
+        "Unit of measure": "M - Meter"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5395917,
+      "item": 1,
+      "descripcion": "ADAPTADOR CAMPANA MP FILTRI FR1023S025",
+      "motivo": "Ya existe la hoja '5395917'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5395917,
+      "item": 2,
+      "descripcion": "SOPORTE DE PIE MP FILTRI PDMA200",
+      "motivo": "Ya existe la hoja '5395917'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5396014,
+      "item": 1,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5396014'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5396014,
+      "item": 2,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5396014'"
+    }
+  ]
+}

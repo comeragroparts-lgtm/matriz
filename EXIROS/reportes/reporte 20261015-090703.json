@@ -1,0 +1,167 @@
+{
+  "fecha_ejecucion": "10/15/2026 09:07:03 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261015-090703.xlsx",
+  "hojas_creadas": [
+    "5405383"
+  ],
+  "words_generados": [
+    "5405590.docx",
+    "5405586.docx",
+    "5405585.docx",
+    "5405383.docx"
+  ],
+  "imagenes": 8,
+  "total_agregados": 4,
+  "total_omitidos": 5,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 4",
+      "hoja": "5405383",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/15/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405383,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "REPUESTOS ELECTRICOS P/EQUIPOS MOVILES",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/16/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "SERIE 40",
+        "DESCRIPTION SHORT": "FUSIBLE VEHICULO 5AMP COLOR BEIGE",
+        "P": "50017100 - REPUESTO ELECTRICO PARA AUTOMOTOR; COMPONENTE: FUSIBLE VEHICULO 5AMP COL OR BEIGE; MODELO AUTOMOTOR: RETROEXCAVADORAS CATERPILLAR 320; FUSIBLE UN IVERSAL ENCHUFABLE; TENSION: 32 VDC; INTENSIDAD NOMINAL: 5A; FABRICANTE 1: AUTOELECTRIC; N-PARTE 1: 03.40.05-0; MODELO 1: SERIE 40",
+        "MATERIAL": 50017100,
+        "BRAND": "AUTOELECTRIC",
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "hoja": "5405383",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/15/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405383,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "REPUESTOS ELECTRICOS P/EQUIPOS MOVILES",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/16/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "SERIE 40",
+        "DESCRIPTION SHORT": "FUSIBLE VEHICULO 15AMP COLOR AZUL",
+        "P": "50017097 - REPUESTO ELECTRICO PARA AUTOMOTOR; COMPONENTE: FUSIBLE VEHICULO 15AMP CO LOR AZUL; MODELO AUTOMOTOR: RETROEXCAVADORAS CATERPILLAR 320; FUSIBLE UN IVERSAL ENCHUFABLE; TENSION: 32 VDC; INTENSIDAD NOMINAL: 15A; FABRICANTE 1: AUTOELECTRIC; N-PARTE 1: 03.40.15-0; MODELO 1: SERIE 40",
+        "MATERIAL": 50017097,
+        "BRAND": "AUTOELECTRIC",
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "hoja": "5405383",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "10/15/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405383,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "REPUESTOS ELECTRICOS P/EQUIPOS MOVILES",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/16/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "SERIE 40",
+        "DESCRIPTION SHORT": "FUSIBLE VEHICULO 20AMP COLOR AMARILLO",
+        "P": "50017099 - REPUESTO ELECTRICO PARA AUTOMOTOR; COMPONENTE: FUSIBLE VEHICULO 20AMP CO LOR AMARILLO; MODELO AUTOMOTOR: RETROEXCAVADORAS CATERPILLAR 320; FUSIBL E UNIVERSAL ENCHUFABLE; TENSION: 32 VDC; INTENSIDAD NOMINAL: 20A; FABRICANTE 1: AUTOELECTRIC; N-PARTE 1: 03.40.20-0; MODELO 1: SERIE 40",
+        "MATERIAL": 50017099,
+        "BRAND": "AUTOELECTRIC",
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "hoja": "5405383",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "10/15/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405383,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "REPUESTOS ELECTRICOS P/EQUIPOS MOVILES",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/16/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "SERIE 40",
+        "DESCRIPTION SHORT": "FUSIBLE VEHICULO 10AMP COLOR ROJO",
+        "P": "50017098 - REPUESTO ELECTRICO PARA AUTOMOTOR; COMPONENTE: FUSIBLE VEHICULO 10AMP CO LOR ROJO; MODELO AUTOMOTOR: RETROEXCAVADORAS CATERPILLAR 320; FUSIBLE UN IVERSAL ENCHUFABLE; TENSION: 32 VDC; INTENSIDAD NOMINAL: 10A; FABRICANTE 1: AUTOELECTRIC; N-PARTE 1: 03.40.10-0; MODELO 1: SERIE 40",
+        "MATERIAL": 50017098,
+        "BRAND": "AUTOELECTRIC",
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405590,
+      "item": 1,
+      "descripcion": "MULTIMETRO FLUKE 117",
+      "motivo": "Ya existe la hoja '5405590'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405590,
+      "item": 2,
+      "descripcion": "MULTIMETRO FLUKE 117",
+      "motivo": "Ya existe la hoja '5405590'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405590,
+      "item": 3,
+      "descripcion": "MULTIMETRO FLUKE 117",
+      "motivo": "Ya existe la hoja '5405590'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5405586,
+      "item": 1,
+      "descripcion": "CALIBRE DIGITAL",
+      "motivo": "Ya existe la hoja '5405586'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405585,
+      "item": 1,
+      "descripcion": "CANDADO ROJO PANDUIT 1.5\" GPSL-8MK",
+      "motivo": "Ya existe la hoja '5405585'"
+    }
+  ]
+}

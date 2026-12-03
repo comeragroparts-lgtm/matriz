@@ -1,0 +1,51 @@
+{
+  "fecha_ejecucion": "11/18/2026 03:15:32 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "sin cambios",
+  "respaldo": null,
+  "hojas_creadas": [],
+  "words_generados": [
+    "5420957.docx"
+  ],
+  "words_procesados": [
+    "5420957.docx"
+  ],
+  "words_eliminados": [
+    "5421560.docx",
+    "5421631.docx",
+    "5421711.docx",
+    "5422718.docx",
+    "5422720.docx",
+    "5422771.docx",
+    "5422951.docx",
+    "5422952.docx",
+    "5422953.docx",
+    "5423002.docx",
+    "5423003.docx",
+    "5423004.docx",
+    "5423005.docx"
+  ],
+  "imagenes": 1,
+  "total_agregados": 0,
+  "total_omitidos": 2,
+  "agregados": [],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5420957,
+      "item": 1,
+      "descripcion": "CUCHILLA PLANA 235 X127.5X35MM",
+      "motivo": "Ya existe la hoja '5420957'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5420957,
+      "item": 2,
+      "descripcion": "GRA-200325 ACOPLE",
+      "motivo": "Ya existe la hoja '5420957'"
+    }
+  ]
+}

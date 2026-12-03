@@ -1,0 +1,81 @@
+{
+  "fecha_ejecucion": "10/19/2026 01:51:17 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261019-135117.xlsx",
+  "hojas_creadas": [
+    "5407755"
+  ],
+  "words_generados": [
+    "5407751.docx",
+    "5407488.docx",
+    "5407490.docx",
+    "5407755.docx"
+  ],
+  "imagenes": 4,
+  "total_agregados": 1,
+  "total_omitidos": 4,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 4",
+      "hoja": "5407755",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/19/2026",
+        "Fecha solicitud": "10/19/2026",
+        "No. de Licitacion": 5407755,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "PRODUCTOS QUIMICOS DE USO INDUSTRIAL",
+        "Fecha de cierre": "10/23/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/19/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "ANTIOXIDANTE ABC ULTRAPAS FNC",
+        "P": "28021624 - LIMPIADORES PARA PRE-TRATAMIENTO QUIMICO; COMPONENTE: ANTIOXIDANTE; PRES ENTACIÓN: CANECA DE 250 KGS; APLICACIÓN: TRATAMENTO SUPERFICIAL DE TUBOS COMPUESTO PARA PROTECCIÓN SUPERFICIAL ANTIOXIDANTE PASIVADOR BIODEGRADABLE DE SUPERFICIE GALVANIZADA PRODUCTO LÍQUIDO NO CROMICO USADO EN LA ÚLTIMA ETAPA DE LOS PROCESOS PREVIO A LACADO EN SUPERFICIES GALVANIZADAS..SU USO GARANTIZA LA COMPLETA REMOCIÓN DE LOS QUÍMICOS QUE NO HAN REACCIONADO DE LA SUPERFICIE DEL METAL, AUMENTANDO LA RESISTENCIA A LA CORROSIÓN Y ASEGURANDO UN MEJOR ANCLAJE DE LA PINTURA. 1.- ESTADO:LÍQUIDO - 2.- COLOR:TRANSPARENTE-AZULOSO - 3.- NATURALEZA:ÁCIDA - PROVISTO POR ABC ACABADOS SAS; FABRICANTE 1: ABC; N-PARTE 1: ULTRAPAS FNC",
+        "MATERIAL": 28021624,
+        "BRAND": "ABC",
+        "QUANTITY": 1,
+        "Unit of measure": "DR -"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5407751,
+      "item": 1,
+      "descripcion": "MEDIDOR PH DIGITAL HANNA HI-98100",
+      "motivo": "Ya existe la hoja '5407751'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5407751,
+      "item": 2,
+      "descripcion": "MEDIDOR PH DIGITAL HANNA HI-98100",
+      "motivo": "Ya existe la hoja '5407751'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5407488,
+      "item": 1,
+      "descripcion": "LAMINA ACERO INOX 304 1.22X2.44X1/8",
+      "motivo": "Ya existe la hoja '5407488'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5407490,
+      "item": 1,
+      "descripcion": "VALV. DE ALIVIO SOBRE PRESION DE 1/2'",
+      "motivo": "Ya existe la hoja '5407490'"
+    }
+  ]
+}

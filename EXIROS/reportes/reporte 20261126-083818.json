@@ -1,0 +1,32 @@
+{
+  "fecha_ejecucion": "11/26/2026 08:38:18 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "sin cambios",
+  "respaldo": null,
+  "hojas_creadas": [],
+  "words_generados": [
+    "5423005.docx"
+  ],
+  "words_procesados": [
+    "5423005.docx"
+  ],
+  "words_eliminados": [
+    "5426411.docx"
+  ],
+  "imagenes": 1,
+  "total_agregados": 0,
+  "total_omitidos": 1,
+  "agregados": [],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5423005,
+      "item": 1,
+      "descripcion": "AGUA BATERIA",
+      "motivo": "Ya existe la hoja '5423005'"
+    }
+  ]
+}

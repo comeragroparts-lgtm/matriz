@@ -1,0 +1,53 @@
+{
+  "fecha_ejecucion": "11/13/2026 10:48:39 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "plano_5545665.docx"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261113-104839.xlsx",
+  "hojas_creadas": [
+    "5545665"
+  ],
+  "words_generados": [
+    "5545665.docx"
+  ],
+  "words_eliminados": [
+    "5420652.docx",
+    "5420656.docx",
+    "5420734.docx",
+    "5420832.docx",
+    "5420961.docx",
+    "5420974.docx"
+  ],
+  "imagenes": 0,
+  "total_agregados": 1,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "plano_5545665.docx",
+      "hoja": "5545665",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/13/2026",
+        "Fecha solicitud": "11/13/2026",
+        "No. de Licitacion": 5545665,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "LIJA Y ABRASIVOS",
+        "Fecha de cierre": "11/18/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/01/2026",
+        "Comprador": "OSWALDO RIBON",
+        "DESCRIPTION SHORT": "LIJA ESMERIL A60 8\"",
+        "P": "HOJA ABRASIVA; GRANO: A60; ANCHO: 8 IN; DORSO: TELA; MINERAL: OXIDO DE A LUMINIO; FABRICANTE 1: ABRASIVOS ESPECIALES; MODELO 1: MINIFLEX; X",
+        "BRAND": "ABRASIVOS ESPECIALES",
+        "QUANTITY": 4,
+        "Unit of measure": "M - Meter"
+      }
+    }
+  ],
+  "omitidos": []
+}

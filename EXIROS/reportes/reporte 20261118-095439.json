@@ -1,0 +1,79 @@
+{
+  "fecha_ejecucion": "11/18/2026 09:54:39 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261118-095439.xlsx",
+  "hojas_creadas": [
+    "5421711"
+  ],
+  "words_generados": [],
+  "words_procesados": [
+    "5421631.docx",
+    "5421560.docx",
+    "5421711.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 0,
+  "total_agregados": 1,
+  "total_omitidos": 4,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5421711",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/18/2026",
+        "Fecha solicitud": "11/16/2026",
+        "No. de Licitacion": 5421711,
+        "Cliente": "Tx Colombia/Puerto Tejada",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "11/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "07/05/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "VARILLA VALVULA SIGNODE 004115",
+        "P": "REPUESTO PARA ZUNCHADORA; COMPONENTE: VARILLA VALVULA; EQUIPO: ZUNCHADOR A SIGNODE PRH114; NUMERO DE PLANO(SOLO APLICA A SIDERCA): 660303770, POS. 3544; FABRICANTE 1: SIGNODE; N-PARTE 1: 4115; FABRICANTE 2: SIGNODE; N-PARTE 2: 004115; FABRICANTE 3: GENERICA GMBH",
+        "BRAND": "SIGNODE",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5421631,
+      "item": 1,
+      "descripcion": "RELE 6A 24VDC SCHRACK V23092-A1024-A301",
+      "motivo": "Ya existe la hoja '5421631'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5421631,
+      "item": 2,
+      "descripcion": "RELAU SCHRACK RT424024 2NO 2NC",
+      "motivo": "Ya existe la hoja '5421631'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5421560,
+      "item": 1,
+      "descripcion": "TORNILLO ALLEN M30X140 PASO 2.0",
+      "motivo": "Ya existe la hoja '5421560'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5421560,
+      "item": 2,
+      "descripcion": "TUERCA EXAG.AUTOBLOQUEANTE M20 DIN 985 8",
+      "motivo": "Ya existe la hoja '5421560'"
+    }
+  ]
+}

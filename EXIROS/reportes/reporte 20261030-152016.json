@@ -1,0 +1,45 @@
+{
+  "fecha_ejecucion": "10/30/2026 03:20:16 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261030-152016.xlsx",
+  "hojas_creadas": [
+    "5414243"
+  ],
+  "words_generados": [
+    "5414243.docx"
+  ],
+  "imagenes": 1,
+  "total_agregados": 1,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5414243",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5414243,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "UNIONES GIRATORIAS",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/01/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "JUNTA ROTATIVA DEUBLIN 2420-023-137",
+        "P": "71742193 - UNION GIRATORIA; DIAMETRO DE ENTRADA: 45.9 MM; TIPO DE ROSCA ENTRADA: GA S 1\"-11; DIAMETRO DE SALIDA: 17.5 MM; PRESION MAXIMA DE TRABAJO: 10 BAR; FABRICANTE 1: DEUBLIN; N-PARTE 1: 2420-023-137",
+        "MATERIAL": 71742193,
+        "BRAND": "DEUBLIN",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

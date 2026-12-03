@@ -1,0 +1,120 @@
+{
+  "fecha_ejecucion": "10/14/2026 10:41:04 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261014-104104.xlsx",
+  "hojas_creadas": [
+    "5405365"
+  ],
+  "words_generados": [
+    "5405365.docx"
+  ],
+  "imagenes": 2,
+  "total_agregados": 4,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5405365",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405365,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/11/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TIMING BELT 460XL-025”",
+        "P": "49084266 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: CORREA DENTADA MAQUINA: TC39; REFERENCE: 460XL025 DESCRIPTION: 460XL025 STANDARD INCH P ITCH TIMING BELT LENGTH: 46 IN PITCH LENGTH WIDTH: 0.25 IN NUMBER OF TE ETH: 230 PITCH: 0.20 IN TOTAL HEIGHT: 0.09 IN TOOTH HEIGHT: 0.05 IN WEIG HT: 0.03 LB; FABRICANTE 1: FENNER; N-PARTE 1: 460XL-025”; FABRICANTE 2: GATES; N-PARTE 2: 460XL-025”",
+        "MATERIAL": 49084266,
+        "BRAND": "FENNER",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5405365",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405365,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/11/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TIMING BELT 460XL-025”",
+        "P": "49084266 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: CORREA DENTADA MAQUINA: TC39; REFERENCE: 460XL025 DESCRIPTION: 460XL025 STANDARD INCH P ITCH TIMING BELT LENGTH: 46 IN PITCH LENGTH WIDTH: 0.25 IN NUMBER OF TE ETH: 230 PITCH: 0.20 IN TOTAL HEIGHT: 0.09 IN TOOTH HEIGHT: 0.05 IN WEIG HT: 0.03 LB; FABRICANTE 1: FENNER; N-PARTE 1: 460XL-025”; FABRICANTE 2: GATES; N-PARTE 2: 460XL-025”",
+        "MATERIAL": 49084266,
+        "BRAND": "FENNER",
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5405365",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405365,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "06/01/2027",
+        "Comprador": "Oswaldo RIBON",
+        "REFERENCE": "AW-10",
+        "DESCRIPTION SHORT": "WASHER, MORI SEIKI CL-25, Y72010A",
+        "P": "49066066 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: ARANDELA DE SEGU RIDAD W-36; MAQUINA: SL-65 THREADER; MACHINE: CL-25 #37; FABRICANTE 1: MORI SEIKI; N-PARTE 1: Y72010A; MODELO 1: AW-10; FABRICANTE 2: NSK; N-PARTE 2: AW10X",
+        "MATERIAL": 49066066,
+        "BRAND": "MORI SEIKI",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5405365",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405365,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "06/01/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "WASHER, MORI SEIKI CL-25, Y72010A",
+        "P": "0",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

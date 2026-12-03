@@ -1,0 +1,39 @@
+{
+  "fecha_ejecucion": "11/20/2026 10:21:06 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "sin cambios",
+  "respaldo": null,
+  "hojas_creadas": [],
+  "words_generados": [
+    "5421730.docx"
+  ],
+  "words_procesados": [
+    "5421730.docx",
+    "5421730.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 1,
+  "total_agregados": 0,
+  "total_omitidos": 2,
+  "agregados": [],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5421730,
+      "item": 1,
+      "descripcion": "MAGNAFLUX REVELADOR SKD-S2 SPOTCHECK",
+      "motivo": "Ya existe la hoja '5421730'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5421730,
+      "item": 1,
+      "descripcion": "MAGNAFLUX REVELADOR SKD-S2 SPOTCHECK",
+      "motivo": "Ya existe la hoja '5421730'"
+    }
+  ]
+}

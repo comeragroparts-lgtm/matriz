@@ -1,0 +1,62 @@
+{
+  "fecha_ejecucion": "09/24/2026 09:12:21 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "PLANO.docx"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260924-091221.xlsx",
+  "total_agregados": 2,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "PLANO.docx",
+      "fila": 3,
+      "item_word": 1,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "09/24/2026",
+        "Fecha solicitud": "09/23/2026",
+        "No. de Licitacion": 5394932,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "FICHAS-CLAVIJAS ELECTRICAS",
+        "Fecha de cierre": "09/29/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/01/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "ENCHUFE BIP CAUCHO P.T 15A",
+        "P": "40027585 - FICHA O CLAVIJA ELÉCTRICA; CANTIDAD DE POLOS/PINES: 2P+T; TENSION ELECTR ICA: 150 V; CORRIENTE ELECTRICA: 15 A; ENCAPSULADO: CAUCHO; TIPO DE POLO S/PINES: FORMA DE PALA EN COBRE",
+        "MATERIAL": 40027585,
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "PLANO.docx",
+      "fila": 4,
+      "item_word": 2,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "09/24/2026",
+        "Fecha solicitud": "09/23/2026",
+        "No. de Licitacion": 5394932,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "FICHAS-CLAVIJAS ELECTRICAS",
+        "Fecha de cierre": "09/29/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "10/25/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "CLA32/024-9",
+        "DESCRIPTION SHORT": "CLAVIJA DE SEGURIDAD 32A 220V AZUL",
+        "P": "40063740 - FICHA O CLAVIJA ELÉCTRICA; CANTIDAD DE POLOS/PINES: 3 POLOS + TIERRA; TE NSION ELECTRICA: 230 VAC; CORRIENTE ELECTRICA: 32 A; ENCAPSULADO: TERMOP LASTICO; TIPO DE POLOS/PINES: PERNOS CILINDRICOS; CLAVIJA TERMOPLÁSTICA; 3 POLOS + TIERRA, 4 HILOS; 230 VAC; COLOR AZUL; IP44;; FABRICANTE 1: VCP ELECTRIC; N-PARTE 1: TCV0038; MODELO 1: CLA32/024-9",
+        "MATERIAL": 40063740,
+        "BRAND": "VCP ELECTRIC",
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

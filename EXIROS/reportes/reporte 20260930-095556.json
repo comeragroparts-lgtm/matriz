@@ -1,0 +1,238 @@
+{
+  "fecha_ejecucion": "09/30/2026 09:55:56 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "error: el Excel estaba abierto, no se guardó nada",
+  "respaldo": null,
+  "hojas_creadas": [
+    "5398349"
+  ],
+  "words_generados": [
+    "5398349.docx"
+  ],
+  "total_agregados": 9,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5398349",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398349,
+        "Cliente": "Ferrasa",
+        "Planta": "Bogota",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/16/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "KIT REPARACION HELICOIL PLUS M10X1.50",
+        "P": "78683751 - INSERTO DE ROSCA; TIPO DE ROSCA: M10X1.50; KIT REPARACION DE ROSCA HELIC OIL PLUS; FABRICANTE 1: BOLLHOFF; N-PARTE 1: SAHPL1015",
+        "MATERIAL": 78683751,
+        "BRAND": "BOLLHOFF",
+        "QUANTITY": 100,
+        "Unit of measure": "JUE - Kit"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5398349",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398349,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/16/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TOR HEX PUNTA REBAJADA M20X2,5X80 A2",
+        "P": "71725326 - TORNILLO BULON; TYPE: HEXAGONAL PUNTA REBAJADA; THREAD NOMINAL DIAMETER: 20 MM; THREAD TYPE: M20X2,5; LENGTH: 80 MM; SCREW NORM: DIN 561; MATERI AL: ACERO INOX; MECHANICS PROPERTIES TYPE: A2 70",
+        "MATERIAL": 71725326,
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5398349",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398349,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/16/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TORNILLO SOCKET M12 X 1.75 X 110 MM",
+        "P": "49126883 - TORNILLO BULON; TIPO: CABEZA CILINDRICA (ALLEN) CON HEXAGONO INTERIOR; D IAMETRO NOMINAL ROSCA: 12 MM; TIPO DE ROSCA: M12X1,75; LONGITUD: 110 MM NORMA DEL TORNILLO: DIN912-ISO4762; MATERIAL: ACERO; TIPOS DE PROPIEDADE S MECANICAS: CLASE DE RESISTENCIA 12,9",
+        "MATERIAL": 49126883,
+        "QUANTITY": 50,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5398349",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398349,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/12/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "ARANDELA DE PRESION;M20; DIN 127",
+        "P": "71059414 - ARANDELA; TIPO: SEGURIDAD HELICOIDAL \"A \"; DIAMETRO INTERNO: 20.2 MM; DI AMETRO EXTERIOR: 33.6 MM; GROSOR: 4 MM; DIMENSIONES SEGUN NORMA: DIN 127 A; NORMA DE MATERIAL: ACERO AL CARBON",
+        "MATERIAL": 71059414,
+        "QUANTITY": 3,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5398349",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398349,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/16/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TORNILLO M8X1,25X25 MM DIN933-ISO4762",
+        "P": "49088389 - TORNILLO BULON; TYPE: CABEZA HEXAGONAL PASO GRUESO; THREAD NOMINAL DIAME TER: 8 MM; THREAD TYPE: M8X1,25; LENGTH: 25 MM; THREAD LENGTH: 25 MM; SC REW NORM: DIN933-ISO4762; MATERIAL: ACERO; MECHANICS PROPERTIES TYPE: CL ASE DE RESISTENCIA 12.9; ACERO SAE J429. CERTIFICACION: DEBERÁ SUMINISTR ARSE JUNTO CON CADA LOTE DE MATERIAL UN CERTIFICADO DE COMPOSICIÓN QUÍMI CA, CARACTERÍSTICAS MECÁNICAS, ENSAYO NO DESTRUCTIVO Y CONTROL DIMENSION AL DE ACUERDO A LO REQUERIDO EN LA ESPECIFICACIÓN ASTM Y/O DIN Y/O ISO R EFERIDA EN LA PRESENTE ESPECIFICACION - PARA TAMSA: EL PROVEEDOR DEBERA ENTREGAR EN PRESENTACION DE BOLSAS DE 25 PIEZAS.",
+        "MATERIAL": 49088389,
+        "QUANTITY": 40,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5398349",
+      "fila": 7,
+      "item_word": 6,
+      "datos": {
+        "Item": 6,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398349,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/16/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TORNILLO BRISTOL INOX M12X50 UNI 5931",
+        "P": "49086056 - TORNILLO BULON; TYPE: CABEZA CILINDRICA (ALLEN) CON HEXAGONO INTERIOR; T HREAD NOMINAL DIAMETER: 12 MM; THREAD TYPE: M12X50; LENGTH: 50 MM; THREA D LENGTH: 40 MM; SCREW NORM: UNI 5931; MATERIAL: ACERO INOXIDABLE; MECHA NICS PROPERTIES TYPE: CLASE DE RESISTENCIA 12.9; NUMERO DE PLANO: 3050D- 010-MO-541",
+        "MATERIAL": 49086056,
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5398349",
+      "fila": 8,
+      "item_word": 7,
+      "datos": {
+        "Item": 7,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398349,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/16/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TORNILLO M5X0,8X25 MM DIN912-ISO4762",
+        "P": "49003785 - TORNILLO BULON; TYPE: CABEZA CILINDRICA (ALLEN) CON HEXAGONO INTERIOR; T HREAD NOMINAL DIAMETER: 5 MM; THREAD TYPE: M5X0,8; LENGTH: 25 MM; THREAD LENGTH: 25 MM; SCREW NORM: DIN912-ISO4762; MATERIAL: ACERO; MECHANICS P ROPERTIES TYPE: CLASE DE RESISTENCIA 12.9; DUREZA 37/45 HRC. ACERO ALEADO ASTM A574. CERTIFICACION: DEBERÁ SUMINISTRARSE JUNTO CON CADA LOTE DE MATERIAL UN CERTIFICADO DE COMPOSICIÓN QUÍMICA, CARACTERÍSTICAS MECÁNICAS, ENSAYO NO DESTRUCTIVO Y CONTROL DIMENSIONAL DE ACUERDO A LO REQUERIDO EN LA ESPECIFICACIÓN ASTM Y/O DIN Y/O ISO REFERIDA EN LA PRESENTE ESPECIFICACION. - PARA TAMSA: EL PROVEEDOR DEBERA ENTREGAR EN PRESENTACION DE BOLSAS DE 25 PIEZAS. LA MARCA LAWSON NO SE ACEPTA PARA TAMSA;; FABRICANTE 1: HOLO KROME; FABRICANTE 2: UNBRAKO; FABRICANTE 3: LAWSON",
+        "MATERIAL": 49003785,
+        "BRAND": "HOLO KROME",
+        "QUANTITY": 100,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5398349",
+      "fila": 9,
+      "item_word": 8,
+      "datos": {
+        "Item": 8,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398349,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/16/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TORNILLO M5X0,8X25 MM DIN912-ISO4762",
+        "P": "49003785 - TORNILLO BULON; TYPE: CABEZA CILINDRICA (ALLEN) CON HEXAGONO INTERIOR; T HREAD NOMINAL DIAMETER: 5 MM; THREAD TYPE: M5X0,8; LENGTH: 25 MM; THREAD LENGTH: 25 MM; SCREW NORM: DIN912-ISO4762; MATERIAL: ACERO; MECHANICS P ROPERTIES TYPE: CLASE DE RESISTENCIA 12.9; DUREZA 37/45 HRC. ACERO ALEADO ASTM A574. CERTIFICACION: DEBERÁ SUMINISTRARSE JUNTO CON CADA LOTE DE MATERIAL UN CERTIFICADO DE COMPOSICIÓN QUÍMICA, CARACTERÍSTICAS MECÁNICAS, ENSAYO NO DESTRUCTIVO Y CONTROL DIMENSIONAL DE ACUERDO A LO REQUERIDO EN LA ESPECIFICACIÓN ASTM Y/O DIN Y/O ISO REFERIDA EN LA PRESENTE ESPECIFICACION. - PARA TAMSA: EL PROVEEDOR DEBERA ENTREGAR EN PRESENTACION DE BOLSAS DE 25 PIEZAS. LA MARCA LAWSON NO SE ACEPTA PARA TAMSA;; FABRICANTE 1: HOLO KROME; FABRICANTE 2: UNBRAKO; FABRICANTE 3: LAWSON",
+        "MATERIAL": 49003785,
+        "BRAND": "HOLO KROME",
+        "QUANTITY": 130,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5398349",
+      "fila": 10,
+      "item_word": 9,
+      "datos": {
+        "Item": 9,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398349,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/16/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TORNILLO M5X0,8X25 MM DIN912-ISO4762",
+        "P": "49003785 - TORNILLO BULON; TYPE: CABEZA CILINDRICA (ALLEN) CON HEXAGONO INTERIOR; T HREAD NOMINAL DIAMETER: 5 MM; THREAD TYPE: M5X0,8; LENGTH: 25 MM; THREAD LENGTH: 25 MM; SCREW NORM: DIN912-ISO4762; MATERIAL: ACERO; MECHANICS P ROPERTIES TYPE: CLASE DE RESISTENCIA 12.9; DUREZA 37/45 HRC. ACERO ALEADO ASTM A574. CERTIFICACION: DEBERÁ SUMINISTRARSE JUNTO CON CADA LOTE DE MATERIAL UN CERTIFICADO DE COMPOSICIÓN QUÍMICA, CARACTERÍSTICAS MECÁNICAS, ENSAYO NO DESTRUCTIVO Y CONTROL DIMENSIONAL DE ACUERDO A LO REQUERIDO EN LA ESPECIFICACIÓN ASTM Y/O DIN Y/O ISO REFERIDA EN LA PRESENTE ESPECIFICACION. - PARA TAMSA: EL PROVEEDOR DEBERA ENTREGAR EN PRESENTACION DE BOLSAS DE 25 PIEZAS. LA MARCA LAWSON NO SE ACEPTA PARA TAMSA;; FABRICANTE 1: HOLO KROME; FABRICANTE 2: UNBRAKO; FABRICANTE 3: LAWSON",
+        "MATERIAL": 49003785,
+        "BRAND": "HOLO KROME",
+        "QUANTITY": 70,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

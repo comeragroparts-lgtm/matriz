@@ -1,0 +1,30 @@
+{
+  "fecha_ejecucion": "11/13/2026 11:12:21 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "sin cambios",
+  "respaldo": null,
+  "hojas_creadas": [],
+  "words_generados": [
+    "5420901.docx"
+  ],
+  "words_procesados": [
+    "5420901.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 1,
+  "total_agregados": 0,
+  "total_omitidos": 1,
+  "agregados": [],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5420901,
+      "item": 1,
+      "descripcion": "TARJETA DE LIBRANZA",
+      "motivo": "Ya existe la hoja '5420901'"
+    }
+  ]
+}

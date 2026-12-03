@@ -1,0 +1,43 @@
+{
+  "fecha_ejecucion": "09/24/2026 10:35:25 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "PLANO.docx"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260924-103525.xlsx",
+  "hojas_creadas": [
+    "5394656"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "PLANO.docx",
+      "hoja": "5394656",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/24/2026",
+        "Fecha solicitud": "09/23/2026",
+        "No. de Licitacion": 5394656,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES P/PROTECCIONPERSONAL",
+        "Fecha de cierre": "09/29/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/04/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "REFERENCE": "620056",
+        "DESCRIPTION SHORT": "CARETA FOTOSENSIBLE SWARM A-20",
+        "P": "52014394 - CARETA PARA PROTECCION; TIPO: FOTOSENSIBLE; Careta fotosensible para sol dar SWARM A-20; FABRICANTE 1: ESAB; N-PARTE 1: 0700102010; MODELO 1: 620056",
+        "MATERIAL": 52014394,
+        "BRAND": "ESAB",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

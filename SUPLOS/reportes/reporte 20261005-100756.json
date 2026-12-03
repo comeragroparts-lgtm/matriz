@@ -1,0 +1,32 @@
+{
+  "fecha_ejecucion": "10/05/2026 10:07:56 AM",
+  "plantilla": "Formato comercial procesos de licitación.docx",
+  "planos": [
+    "plano.docx",
+    "Texto pegado 1"
+  ],
+  "total_generados": 1,
+  "total_omitidos": 1,
+  "generados": [
+    {
+      "plano": "Texto pegado 1",
+      "proceso": "OSCBT-0689-2026",
+      "archivo": "Formato comercial - OSCBT-0689-2026.docx",
+      "datos": {
+        "Cliente/ Razón social": "Aguas de Cartagena",
+        "Número del proceso / licitación": "OSCBT-0689-2026",
+        "Nombre del proceso": "SUMINISTRO DE UPS APC10KVA Mod. SRT10KRMXLT-APTF10KW01",
+        "Fecha y hora límite de entrega": "8 de Octubre del 2026 / 16:00:00",
+        "Fecha límite para preguntas": "8 de Octubre del 2026 / 16:00:00",
+        "Nombre comprador": "Ronald Hernandez Salas"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "plano": "plano.docx",
+      "proceso": "OSCBT-0670-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0670-2026.docx'"
+    }
+  ]
+}

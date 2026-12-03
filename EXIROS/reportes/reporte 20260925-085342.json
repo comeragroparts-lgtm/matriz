@@ -1,0 +1,43 @@
+{
+  "fecha_ejecucion": "09/25/2026 08:53:42 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "PLANO.docx"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260925-085342.xlsx",
+  "hojas_creadas": [
+    "5396129"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "PLANO.docx",
+      "hoja": "5396129",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/25/2026",
+        "Fecha solicitud": "09/25/2026",
+        "No. de Licitacion": 5396129,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ACCESORIOS DE COMPUTADORAS",
+        "Fecha de cierre": "10/01/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/27/2026",
+        "Comprador": "Marianita GIRALDO",
+        "REFERENCE": "ZT411",
+        "DESCRIPTION SHORT": "IMPRESORA TERMICA INDUSTRIAL ZT411",
+        "P": "51019147 - IMPRESORA; TIPO: INDUSTRIAL RFID; 4 PULGADAS DE IMPRESION, CABEZAL DE 203 DPI; IMPRESION TRANSFERENCIA TERMICA / TERMICA DIRECTA; CONEXION USB, SERIAL, 10/100 ETHERNET, BLUETOOTH 4.1/MFI Y USB HOST, CABLE US, LENGUAJE EZPL, UHF CODIFICADOR: US Y CANADA; PANTALLA TÁCTIL A COLOR DE 4,3 IN CON MENÚ INTUITIVO PARA AGILIZAR LA ADMINISTRACIÓN DE OPERACIONES&nbsp;Y AJUSTES; LUCES LED BICOLOR PARA CONOCER RÁPIDAMENTE EL ESTADO DE LA IMPRESORA; CERTIFICACIÓN ENERGY STAR; FABRICANTE 1: ZEBRA; N-PARTE 1: ZT41142-T0100A0Z; MODELO 1: ZT411",
+        "MATERIAL": 51019147,
+        "BRAND": "ZEBRA",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

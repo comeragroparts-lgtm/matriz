@@ -1,0 +1,48 @@
+{
+  "fecha_ejecucion": "11/13/2026 10:49:26 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado Excel"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261113-104926.xlsx",
+  "hojas_creadas": [
+    "5545667"
+  ],
+  "words_generados": [
+    "5545667.docx"
+  ],
+  "words_eliminados": [
+    "5545666.docx"
+  ],
+  "imagenes": 0,
+  "total_agregados": 1,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado Excel",
+      "hoja": "5545667",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/13/2026",
+        "Fecha solicitud": "11/13/2026",
+        "No. de Licitacion": 5545667,
+        "Cliente": "Cliente SA",
+        "Planta": "Planta",
+        "Nombre petición": "NOMBRE PROCESO",
+        "Fecha de cierre": "11/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/01/2026",
+        "Comprador": "Comprador",
+        "DESCRIPTION SHORT": "DESC CORTA",
+        "P": "72117900 - DESC LARGA; FABRICANTE 1: MarcaX; MODELO 1: ModY",
+        "BRAND": "MarcaX",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

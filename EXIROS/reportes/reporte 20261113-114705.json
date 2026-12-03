@@ -1,0 +1,195 @@
+{
+  "fecha_ejecucion": "11/13/2026 11:47:05 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7",
+    "Texto pegado 8",
+    "Texto pegado 9"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261113-114705.xlsx",
+  "hojas_creadas": [
+    "5420975"
+  ],
+  "words_generados": [
+    "5420901.docx",
+    "5420851.docx",
+    "5420827.docx",
+    "5420655.docx",
+    "5420679.docx",
+    "5420677.docx",
+    "5420902.docx",
+    "5420957.docx",
+    "5420975.docx"
+  ],
+  "words_procesados": [
+    "5420901.docx",
+    "5420851.docx",
+    "5420827.docx",
+    "5420655.docx",
+    "5420679.docx",
+    "5420677.docx",
+    "5420902.docx",
+    "5420957.docx",
+    "5420975.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 9,
+  "total_agregados": 2,
+  "total_omitidos": 14,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 9",
+      "hoja": "5420975",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/13/2026",
+        "Fecha solicitud": "11/13/2026",
+        "No. de Licitacion": 5420975,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ACCESORIOS P/CABLES",
+        "Fecha de cierre": "11/19/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/14/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "CANDADO VERDE PANDUIT 1.5\" GPSL-8GRMK",
+        "P": "ACCESORIO DE MONTAJE PARA EQUIPO ELÉCTRICO; DIMENSIONES: DIAMETRO GRILLE TES: 0.26 PULG, ANCHO CUERPO DEL CANDADO: 40.0 MM, ALTURA CUERPO DEL CAN DADO: 45.0 MM, ANCHO GRILLETES: 0.75 PULG, ALTURA GRILLETES: 1.50 PULG COMPONENTE: CANDADO PANDUIT 1.5 \"; CANDADO PARA LLAVE MAESTRA NUMERO 242 321; MATERIAL CUERPO: ALUMINIO RECUBIERTO DE VINILO; COLOR: VERDE; FABRICANTE 1: PANDUIT; N-PARTE 1: GPSL-8GRMK",
+        "BRAND": "PANDUIT",
+        "QUANTITY": 8,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 9",
+      "hoja": "5420975",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/13/2026",
+        "Fecha solicitud": "11/13/2026",
+        "No. de Licitacion": 5420975,
+        "Cliente": "Tx Colombia/Puerto Tejada",
+        "Nombre petición": "ACCESORIOS P/CABLES",
+        "Fecha de cierre": "11/19/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "03/28/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "TUBO DE CONTACTO DE 1.6 MM METALLISATION",
+        "P": "ACCESORIO DE MONTAJE PARA EQUIPO ELÉCTRICO; DIMENSIONES: 1,6 MM; COMPONE NTE: TUBO DE CONTACTO; FABRICANTE 1: METALLISATION; N-PARTE 1: 6847B",
+        "BRAND": "METALLISATION",
+        "QUANTITY": 5,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5420901,
+      "item": 1,
+      "descripcion": "TARJETA DE LIBRANZA",
+      "motivo": "Ya existe la hoja '5420901'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5420851,
+      "item": 1,
+      "descripcion": "CABLE CON CONECTOR IFM EFECTOR EVC 189",
+      "motivo": "Ya existe la hoja '5420851'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5420851,
+      "item": 2,
+      "descripcion": "CONECTOR IFM EVC935",
+      "motivo": "Ya existe la hoja '5420851'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5420827,
+      "item": 1,
+      "descripcion": "VENTILADOR NIDEC BETA V M34313-16",
+      "motivo": "Ya existe la hoja '5420827'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5420655,
+      "item": 1,
+      "descripcion": "BROCHA CERDA VULCANIZADA 4\"",
+      "motivo": "Ya existe la hoja '5420655'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5420679,
+      "item": 1,
+      "descripcion": "TEE GALVANIZADA DE 1/4\"",
+      "motivo": "Ya existe la hoja '5420679'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5420677,
+      "item": 1,
+      "descripcion": "TORNILLO ROSCA CORRIDA 2 1/4 #10",
+      "motivo": "Ya existe la hoja '5420677'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5420677,
+      "item": 2,
+      "descripcion": "PRISIONERO S/C.T/ALLEN DIN913A-10K-MA12X",
+      "motivo": "Ya existe la hoja '5420677'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5420677,
+      "item": 3,
+      "descripcion": "TUERCA EXAGONAL M30X2 DIN 934-12",
+      "motivo": "Ya existe la hoja '5420677'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5420677,
+      "item": 4,
+      "descripcion": "ARANDELA DE PRESIÓN M30",
+      "motivo": "Ya existe la hoja '5420677'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5420677,
+      "item": 5,
+      "descripcion": "TORNILLO M6 X 10 ALPHA METALL DIN 7991",
+      "motivo": "Ya existe la hoja '5420677'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5420902,
+      "item": 1,
+      "descripcion": "CRONOMETRO MARCA OAKTON",
+      "motivo": "Ya existe la hoja '5420902'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5420957,
+      "item": 1,
+      "descripcion": "CUCHILLA PLANA 235 X127.5X35MM",
+      "motivo": "Ya existe la hoja '5420957'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5420957,
+      "item": 2,
+      "descripcion": "GRA-200325 ACOPLE",
+      "motivo": "Ya existe la hoja '5420957'"
+    }
+  ]
+}

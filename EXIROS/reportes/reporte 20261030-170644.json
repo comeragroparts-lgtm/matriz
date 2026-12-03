@@ -1,0 +1,341 @@
+{
+  "fecha_ejecucion": "10/30/2026 05:06:44 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7",
+    "Texto pegado 8",
+    "Texto pegado 9",
+    "Texto pegado 10"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261030-170644.xlsx",
+  "hojas_creadas": [
+    "5413937"
+  ],
+  "words_generados": [
+    "5414243.docx",
+    "5414241.docx",
+    "5413975.docx",
+    "5413976.docx",
+    "5414239.docx",
+    "5414238.docx",
+    "5414201.docx",
+    "5414208.docx",
+    "5413941.docx",
+    "5413937.docx"
+  ],
+  "imagenes": 20,
+  "total_agregados": 7,
+  "total_omitidos": 18,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 10",
+      "hoja": "5413937",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413937,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES Y ACCESORIOSP/LABORATORIO",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/14/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "SULFATO DE COBRE.",
+        "P": "37004320 - MATERIAL O ACCESORIO PARA LABORATORIO; COMPONENTE: SULFATO DE COBRE; COP PER (II SULFATE PENTAHYDRATE,98+%),FRASCO X 1000 GRAMOS TIPO REAGENT; FABRICANTE 1: CARLO ERBA; N-PARTE 1: 476097",
+        "MATERIAL": 37004320,
+        "BRAND": "CARLO ERBA",
+        "QUANTITY": 5,
+        "Unit of measure": "KG - Kilogram"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "hoja": "5413937",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413937,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES Y ACCESORIOSP/LABORATORIO",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/17/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "FUNDENTE;REPRORUBBE;P/OBTENER MUE",
+        "P": "37000528 - MATERIAL O ACCESORIO PARA LABORATORIO; COMPONENTE: MUESTREADOR DE ROSCAS APLICACIÓN: PARA OBTENER MUESTRAS; FABRICANTE 1: REPRORUBBER; N-PARTE 1: 16130",
+        "MATERIAL": 37000528,
+        "BRAND": "REPRORUBBER",
+        "QUANTITY": 6,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "hoja": "5413937",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413937,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES Y ACCESORIOSP/LABORATORIO",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "06/24/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "PATRON PARA GALGA DE PASO REF:1001(8RD)",
+        "P": "37004355 - MATERIAL O ACCESORIO PARA LABORATORIO; COMPONENTE: PATRON PARA GALGA DE PASO; APLICACIÓN: API 8RD CASING; INCLUYE CERTIFICADO DE CALIBRACION; FABRICANTE 1: GAGEMAKER; N-PARTE 1: LS-1001",
+        "MATERIAL": 37004355,
+        "BRAND": "GAGEMAKER",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "hoja": "5413937",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413937,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES Y ACCESORIOSP/LABORATORIO",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "06/24/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "PATRON PARA GALGA DE PASO REF:1001(8RD)",
+        "P": "37004355 - MATERIAL O ACCESORIO PARA LABORATORIO; COMPONENTE: PATRON PARA GALGA DE PASO; APLICACIÓN: API 8RD CASING; INCLUYE CERTIFICADO DE CALIBRACION; FABRICANTE 1: GAGEMAKER; N-PARTE 1: LS-1001",
+        "MATERIAL": 37004355,
+        "BRAND": "GAGEMAKER",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "hoja": "5413937",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413937,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES Y ACCESORIOSP/LABORATORIO",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/24/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "BLOQUE PATRON SRM 1763A",
+        "P": "37008661 - MATERIAL O ACCESORIO PARA LABORATORIO; COMPONENTE: BLOQUE PATRON; APLICA CIÓN: ESPECTROMETRO DE EMISION OPTICA ARL 4460 S/N 1219; MATERIAL: ACERO DE BAJA ALEACION,DIAMETRO: 34 MMS,ESPESOR: 19 MMS,INCLUYE CERTIFICADO D E CALIBRACION; FABRICANTE 1: SRM; N-PARTE 1: 1763A",
+        "MATERIAL": 37008661,
+        "BRAND": "SRM",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "hoja": "5413937",
+      "fila": 7,
+      "item_word": 6,
+      "datos": {
+        "Item": 6,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413937,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES Y ACCESORIOSP/LABORATORIO",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "06/24/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "PATRON PARA GALGA DE PASO REF:1001(8RD)",
+        "P": "37004355 - MATERIAL O ACCESORIO PARA LABORATORIO; COMPONENTE: PATRON PARA GALGA DE PASO; APLICACIÓN: API 8RD CASING; INCLUYE CERTIFICADO DE CALIBRACION; FABRICANTE 1: GAGEMAKER; N-PARTE 1: LS-1001",
+        "MATERIAL": 37004355,
+        "BRAND": "GAGEMAKER",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "hoja": "5413937",
+      "fila": 8,
+      "item_word": 7,
+      "datos": {
+        "Item": 7,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413937,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES Y ACCESORIOSP/LABORATORIO",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "06/24/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "PATRON PARA GALGA DE PASO REF:1001(8RD)",
+        "P": "37004355 - MATERIAL O ACCESORIO PARA LABORATORIO; COMPONENTE: PATRON PARA GALGA DE PASO; APLICACIÓN: API 8RD CASING; INCLUYE CERTIFICADO DE CALIBRACION; FABRICANTE 1: GAGEMAKER; N-PARTE 1: LS-1001",
+        "MATERIAL": 37004355,
+        "BRAND": "GAGEMAKER",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414243,
+      "item": 1,
+      "descripcion": "JUNTA ROTATIVA DEUBLIN 2420-023-137",
+      "motivo": "Ya existe la hoja '5414243'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414241,
+      "item": 1,
+      "descripcion": "INDICADOR NIVEL STEED HYDRAULICS LS-3RL",
+      "motivo": "Ya existe la hoja '5414241'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 1,
+      "descripcion": "KIT LIMPIEZA BOQUILLAS USA TOOLS TC-08W",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 2,
+      "descripcion": "JUEGO DESTORNILLADORES RELOJERIA",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 3,
+      "descripcion": "MACHUELO 1/2\" UNC",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 4,
+      "descripcion": "ADAPTADOR 1/2 A 3/4, URREA, 7652",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 5,
+      "descripcion": "JUEGO LLAVES ALLEN EKLIND 33910",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5413976,
+      "item": 1,
+      "descripcion": "SERVICE KIT ALFA LAVAL 55856403",
+      "motivo": "Ya existe la hoja '5413976'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5413976,
+      "item": 2,
+      "descripcion": "CUBO MEP C5C0526",
+      "motivo": "Ya existe la hoja '5413976'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5414239,
+      "item": 1,
+      "descripcion": "LIJA AGUA 320",
+      "motivo": "Ya existe la hoja '5414239'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5414238,
+      "item": 1,
+      "descripcion": "BOTA CAUCHO PUNTERA PLATINA T.40",
+      "motivo": "Ya existe la hoja '5414238'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5414238,
+      "item": 2,
+      "descripcion": "BOTA CAUCHO PUNTERA PLATINA T.42",
+      "motivo": "Ya existe la hoja '5414238'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5414238,
+      "item": 3,
+      "descripcion": "BOTA CAUCHO PUNTERA PLATINA T.41",
+      "motivo": "Ya existe la hoja '5414238'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5414201,
+      "item": 1,
+      "descripcion": "CORNETA PARA CARRO 24 VDC",
+      "motivo": "Ya existe la hoja '5414201'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5414201,
+      "item": 2,
+      "descripcion": "BATERIA 4D1300 MAC ARRANQUE 1300A",
+      "motivo": "Ya existe la hoja '5414201'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5414208,
+      "item": 1,
+      "descripcion": "TARJETA DIVISOR DE SEÑAL ELECTRONICA",
+      "motivo": "Ya existe la hoja '5414208'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5414208,
+      "item": 2,
+      "descripcion": "MODULO ENTRADA ANALOG BMX AMI 0810",
+      "motivo": "Ya existe la hoja '5414208'"
+    },
+    {
+      "archivo_word": "Texto pegado 9",
+      "licitacion": 5413941,
+      "item": 1,
+      "descripcion": "TRANSF CORRIENTE LOVATO LOV0685",
+      "motivo": "Ya existe la hoja '5413941'"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "descargas": [
+    {
+      "id": 1,
+      "fecha": "2026-05-11",
+      "hora": "10:04:04",
+      "timestamp": "2026-05-11T10:04:04.041215",
+      "nombre_archivo": "ExportOfertasProveedor-20260511_100404.xlsx",
+      "ruta_completa": "c:\\Users\\gestion.ti\\Desktop\\MANUELITA AUTOMATITACION\\descargas\\ExportOfertasProveedor-20260511_100404.xlsx",
+      "estado": "exitoso",
+      "detalles": "Descarga automática del portal",
+      "tamaño_bytes": 108326
+    },
+    {
+      "id": 2,
+      "fecha": "2026-05-11",
+      "hora": "11:05:24",
+      "timestamp": "2026-05-11T11:05:24.115209",
+      "nombre_archivo": "ExportOfertasProveedor-20260511_110524.xlsx",
+      "ruta_completa": "c:\\Users\\gestion.ti\\Desktop\\MANUELITA AUTOMATITACION\\descargas\\ExportOfertasProveedor-20260511_110524.xlsx",
+      "estado": "exitoso",
+      "detalles": "Descarga automática del portal",
+      "tamaño_bytes": 107251
+    },
+    {
+      "id": 3,
+      "fecha": "2026-06-12",
+      "hora": "11:48:41",
+      "timestamp": "2026-06-12T11:48:41.339268",
+      "nombre_archivo": "ExportOfertasProveedor-20260612_114841.xlsx",
+      "ruta_completa": "c:\\Users\\gestion.ti\\Desktop\\MANUELITA AUTOMATITACION\\descargas\\ExportOfertasProveedor-20260612_114841.xlsx",
+      "estado": "exitoso",
+      "detalles": "Descarga automática del portal",
+      "tamaño_bytes": 129281
+    },
+    {
+      "id": 4,
+      "fecha": "2026-06-12",
+      "hora": "13:21:09",
+      "timestamp": "2026-06-12T13:21:09.905858",
+      "nombre_archivo": "ExportOfertasProveedor-20260612_132109.xlsx",
+      "ruta_completa": "c:\\Users\\gestion.ti\\Desktop\\MANUELITA AUTOMATITACION\\descargas\\ExportOfertasProveedor-20260612_132109.xlsx",
+      "estado": "exitoso",
+      "detalles": "Descarga automática del portal",
+      "tamaño_bytes": 129359
+    },
+    {
+      "id": 5,
+      "fecha": "2026-06-12",
+      "hora": "15:19:59",
+      "timestamp": "2026-06-12T15:19:59.605384",
+      "nombre_archivo": "ExportOfertasProveedor-20260612_151959.xlsx",
+      "ruta_completa": "c:\\Users\\gestion.ti\\Desktop\\MANUELITA AUTOMATITACION\\descargas\\ExportOfertasProveedor-20260612_151959.xlsx",
+      "estado": "exitoso",
+      "detalles": "Descarga automática del portal",
+      "tamaño_bytes": 130541
+    }
+  ],
+  "total_descargas": 5
+}

@@ -1,0 +1,42 @@
+{
+  "fecha_ejecucion": "09/24/2026 10:01:26 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "PLANO.docx"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260924-100126.xlsx",
+  "hojas_creadas": [
+    "5394695"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "PLANO.docx",
+      "hoja": "5394695",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/24/2026",
+        "Fecha solicitud": "09/23/2026",
+        "No. de Licitacion": 5394695,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "MOTORES ELECTRICOS Y ACCESORIOS",
+        "Fecha de cierre": "09/29/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/11/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "ABB FRAME 132 B5",
+        "DESCRIPTION SHORT": "BRIDA B5 PARA MOTOR ABB FRAME 132",
+        "P": "71700854 - REPUESTO PARA MOTOR ELECTRICO; TAMAÑO CONSTRUCTIVO: 132; COMPONENTE: BRI DA LATERAL; BRIDA B5 DE MOTOR ABB M2QA132M6B; FABRICANTE 1: ABB; N-PARTE 1: 3GZC8A01302000300; MODELO 1: ABB FRAME 132 B5",
+        "MATERIAL": 71700854,
+        "BRAND": "ABB",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

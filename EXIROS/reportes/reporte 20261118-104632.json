@@ -1,0 +1,206 @@
+{
+  "fecha_ejecucion": "11/18/2026 10:46:32 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7",
+    "Texto pegado 8",
+    "Texto pegado 9",
+    "Texto pegado 10",
+    "Texto pegado 11"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261118-104632.xlsx",
+  "hojas_creadas": [
+    "5422771"
+  ],
+  "words_generados": [
+    "5421631.docx",
+    "5421560.docx",
+    "5421711.docx",
+    "5422951.docx",
+    "5422952.docx",
+    "5422718.docx",
+    "5422720.docx",
+    "5423004.docx",
+    "5423002.docx",
+    "5422953.docx",
+    "5422771.docx"
+  ],
+  "words_procesados": [
+    "5421631.docx",
+    "5421560.docx",
+    "5421711.docx",
+    "5422951.docx",
+    "5422952.docx",
+    "5422718.docx",
+    "5422720.docx",
+    "5423004.docx",
+    "5423002.docx",
+    "5422953.docx",
+    "5422771.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 11,
+  "total_agregados": 1,
+  "total_omitidos": 18,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 11",
+      "hoja": "5422771",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/18/2026",
+        "Fecha solicitud": "11/18/2026",
+        "No. de Licitacion": 5422771,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "BOMBAS",
+        "Fecha de cierre": "11/24/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "03/22/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "KIT RUEDA HELICOIDAL DROPSA TEMPLE",
+        "P": "REPUESTO PARA BOMBA; COMPONENTE: GRUPO DE RUEDA HELICOIDAL; MODELO DE BO MBA: 2477001; KIT , GRUPO DE RUEDA HELICOIDAL, PARA BOMBA DE UNIDAD CENTRALIZADA / CONJUNTO COPLETO DE RUEDA HELICOIDAL PARA BOMBA DE GRASA DROSA.; FABRICANTE 1: DROPSA; N-PARTE 1: 0295020",
+        "BRAND": "DROPSA",
+        "QUANTITY": 1,
+        "Unit of measure": "JUE - Kit"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5421631,
+      "item": 1,
+      "descripcion": "RELE 6A 24VDC SCHRACK V23092-A1024-A301",
+      "motivo": "Ya existe la hoja '5421631'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5421631,
+      "item": 2,
+      "descripcion": "RELAU SCHRACK RT424024 2NO 2NC",
+      "motivo": "Ya existe la hoja '5421631'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5421560,
+      "item": 1,
+      "descripcion": "TORNILLO ALLEN M30X140 PASO 2.0",
+      "motivo": "Ya existe la hoja '5421560'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5421560,
+      "item": 2,
+      "descripcion": "TUERCA EXAG.AUTOBLOQUEANTE M20 DIN 985 8",
+      "motivo": "Ya existe la hoja '5421560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5421711,
+      "item": 1,
+      "descripcion": "VARILLA VALVULA SIGNODE 004115",
+      "motivo": "Ya existe la hoja '5421711'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5422951,
+      "item": 1,
+      "descripcion": "LIMA ROTATIVA 3/4\"X1\"X1/4\"",
+      "motivo": "Ya existe la hoja '5422951'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5422952,
+      "item": 1,
+      "descripcion": "DISPOSITIVO ANTILATIGO DPCCS01303221",
+      "motivo": "Ya existe la hoja '5422952'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5422718,
+      "item": 1,
+      "descripcion": "GRA-200325 ACOPLE",
+      "motivo": "Ya existe la hoja '5422718'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5422720,
+      "item": 1,
+      "descripcion": "TORNILLO BRISTOL NF 1/4\" X 1.1/2\"",
+      "motivo": "Ya existe la hoja '5422720'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5422720,
+      "item": 2,
+      "descripcion": "TORNILLO M6 X 10 ALPHA METALL DIN 7991",
+      "motivo": "Ya existe la hoja '5422720'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5422720,
+      "item": 3,
+      "descripcion": "TORNILLO M6 X 10 ALPHA METALL DIN 7991",
+      "motivo": "Ya existe la hoja '5422720'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5422720,
+      "item": 4,
+      "descripcion": "TUERCA HEXAG. AUTOB. M30X1,5 DIN 985",
+      "motivo": "Ya existe la hoja '5422720'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5422720,
+      "item": 5,
+      "descripcion": "TOR BRISTOL PUNTA CONICA M10X30 45H",
+      "motivo": "Ya existe la hoja '5422720'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5422720,
+      "item": 6,
+      "descripcion": "TORNILLO M16X2X60 MM DIN931-ISO4014",
+      "motivo": "Ya existe la hoja '5422720'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5423004,
+      "item": 1,
+      "descripcion": "CINTA ADVERTENCIA \"PELIGRO\" ROJA",
+      "motivo": "Ya existe la hoja '5423004'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5423004,
+      "item": 2,
+      "descripcion": "CONO DE SEÑALIZACION VIAL 750 MM",
+      "motivo": "Ya existe la hoja '5423004'"
+    },
+    {
+      "archivo_word": "Texto pegado 9",
+      "licitacion": 5423002,
+      "item": 1,
+      "descripcion": "RODAMIENTO MC.GILL MR-16",
+      "motivo": "Ya existe la hoja '5423002'"
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "licitacion": 5422953,
+      "item": 1,
+      "descripcion": "STICKER AUTOADHESIVO BASTIDORES",
+      "motivo": "Ya existe la hoja '5422953'"
+    }
+  ]
+}

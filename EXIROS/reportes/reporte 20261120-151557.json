@@ -1,0 +1,191 @@
+{
+  "fecha_ejecucion": "11/20/2026 03:15:57 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261120-151557.xlsx",
+  "hojas_creadas": [
+    "5423997"
+  ],
+  "words_generados": [],
+  "words_procesados": [
+    "5424377.docx",
+    "5424109.docx",
+    "5424271.docx",
+    "5424392.docx",
+    "5423997.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 0,
+  "total_agregados": 3,
+  "total_omitidos": 13,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5423997",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5423997,
+        "Cliente": "Tx Colombia/Puerto Tejada",
+        "Nombre petición": "MATERIALES ABRASIVOS",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/03/2027",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "DISCO DE CORTE METAL 7\"X1/16\"X7/8\"",
+        "P": "RUEDA Y DISCO ABRASIVO; TIPO: DISCO DE CORTE; DIAMETRO: 7 IN; GROSOR: 1/ 16 IN; BARRENO: 7/8 IN; ABRASIVO: OXIDO DE ALUMINIO; GRANO: 36; DUREZA: T; AGLUTINANTE: RESINA; VELOCIDAD MAXIMA: 8500 RPM; FABRICANTE 1: NORTON; N-PARTE 1: A36TBF41",
+        "BRAND": "NORTON",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5423997",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5423997,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "MATERIALES ABRASIVOS",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/08/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "LIJA AGUA 320",
+        "P": "Hoja abrasiva; GRANO: 320; ANCHO: 9 \"; LONGITUD: 11 \"; DORSO: PAPEL IMPERMEABLE; MINERAL: CARBURO DE SILICIO NEGRO; ADHESIVO: RESINA SOBRE RESINA; LIJA DE AGUA",
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5423997",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5423997,
+        "Cliente": "Tx Colombia/Puerto Tejada",
+        "Nombre petición": "MATERIALES ABRASIVOS",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/03/2027",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "DISCO DE CORTE METAL 7\"X1/16\"X7/8\"",
+        "P": "RUEDA Y DISCO ABRASIVO; TIPO: DISCO DE CORTE; DIAMETRO: 7 IN; GROSOR: 1/ 16 IN; BARRENO: 7/8 IN; ABRASIVO: OXIDO DE ALUMINIO; GRANO: 36; DUREZA: T; AGLUTINANTE: RESINA; VELOCIDAD MAXIMA: 8500 RPM; FABRICANTE 1: NORTON; N-PARTE 1: A36TBF41",
+        "BRAND": "NORTON",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424377,
+      "item": 1,
+      "descripcion": "EJE BOMBA NOWA 10040 D-45",
+      "motivo": "Ya existe la hoja '5424377'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424377,
+      "item": 2,
+      "descripcion": "O-RING PRP158 Ø120.32X2.62 EOV 8-200",
+      "motivo": "Ya existe la hoja '5424377'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424109,
+      "item": 1,
+      "descripcion": "LOCK WASHER MORI SEIKI Y72005A",
+      "motivo": "Ya existe la hoja '5424109'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424109,
+      "item": 2,
+      "descripcion": "EJE ROSCA IZQ. NR220",
+      "motivo": "Ya existe la hoja '5424109'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424109,
+      "item": 3,
+      "descripcion": "CUCHILLA PLANA 235 X127.5X35MM",
+      "motivo": "Ya existe la hoja '5424109'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424109,
+      "item": 4,
+      "descripcion": "EJE ROSCA IZQ. NR220",
+      "motivo": "Ya existe la hoja '5424109'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424109,
+      "item": 5,
+      "descripcion": "EJE ROSCA DER. NR220",
+      "motivo": "Ya existe la hoja '5424109'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424109,
+      "item": 6,
+      "descripcion": "GRA-200325 ACOPLE",
+      "motivo": "Ya existe la hoja '5424109'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424109,
+      "item": 7,
+      "descripcion": "TUBO INSERTO AL6",
+      "motivo": "Ya existe la hoja '5424109'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424109,
+      "item": 8,
+      "descripcion": "TUBO INSERTO AL6",
+      "motivo": "Ya existe la hoja '5424109'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5424271,
+      "item": 1,
+      "descripcion": "FUSIBLE PROT. SEMICOND. 600 AMP 500 V",
+      "motivo": "Ya existe la hoja '5424271'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5424271,
+      "item": 2,
+      "descripcion": "FUSIBLE 16 A 500 V CERAMICA 10X38",
+      "motivo": "Ya existe la hoja '5424271'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5424392,
+      "item": 1,
+      "descripcion": "CONTACTO OHIO MAGNETICS",
+      "motivo": "Ya existe la hoja '5424392'"
+    }
+  ]
+}

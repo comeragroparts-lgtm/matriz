@@ -1,0 +1,61 @@
+{
+  "fecha_ejecucion": "09/30/2026 09:42:44 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260930-094244.xlsx",
+  "hojas_creadas": [
+    "5398214"
+  ],
+  "words_generados": [
+    "5398214.docx"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 2,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5398214",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398214,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "BOMBAS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/08/2027",
+        "Comprador": "Marianita GIRALDO",
+        "REFERENCE": "NE 3 10-4-440",
+        "DESCRIPTION SHORT": "BOMBA SUMERGIBLE BARNES 1C0013",
+        "P": "71752548 - BOMBA A TURBINA (CENTRIFUGA); PRESION MAXIMA DE TRABAJO: 16 PSI; CAUDAL: 200 GAL/MIN; VELOCIDAD NOMINAL: 1750 RPM; DIAMETRO DE SALIDA: 3\" NPT \" FLUIDOS: AGUA RESIDUAL; FABRICANTE 1: BARNES; N-PARTE 1: 1C0013; MODELO 1: NE 3 10-4-440",
+        "MATERIAL": 71752548,
+        "BRAND": "BARNES",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398473,
+      "item": 1,
+      "descripcion": "COPA DE VISCOCIDAD EZ ZAHN # 4 GARDCO",
+      "motivo": "Ya existe la hoja '5398473'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398473,
+      "item": 2,
+      "descripcion": "CINTA PARA MEDIR PH AGUA",
+      "motivo": "Ya existe la hoja '5398473'"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "fecha": "2024-12-01",
+  "modulo": "SUPLOS",
+  "cambios": [
+    "Generador de Formato Comercial desde Word y texto",
+    "Registro de número de proceso, cliente y comprador",
+    "Control de fecha límite",
+    "Integración con interfaz matriz"
+  ]
+}

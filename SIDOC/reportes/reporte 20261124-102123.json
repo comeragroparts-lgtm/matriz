@@ -1,0 +1,50 @@
+{
+  "fecha_ejecucion": "11/24/2026 10:21:23 AM",
+  "plantilla": "Formato comercial procesos de licitación.docx",
+  "planos": [
+    "plano.docx",
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4"
+  ],
+  "total_generados": 1,
+  "total_omitidos": 4,
+  "generados": [
+    {
+      "plano": "Texto pegado 4",
+      "proceso": "SC-00071044",
+      "archivo": "Formato comercial - SC-00071044.docx",
+      "datos": {
+        "Cliente/ Razón social": "SIDOC",
+        "Número del proceso / licitación": "SC-00071044",
+        "Nombre del proceso": "Solicitud de cotización SC-00071044 — SIDOC",
+        "Fecha y hora límite de entrega": "24/11/2026 / 10:00:00 am",
+        "Fecha límite para preguntas": "24/11/2026 / 10:00:00 am",
+        "Nombre comprador": "Abastyc · SIDOC SIDOC"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "plano": "plano.docx",
+      "proceso": "SC-00071022",
+      "motivo": "Ya existe 'Formato comercial - SC-00071022.docx'"
+    },
+    {
+      "plano": "Texto pegado 1",
+      "proceso": "SC-00071087",
+      "motivo": "Ya existe 'Formato comercial - SC-00071087.docx'"
+    },
+    {
+      "plano": "Texto pegado 2",
+      "proceso": "SC-00071090",
+      "motivo": "Ya existe 'Formato comercial - SC-00071090.docx'"
+    },
+    {
+      "plano": "Texto pegado 3",
+      "proceso": "SC-00071095",
+      "motivo": "Ya existe 'Formato comercial - SC-00071095.docx'"
+    }
+  ]
+}

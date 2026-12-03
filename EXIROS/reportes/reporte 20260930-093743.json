@@ -1,0 +1,69 @@
+{
+  "fecha_ejecucion": "09/30/2026 09:37:43 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260930-093743.xlsx",
+  "hojas_creadas": [
+    "5398473"
+  ],
+  "words_generados": [
+    "5398473.docx"
+  ],
+  "total_agregados": 2,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5398473",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398473,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES Y ACCESORIOSP/LABORATORIO",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/27/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "COPA DE VISCOCIDAD EZ ZAHN # 4 GARDCO",
+        "P": "37006955 - Material o accesorio para laboratorio; COMPONENTE: COPA DE VISCOCIDAD; APLICACION: PRUEBAS DE LABORATORIO; Marca 1: PAUL N GARDNER C O; N-parte 1: VI-EZ4",
+        "MATERIAL": 37006955,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5398473",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398473,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES Y ACCESORIOSP/LABORATORIO",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "CINTA PARA MEDIR PH AGUA",
+        "P": "37004329 - MATERIAL O ACCESORIO PARA LABORATORIO; COMPONENTE: CINTA; APLICACIÓN: ME DIR PH DEL AGUA; PRESENTACION: CAJA DE 100 TIRILLAS; FABRICANTE 1: MERCK; N-PARTE 1: 1.09535.001",
+        "MATERIAL": 37004329,
+        "BRAND": "MERCK",
+        "QUANTITY": 100,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

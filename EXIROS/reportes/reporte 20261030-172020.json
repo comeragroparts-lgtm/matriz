@@ -1,0 +1,100 @@
+{
+  "fecha_ejecucion": "10/30/2026 05:20:20 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261030-172020.xlsx",
+  "hojas_creadas": [
+    "5413942"
+  ],
+  "words_generados": [
+    "5413940.docx",
+    "5413942.docx"
+  ],
+  "imagenes": 2,
+  "total_agregados": 3,
+  "total_omitidos": 1,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5413942",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413942,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "ELEMENTOS DE SEGURIDAD VIAL Y DEMARCACION",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/06/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "STICKER SUSTANCIAS QUIM.PELIGROSAS 12X15",
+        "P": "72132404 - ELEMENTO DE SEÑALIZACIÓN Y SEGURIDAD VIAL; TIPO: STICKER AUTOADHESIVO; D IMENSION: 12 X 15 CM; MATERIAL: VINILO ADHESIVO; PARA IDENTIFICAR CONTE NEDORES DE ALMACENAMIENTO DE SUSTANCIAS QUIMICAS PELIGROSAS EN IMPRESION DIGITAL VINILO ADHESIVO DE ACUERDO AL FORMATO FYASEG00022 (VER IMAGEN E N CATALOGO EXIROS)",
+        "MATERIAL": 72132404,
+        "QUANTITY": 50,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5413942",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413942,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "ELEMENTOS DE SEGURIDAD VIAL Y DEMARCACION",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/02/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "LUZ LED ROJO LIMITACION XRL-1081E",
+        "P": "72141669 - ELEMENTO DE SEÑALIZACIÓN Y SEGURIDAD VIAL; TIPO: LUMINARIA LED; DIMENSIO N: 15,3 X 6,5 X 6,6 CM; LUZ LED LIMITACION DE DISTANCIA PARA EQUIPOS MO VILES; REFERENCIA XRL-1081E; POWER 18 WATT, VOLTAJE 10-80 VDC, COLOR ROJ O, IP 68, TEMPERATURA AMBIENTE 40 A 80°C",
+        "MATERIAL": 72141669,
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5413942",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413942,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "ELEMENTOS DE SEGURIDAD VIAL Y DEMARCACION",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/06/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "STICKER SUSTANCIAS QUIM.PELIGROSAS 12X15",
+        "P": "72132404 - ELEMENTO DE SEÑALIZACIÓN Y SEGURIDAD VIAL; TIPO: STICKER AUTOADHESIVO; D IMENSION: 12 X 15 CM; MATERIAL: VINILO ADHESIVO; PARA IDENTIFICAR CONTE NEDORES DE ALMACENAMIENTO DE SUSTANCIAS QUIMICAS PELIGROSAS EN IMPRESION DIGITAL VINILO ADHESIVO DE ACUERDO AL FORMATO FYASEG00022 (VER IMAGEN E N CATALOGO EXIROS)",
+        "MATERIAL": 72132404,
+        "QUANTITY": 94,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5413940,
+      "item": 1,
+      "descripcion": "RELE DE FALLA TIERRA LOVATO 31RM415",
+      "motivo": "Ya existe la hoja '5413940'"
+    }
+  ]
+}

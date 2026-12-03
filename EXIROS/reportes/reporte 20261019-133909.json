@@ -1,0 +1,62 @@
+{
+  "fecha_ejecucion": "10/19/2026 01:39:09 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261019-133909.xlsx",
+  "hojas_creadas": [
+    "5407488"
+  ],
+  "words_generados": [
+    "5407751.docx",
+    "5407488.docx"
+  ],
+  "imagenes": 2,
+  "total_agregados": 1,
+  "total_omitidos": 2,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5407488",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/19/2026",
+        "Fecha solicitud": "10/19/2026",
+        "No. de Licitacion": 5407488,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "CHAPAS Y PLACAS",
+        "Fecha de cierre": "10/23/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/08/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "LAMINA ACERO INOX 304 1.22X2.44X1/8",
+        "P": "58002389 - CHAPA ANTIDESLIZANTE; MATERIAL: ACERO INOXIDABLE; TIPO: LAMINA; GROSOR: 1/8 IN; ANCHO: 1.22 M; LONGITUD: 2.44 M",
+        "MATERIAL": 58002389,
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5407751,
+      "item": 1,
+      "descripcion": "MEDIDOR PH DIGITAL HANNA HI-98100",
+      "motivo": "Ya existe la hoja '5407751'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5407751,
+      "item": 2,
+      "descripcion": "MEDIDOR PH DIGITAL HANNA HI-98100",
+      "motivo": "Ya existe la hoja '5407751'"
+    }
+  ]
+}

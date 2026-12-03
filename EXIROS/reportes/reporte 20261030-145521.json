@@ -1,0 +1,133 @@
+{
+  "fecha_ejecucion": "10/30/2026 02:55:21 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261030-145521.xlsx",
+  "hojas_creadas": [
+    "5414270"
+  ],
+  "words_generados": [
+    "5414005.docx",
+    "5414004.docx",
+    "5414269.docx",
+    "5414008.docx",
+    "5414010.docx",
+    "5414270.docx"
+  ],
+  "imagenes": 6,
+  "total_agregados": 1,
+  "total_omitidos": 11,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5414270",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5414270,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "ACOPLAMIENTOS GENERALES",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "03/15/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "COPLE OMEGA E-5 P/HORNO Z5",
+        "P": "71692641 - ACOPLAMIENTO FLEXIBLE; TIPO: FLEXIBLE CON BANDA ELASTICA; TORQUE NOMINAL MAXIMO: 925 LB\"; LONGITUD: 5.31 IN; DIAMETRO EXTERIOR MAXIMO: 5.38 IN DIBUJO DE REFERENCIA: N/A; VELOCIDAD MAXIMA: 7500 RPM; CORAZA CORTA PA RA HORNO PHF; FABRICANTE 1: REXNORD; N-PARTE 1: OMEGA E5",
+        "MATERIAL": 71692641,
+        "BRAND": "REXNORD",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414005,
+      "item": 1,
+      "descripcion": "KSU-4182032740 SELLO",
+      "motivo": "Ya existe la hoja '5414005'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414005,
+      "item": 2,
+      "descripcion": "KSU-6001853120 FILTRO DE AIRE",
+      "motivo": "Ya existe la hoja '5414005'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414004,
+      "item": 1,
+      "descripcion": "CONDULETA COND. T.PESADO T-3/4\" HIERRO",
+      "motivo": "Ya existe la hoja '5414004'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414004,
+      "item": 2,
+      "descripcion": "UNION 1/2\" CONDUIT MET",
+      "motivo": "Ya existe la hoja '5414004'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5414269,
+      "item": 1,
+      "descripcion": "RODAMIENTO 6209 2RS",
+      "motivo": "Ya existe la hoja '5414269'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5414008,
+      "item": 1,
+      "descripcion": "BORNE EN BRONCE PARA BATERIA",
+      "motivo": "Ya existe la hoja '5414008'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5414010,
+      "item": 1,
+      "descripcion": "JUNTA RECAMBIO INOXIHP L170054",
+      "motivo": "Ya existe la hoja '5414010'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5414010,
+      "item": 2,
+      "descripcion": "JUNTA DE BRIDA PIÑON INOXIHP L170013",
+      "motivo": "Ya existe la hoja '5414010'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5414010,
+      "item": 3,
+      "descripcion": "JUNTA TAPA SUPERIOR INOXIHP L170015",
+      "motivo": "Ya existe la hoja '5414010'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5414010,
+      "item": 4,
+      "descripcion": "BOMBA TUTHILL 5C2EN-C-7",
+      "motivo": "Ya existe la hoja '5414010'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5414010,
+      "item": 5,
+      "descripcion": "JUNTA CUBIERTA TRASERA INOXIHP L170063",
+      "motivo": "Ya existe la hoja '5414010'"
+    }
+  ]
+}

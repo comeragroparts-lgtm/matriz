@@ -1,0 +1,39 @@
+{
+  "fecha_ejecucion": "11/18/2026 09:44:54 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "sin cambios",
+  "respaldo": null,
+  "hojas_creadas": [],
+  "words_generados": [
+    "5421631.docx"
+  ],
+  "words_procesados": [
+    "5421631.docx"
+  ],
+  "words_eliminados": [
+    "5421709.docx"
+  ],
+  "imagenes": 1,
+  "total_agregados": 0,
+  "total_omitidos": 2,
+  "agregados": [],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5421631,
+      "item": 1,
+      "descripcion": "RELE 6A 24VDC SCHRACK V23092-A1024-A301",
+      "motivo": "Ya existe la hoja '5421631'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5421631,
+      "item": 2,
+      "descripcion": "RELAU SCHRACK RT424024 2NO 2NC",
+      "motivo": "Ya existe la hoja '5421631'"
+    }
+  ]
+}

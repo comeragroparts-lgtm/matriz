@@ -1,0 +1,77 @@
+{
+  "fecha_ejecucion": "11/20/2026 01:04:52 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261120-130452.xlsx",
+  "hojas_creadas": [
+    "5424379"
+  ],
+  "words_generados": [
+    "5424372.docx",
+    "5424267.docx",
+    "5424379.docx"
+  ],
+  "words_procesados": [
+    "5424372.docx",
+    "5424267.docx",
+    "5424379.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 3,
+  "total_agregados": 1,
+  "total_omitidos": 3,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5424379",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424379,
+        "Cliente": "Ferrasa",
+        "Planta": "Barranquilla",
+        "Nombre petición": "ENCODERS (GENERADORES DE PULSO)",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "03/01/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "TRANSMISOR DE IMPULSOS 350PP",
+        "P": "ENCODER (TRANSDUCTOR DIGITAL POSICION ANGULAR); PULSOS/REVOLUCIONES: 350 SEÑAL DE SALIDA: HTL; TENSION ELECTRICA: 9 - 30 VDC; DIAMETRO EJE: 10 MM PARCIALMENTE PLANO; FLANCHE TIPO: SYNCHRO FLANGE (TIPO 63); TIPO DE CON EXION: CONECTOR PT 8 PINES; DIRECCION DE LA CONEXION: RADIAL; SALIDAS PR OTEGIDAS POR CORTO CIRCUITO; IP67 EN HOUSING - IP64 EN ENTRADA DE EJE; FABRICANTE 1: LEINE & LINDE; N-PARTE 1: 517706-05; MODELO 1: RSI 503",
+        "BRAND": "LEINE & LINDE",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424372,
+      "item": 1,
+      "descripcion": "REFLECTOR LED 100W SILVANIA JETA 100W DL",
+      "motivo": "Ya existe la hoja '5424372'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424267,
+      "item": 1,
+      "descripcion": "ALCOHOL ANTISEPTICO 70% BIDON 20 LTS",
+      "motivo": "Ya existe la hoja '5424267'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424267,
+      "item": 2,
+      "descripcion": "TUBO CENTRIFUGADO CAPACIDAD 100 ML.",
+      "motivo": "Ya existe la hoja '5424267'"
+    }
+  ]
+}

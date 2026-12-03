@@ -1,0 +1,18 @@
+{
+  "version": "1.0.0",
+  "fecha": "2024-12-01",
+  "modulo": "Interfaz Matriz",
+  "cambios": [
+    "Sistema de actualización centralizado",
+    "Integración de todos los módulos (EXIROS, SUPLOS, SIDOC, RIOPAILA, MANUELITA)",
+    "Botón de actualización automática",
+    "Mejoras de rendimiento y optimización de carga"
+  ],
+  "dependencias": {
+    "exiros": "1.0.0",
+    "suplos": "1.0.0",
+    "sidoc": "1.0.0",
+    "riopaila": "1.0.0",
+    "manuelita": "1.0.0"
+  }
+}

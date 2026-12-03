@@ -1,0 +1,11 @@
+6. Actualizar, generar Excel y asignar el CRM
+
+En este paso final se consolida el archivo de control y se notifica al área comercial:
+
+Actualizar el Excel: Con la información ya cargada en el Generador de descargas Exiros, haz clic en el botón Actualizar Excel.
+
+Abrir el Excel: Una vez que el estado de la tabla cambie a "Ya está en Excel", haz clic en el botón Abrir Excel en la parte superior derecha.
+
+Revisar el Excel generado: Se abrirá la hoja de cálculo con los datos de la solicitud ya tabulados (fechas, número de licitación, cliente, planta, comprador, etc.) para su verificación.
+
+Asignar el CRM por correo: Redacta un correo dirigido al área comercial correspondiente para solicitar la asignación del CRM. En el mensaje debes incluir los datos principales de la solicitud (número, nombre, comprador, fecha de cierre), adjuntar el archivo Word generado y pegar la tabla del Excel en el cuerpo del correo.

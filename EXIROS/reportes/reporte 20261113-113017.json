@@ -1,0 +1,199 @@
+{
+  "fecha_ejecucion": "11/13/2026 11:30:17 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261113-113017.xlsx",
+  "hojas_creadas": [
+    "5420677"
+  ],
+  "words_generados": [
+    "5420901.docx",
+    "5420851.docx",
+    "5420827.docx",
+    "5420655.docx",
+    "5420679.docx",
+    "5420677.docx"
+  ],
+  "words_procesados": [
+    "5420901.docx",
+    "5420851.docx",
+    "5420827.docx",
+    "5420655.docx",
+    "5420679.docx",
+    "5420677.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 12,
+  "total_agregados": 5,
+  "total_omitidos": 6,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5420677",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/13/2026",
+        "Fecha solicitud": "11/13/2026",
+        "No. de Licitacion": 5420677,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/19/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/30/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TORNILLO ROSCA CORRIDA 2 1/4 #10",
+        "P": "TORNILLO BULON; TIPO: CABEZA FRESADA PHILLIPS; DIAMETRO NOMINAL ROSCA: 4 .7 MM; TIPO DE ROSCA: CORRIDA; LONGITUD: 57,15 MM; LONGITUD DE ROSCA: 3 MM; NORMA DEL TORNILLO: ISO 898-1; MATERIAL: ACERO ENDURECIDO AL CARBONO C-1022; TIPOS DE PROPIEDADES MECANICAS: 4.8; TORNILLO DRYWAL ROSCA CORRIDA 2 1/4\" #10",
+        "QUANTITY": 3000,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5420677",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/13/2026",
+        "Fecha solicitud": "11/13/2026",
+        "No. de Licitacion": 5420677,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/19/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/17/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "PRISIONERO S/C.T/ALLEN DIN913A-10K-MA12X",
+        "P": "TORNILLO BULON; TYPE: SIN CABEZA CON HEXAGONO INTERIOR; THREAD NOMINAL D IAMETER: 12 MM; THREAD TYPE: M12X1,75; LENGTH: 30 MM; THREAD LENGTH: 30 MM; SCREW NORM: DIN 913; MATERIAL: ACERO; MECHANICS PROPERTIES TYPE: 10. 9",
+        "QUANTITY": 120,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5420677",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "11/13/2026",
+        "Fecha solicitud": "11/13/2026",
+        "No. de Licitacion": 5420677,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/19/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/30/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TUERCA EXAGONAL M30X2 DIN 934-12",
+        "P": "TUERCA; TIPO: HEXAGONAL; DIAMETRO NOMINAL ROSCA: 30 MM; TIPO DE ROSCA: M 30X2; NORMA DE LA TUERCA: DIN 934; MATERIAL: ACERO; TIPOS DE PROPIEDADES MECANICAS: 12.9",
+        "QUANTITY": 16,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5420677",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "11/13/2026",
+        "Fecha solicitud": "11/13/2026",
+        "No. de Licitacion": 5420677,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/19/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/30/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "ARANDELA DE PRESIÓN M30",
+        "P": "ARANDELA; TIPO: ARANDELA; DIAMETRO INTERNO: 31 MM; DIAMETRO EXTERIOR: 48 MM; GROSOR: 6 MM; DIMENSIONES SEGUN NORMA: 30 MM; NORMA DE MATERIAL: 20 0HV DIN 127; DIÁM 30MM; CLASE: 200HV",
+        "QUANTITY": 16,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "hoja": "5420677",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "11/13/2026",
+        "Fecha solicitud": "11/13/2026",
+        "No. de Licitacion": 5420677,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/19/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/15/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TORNILLO M6 X 10 ALPHA METALL DIN 7991",
+        "P": "TORNILLO BULON; THREAD NOMINAL DIAMETER: 6 MM; THREAD LENGTH: 10 MM; SCR EW NORM: DIN 7991; SEGUN PLANO IS-ME4 POSICION 31 DEL FABRICANTE; FABRICANTE 1: ALPHA METALL",
+        "BRAND": "ALPHA METALL",
+        "QUANTITY": 260,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5420901,
+      "item": 1,
+      "descripcion": "TARJETA DE LIBRANZA",
+      "motivo": "Ya existe la hoja '5420901'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5420851,
+      "item": 1,
+      "descripcion": "CABLE CON CONECTOR IFM EFECTOR EVC 189",
+      "motivo": "Ya existe la hoja '5420851'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5420851,
+      "item": 2,
+      "descripcion": "CONECTOR IFM EVC935",
+      "motivo": "Ya existe la hoja '5420851'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5420827,
+      "item": 1,
+      "descripcion": "VENTILADOR NIDEC BETA V M34313-16",
+      "motivo": "Ya existe la hoja '5420827'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5420655,
+      "item": 1,
+      "descripcion": "BROCHA CERDA VULCANIZADA 4\"",
+      "motivo": "Ya existe la hoja '5420655'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5420679,
+      "item": 1,
+      "descripcion": "TEE GALVANIZADA DE 1/4\"",
+      "motivo": "Ya existe la hoja '5420679'"
+    }
+  ]
+}

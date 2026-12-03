@@ -1,0 +1,75 @@
+{
+  "fecha_ejecucion": "10/15/2026 09:04:08 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261015-090408.xlsx",
+  "hojas_creadas": [
+    "5405585"
+  ],
+  "words_generados": [],
+  "imagenes": 0,
+  "total_agregados": 1,
+  "total_omitidos": 4,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5405585",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/15/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405585,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ACCESORIOS P/CABLES",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/17/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "CANDADO ROJO PANDUIT 1.5\" GPSL-8MK",
+        "P": "40054933 - ACCESORIO DE MONTAJE PARA EQUIPO ELÉCTRICO; DIMENSIONES: DIAMETRO GRILLE TES: 0.26 PULG, ANCHO CUERPO DEL CANDADO: 40.0 MM, ALTURA CUERPO DEL CAN DADO: 45.0 MM, ANCHO GRILLETES: 0.75 PULG, ALTURA GRILLETES: 1.50 PULG COMPONENTE: CANDADO PANDUIT 1.5 \"; CANDADO PARA LLAVE MAESTRA NUMERO 222 321; MATERIAL CUERPO: ALUMINIO RECUBIERTO DE VINILO; COLOR: ROJO; FABRICANTE 1: PANDUIT; N-PARTE 1: GPSL-8MK",
+        "MATERIAL": 40054933,
+        "BRAND": "PANDUIT",
+        "QUANTITY": 6,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405590,
+      "item": 1,
+      "descripcion": "MULTIMETRO FLUKE 117",
+      "motivo": "Ya existe la hoja '5405590'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405590,
+      "item": 2,
+      "descripcion": "MULTIMETRO FLUKE 117",
+      "motivo": "Ya existe la hoja '5405590'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405590,
+      "item": 3,
+      "descripcion": "MULTIMETRO FLUKE 117",
+      "motivo": "Ya existe la hoja '5405590'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5405586,
+      "item": 1,
+      "descripcion": "CALIBRE DIGITAL",
+      "motivo": "Ya existe la hoja '5405586'"
+    }
+  ]
+}

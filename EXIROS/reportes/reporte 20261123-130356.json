@@ -1,0 +1,69 @@
+{
+  "fecha_ejecucion": "11/23/2026 01:03:56 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261123-130356.xlsx",
+  "hojas_creadas": [
+    "5425086"
+  ],
+  "words_generados": [
+    "5424893.docx",
+    "5424895.docx",
+    "5425086.docx"
+  ],
+  "words_procesados": [
+    "5424893.docx",
+    "5424895.docx",
+    "5425086.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 3,
+  "total_agregados": 1,
+  "total_omitidos": 2,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5425086",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/23/2026",
+        "Fecha solicitud": "11/23/2026",
+        "No. de Licitacion": 5425086,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "CERRADURAS DE USO GENERAL",
+        "Fecha de cierre": "11/27/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/03/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "KIT ELECTROIMAN 600LB YALE 0010960",
+        "P": "REPUESTO PARA CIERRAPUERTA; COMPONENTE: SOPORTE + BOTON + TECLADO + TRAN SFORMADOR; TIPO: KIT ELECTROIMAN; kit electroiman de 350-600 libras; FABRICANTE 1: YALE; N-PARTE 1: 0010960",
+        "BRAND": "YALE",
+        "QUANTITY": 3,
+        "Unit of measure": "JUE - Kit"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424893,
+      "item": 1,
+      "descripcion": "CARRO TOMACORRIENTE TO-4X35 A",
+      "motivo": "Ya existe la hoja '5424893'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424895,
+      "item": 1,
+      "descripcion": "BLEEDER RESISTOR ABB 3HAC032586-001",
+      "motivo": "Ya existe la hoja '5424895'"
+    }
+  ]
+}

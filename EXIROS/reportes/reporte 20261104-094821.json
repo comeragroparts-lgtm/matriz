@@ -1,0 +1,125 @@
+{
+  "fecha_ejecucion": "11/04/2026 09:48:21 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261104-094821.xlsx",
+  "hojas_creadas": [
+    "5416065"
+  ],
+  "words_generados": [
+    "5416233.docx",
+    "5416304.docx",
+    "5416304.docx",
+    "5416352.docx",
+    "5416065.docx"
+  ],
+  "imagenes": 5,
+  "total_agregados": 1,
+  "total_omitidos": 10,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5416065",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/04/2026",
+        "Fecha solicitud": "11/04/2026",
+        "No. de Licitacion": 5416065,
+        "Cliente": "Ferrasa",
+        "Planta": "Itag�i",
+        "Nombre petición": "ACOPLAMIENTOS GENERALES",
+        "Fecha de cierre": "11/10/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "03/22/2027",
+        "Comprador": "Marianita GIRALDO",
+        "REFERENCE": "MODEL EK2",
+        "DESCRIPTION SHORT": "ACOPLE SERVOMAX DE ELASTOMERO TIPO EK",
+        "P": "71698306 - Acoplamiento flexible; TIPO: ACOPLE DE PRECISION; DIAMETRO INTER.-CUBO 1: 19 MM; DIAMETRO INTER.-CUBO 2: 24 MM; VELOCIDAD MAXIMA: 11 000 rpm; LARGO: 78 mm; DIAMETRO EXTERIOR MAXIMO: 56 mm; DIBUJO DE REFERENCIA: N/A; TORQUE NOMINAL MAXIMO: 75 Nm; Marca 1: R+W; N-par te 1: EK2/60/B/19/24; Modelo 1: MODEL EK2",
+        "MATERIAL": 71698306,
+        "QUANTITY": 3,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5416233,
+      "item": 1,
+      "descripcion": "FILTRO AIRE TEREX 5501661140",
+      "motivo": "Ya existe la hoja '5416233'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5416304,
+      "item": 1,
+      "descripcion": "MANGA SHOWA PB4",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5416304,
+      "item": 2,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5416304,
+      "item": 3,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5416304,
+      "item": 4,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5416304,
+      "item": 1,
+      "descripcion": "MANGA SHOWA PB4",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5416304,
+      "item": 2,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5416304,
+      "item": 3,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5416304,
+      "item": 4,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5416352,
+      "item": 1,
+      "descripcion": "NIPLE MACHO TUBO A TUBO 2083 8-4S",
+      "motivo": "Ya existe la hoja '5416352'"
+    }
+  ]
+}

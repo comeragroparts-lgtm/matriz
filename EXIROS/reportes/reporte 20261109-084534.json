@@ -1,0 +1,88 @@
+{
+  "fecha_ejecucion": "11/09/2026 08:45:34 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "error: el Excel estaba abierto, no se guardó nada",
+  "respaldo": null,
+  "hojas_creadas": [
+    "5418731"
+  ],
+  "words_generados": [
+    "5418636.docx",
+    "5418731.docx"
+  ],
+  "imagenes": 2,
+  "total_agregados": 2,
+  "total_omitidos": 2,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5418731",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418731,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "DETECTORES, SENSORES Y ACCESORIOS",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/23/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "SCHNEIDER ELECTRIC XS118B3PAM12",
+        "P": "40080619 - DETECTOR INDUCTIVO; ALCANCE MINIMO: 8 MM; ALCANCE MAXIMO: 50 MM; TIPO DE ROSCA: CILINDRICO; NUMERO DE HILOS: 4 PIN; TENSION ELECTRICA: 12 VDC; T IPO DE CONTACTOS: 1NA; TIPO DE CONEXION: CONECTOR MACHO M12, 4 PINES; MA TERIAL CUERPO: METALICO; CORRIENTE ELECTRICA: <10 MA; CABEZA ORIENTABLE: NO; DIMENSIONES: 50 MM; FABRICANTE 1: SCHNEIDER ELECTRIC; N-PARTE 1: XS118B3PAM12",
+        "MATERIAL": 40080619,
+        "BRAND": "SCHNEIDER ELECTRIC",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5418731",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418731,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "DETECTORES, SENSORES Y ACCESORIOS",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/23/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "PLACA DE MONTAGEM;DE LLAVE;EUCHNER 12623",
+        "P": "40081341 - REPUESTO PARA SENSOR Y DETECTOR; COMPONENTE: PLACA DE MONTAGEM; TIPO DE DETECTOR: DE LLAVE; FABRICANTE 1: EUCHNER; N-PARTE 1: 126231",
+        "MATERIAL": 40081341,
+        "BRAND": "EUCHNER",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5418636,
+      "item": 1,
+      "descripcion": "VENTILADOR AXIAL MONOFASIC NMB 15038PB",
+      "motivo": "Ya existe la hoja '5418636'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5418636,
+      "item": 2,
+      "descripcion": "VENTILADOR AXIAL MONOFASIC NMB 15038PB",
+      "motivo": "Ya existe la hoja '5418636'"
+    }
+  ]
+}

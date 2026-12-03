@@ -1,0 +1,166 @@
+{
+  "fecha_ejecucion": "10/13/2026 10:33:15 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261013-103315.xlsx",
+  "hojas_creadas": [
+    "5404115"
+  ],
+  "words_generados": [
+    "5404115.docx"
+  ],
+  "total_agregados": 3,
+  "total_omitidos": 10,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5404115",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404115,
+        "Cliente": "Tx Colombia/Puerto Tejada",
+        "Nombre petición": "MATERIALES ABRASIVOS",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/26/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "DISCO CORTE 115X1MM HILTI 2126589",
+        "P": "72143451 - RUEDA Y DISCO ABRASIVO; TIPO: DISCO DE CORTE PLANO; DIAMETRO: 115 MM; GR OSOR: 1 MM; BARRENO: 22.23 MM; ABRASIVO: OXIDO DE ALUMINIO; GRANO: FINO VELOCIDAD MAXIMA: 13300 RPM; FORMA41; DISCO: RENDIMIENTO ESPECIAL - MATE RIAL BASE: ACERO, ACERO INOXIDABLE.; FABRICANTE 1: HILTI; N-PARTE 1: 2126589",
+        "MATERIAL": 72143451,
+        "BRAND": "HILTI",
+        "QUANTITY": 50,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5404115",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404115,
+        "Cliente": "Ferrasa",
+        "Planta": "Bogota",
+        "Nombre petición": "MATERIALES ABRASIVOS",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/23/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "DISCO DE CORTE PULIDORA 7\"",
+        "P": "72119302 - Rueda y disco abrasivo; TIPO: DISCO DE CORTE; DIAMETRO: 7 \"; BARRENO: 3/4 \"; ABRASIVO: OXIDO DE ALUMINIO; AGLUTINANTE: RESINA; VELOC IDAD MAXIMA: 4000 rpm",
+        "MATERIAL": 72119302,
+        "QUANTITY": 7,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5404115",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404115,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "MATERIALES ABRASIVOS",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/02/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "LIJA AGUA 150",
+        "P": "72117894 - Hoja abrasiva; GRANO: 150; ANCHO: 9 \"; LONGITUD: 11 \"; DORSO: PAPEL IMPERMEABLE; MINERAL: CARBURO DE SILICIO NEGRO; ADHESIVO: RESINA SOBRE RESINA; LIJA DE AGUA",
+        "MATERIAL": 72117894,
+        "QUANTITY": 11,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 1,
+      "descripcion": "METRIC TAP/DIE SET, RAW STEEL, 41 PIECES",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 2,
+      "descripcion": "BIT ALLEN 6 MM SLOKY 0-TPK-B03-H060-50-X",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 3,
+      "descripcion": "DESTORNILLADOR PALA 3/8\"X10\"",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 4,
+      "descripcion": "JUEGO COPAS 4MM-13MM 18 PZS STANLEY",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 5,
+      "descripcion": "JUEGO LLAVES MIXTAS MM",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5404241,
+      "item": 1,
+      "descripcion": "GASKET V/V ADMI AIRE DENAIR 1507005088",
+      "motivo": "Ya existe la hoja '5404241'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5404241,
+      "item": 2,
+      "descripcion": "GASKET;COMP TORNI;DENAIR 1507005116",
+      "motivo": "Ya existe la hoja '5404241'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5404284,
+      "item": 1,
+      "descripcion": "REFRIGERANTE GULF",
+      "motivo": "Ya existe la hoja '5404284'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5404126,
+      "item": 1,
+      "descripcion": "MOTOBOMBA NIPPON OIL PUMPS TOP-2MY750",
+      "motivo": "Ya existe la hoja '5404126'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5404126,
+      "item": 2,
+      "descripcion": "O-RING PRP158 Ø120.32X2.62 EOV 8-200",
+      "motivo": "Ya existe la hoja '5404126'"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "fecha_ejecucion": "11/06/2026 02:23:27 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261106-142327.xlsx",
+  "hojas_creadas": [
+    "5417657"
+  ],
+  "words_generados": [
+    "5417830.docx",
+    "5417828.docx",
+    "5417536.docx",
+    "5417535.docx",
+    "5417657.docx"
+  ],
+  "imagenes": 5,
+  "total_agregados": 1,
+  "total_omitidos": 4,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5417657",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/06/2026",
+        "Fecha solicitud": "11/06/2026",
+        "No. de Licitacion": 5417657,
+        "Cliente": "Siderca",
+        "Planta": "Campana",
+        "Nombre petición": "BOMBAS",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "10:00 AM",
+        "FECHA DE COMPROMISO": "02/23/2027",
+        "Comprador": "Marcos Agustin MORENO",
+        "DESCRIPTION SHORT": "COJINETE BIELA BBA TRIPLEX 90",
+        "P": "36036510 - REPUESTO PARA BOMBA; COMPONENTE: COJINETE DE BIELA; PARA BOMBA TRIPLEX 1 000 L/MIN 90 ATM; NUMERO DE PLANO: 664311530 POSICION 1531",
+        "MATERIAL": 36036510,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5417830,
+      "item": 1,
+      "descripcion": "CUERDA O'RING Ø 2,62 MM2",
+      "motivo": "Ya existe la hoja '5417830'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5417828,
+      "item": 1,
+      "descripcion": "PERMISO TRABAJO EN ALTURAS FYASEG00004",
+      "motivo": "Ya existe la hoja '5417828'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5417536,
+      "item": 1,
+      "descripcion": "BATERIA DE 12V. 9AH",
+      "motivo": "Ya existe la hoja '5417536'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5417535,
+      "item": 1,
+      "descripcion": "CINTA PANDUIT T038X000VPC-BK",
+      "motivo": "Ya existe la hoja '5417535'"
+    }
+  ]
+}

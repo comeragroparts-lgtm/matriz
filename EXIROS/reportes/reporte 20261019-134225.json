@@ -1,0 +1,71 @@
+{
+  "fecha_ejecucion": "10/19/2026 01:42:25 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261019-134225.xlsx",
+  "hojas_creadas": [
+    "5407490"
+  ],
+  "words_generados": [
+    "5407751.docx",
+    "5407488.docx",
+    "5407490.docx"
+  ],
+  "imagenes": 3,
+  "total_agregados": 1,
+  "total_omitidos": 3,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5407490",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/19/2026",
+        "Fecha solicitud": "10/19/2026",
+        "No. de Licitacion": 5407490,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "VALVULAS",
+        "Fecha de cierre": "10/23/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "VALV. DE ALIVIO SOBRE PRESION DE 1/2'",
+        "P": "71680211 - VALVULA DE SEGURIDAD; DIAMETRO DE ENTRADA: 1/2 IN; PRESION MAXIMA DE TRA BAJO: 125 PSI; TIPO DE CONEXION DE ENTRADA: MACHO ROSCADO DE 1/2\" NPT; T IPO DE CONEXION DE SALIDA: HEMBRA ROSCADA DE 3/4\" NPT; CON PALANCA DE AC CIONAMIENTO MANUAL DE TESTEO; MATERIALES: CUERPO, REGULADOR Y TAPON FUND IDOS EN BRONCE ASTM B30-4A, RESORTE ACERO INOXIDABLE AISI SS 302, TORNIL LO DE FIJACION LATON MS-58; FABRICANTE 1: HELBERT; N-PARTE 1: HNVR 012",
+        "MATERIAL": 71680211,
+        "BRAND": "HELBERT",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5407751,
+      "item": 1,
+      "descripcion": "MEDIDOR PH DIGITAL HANNA HI-98100",
+      "motivo": "Ya existe la hoja '5407751'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5407751,
+      "item": 2,
+      "descripcion": "MEDIDOR PH DIGITAL HANNA HI-98100",
+      "motivo": "Ya existe la hoja '5407751'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5407488,
+      "item": 1,
+      "descripcion": "LAMINA ACERO INOX 304 1.22X2.44X1/8",
+      "motivo": "Ya existe la hoja '5407488'"
+    }
+  ]
+}

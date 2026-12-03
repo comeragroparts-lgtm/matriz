@@ -1,0 +1,263 @@
+{
+  "fecha_ejecucion": "10/26/2026 10:25:07 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7",
+    "Texto pegado 8",
+    "Texto pegado 9",
+    "Texto pegado 10",
+    "Texto pegado 11",
+    "Texto pegado 12",
+    "Texto pegado 13",
+    "Texto pegado 14",
+    "Texto pegado 15"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261026-102507.xlsx",
+  "hojas_creadas": [
+    "5411249"
+  ],
+  "words_generados": [
+    "5411249.docx"
+  ],
+  "imagenes": 0,
+  "total_agregados": 1,
+  "total_omitidos": 29,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 15",
+      "hoja": "5411249",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/26/2026",
+        "Fecha solicitud": "10/26/2026",
+        "No. de Licitacion": 5411249,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "CHAPAS Y PLACAS",
+        "Fecha de cierre": "10/30/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/22/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "LAMINA ALFAJOR AC 1.00 X 3.00 X 3/16\"",
+        "P": "58002397 - CHAPA ANTIDESLIZANTE; MATERIAL: ACERO AL CARBONO; TIPO: ALFAJOR; GROSOR: 3/16 IN; ANCHO: 1.0 M; LONGITUD: 3.0 M; LAMINA ALFAJOR AC 1.00 X 3.00 X 3/16\"",
+        "MATERIAL": 58002397,
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5411250,
+      "item": 1,
+      "descripcion": "BOMBA INMERSIÓN TC 63/560-Z + 002",
+      "motivo": "Ya existe la hoja '5411250'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5411250,
+      "item": 2,
+      "descripcion": "TAPON 1\" GAS (TO DRAW)",
+      "motivo": "Ya existe la hoja '5411250'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5411248,
+      "item": 1,
+      "descripcion": "INDICADOR TUERCA 40MM CHECKPOINT CPY40",
+      "motivo": "Ya existe la hoja '5411248'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5411438,
+      "item": 1,
+      "descripcion": "REJILLA P/COPLE FALK TIPO T10-1070T,",
+      "motivo": "Ya existe la hoja '5411438'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5411438,
+      "item": 2,
+      "descripcion": "REJILLA P/COPLE FALK TIPO T10-1070T,",
+      "motivo": "Ya existe la hoja '5411438'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5411176,
+      "item": 1,
+      "descripcion": "MONITOR CORRIENTE METALTEX DCI2AD-W",
+      "motivo": "Ya existe la hoja '5411176'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5411246,
+      "item": 1,
+      "descripcion": "PLACA AISL GPO3 1150X75X75X6 ANGULAR",
+      "motivo": "Ya existe la hoja '5411246'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5411246,
+      "item": 2,
+      "descripcion": "CINTA AISLANTE 3M COLOR VERDE",
+      "motivo": "Ya existe la hoja '5411246'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5411246,
+      "item": 3,
+      "descripcion": "CINTA AISLANTE 3M COLOR AMARILLO",
+      "motivo": "Ya existe la hoja '5411246'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5411177,
+      "item": 1,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5411177'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5411431,
+      "item": 1,
+      "descripcion": "SALCHICHA ABSORBENTE GF100",
+      "motivo": "Ya existe la hoja '5411431'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5411434,
+      "item": 1,
+      "descripcion": "RUEDA FIJA 4 \" TOOLCRAFT TC5045",
+      "motivo": "Ya existe la hoja '5411434'"
+    },
+    {
+      "archivo_word": "Texto pegado 9",
+      "licitacion": 5411436,
+      "item": 1,
+      "descripcion": "RESORTE REF.13 PTE 4-230-033-000-4",
+      "motivo": "Ya existe la hoja '5411436'"
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "licitacion": 5411251,
+      "item": 1,
+      "descripcion": "ANILLO DE RETENCION ROTOR CLIP DSH-100",
+      "motivo": "Ya existe la hoja '5411251'"
+    },
+    {
+      "archivo_word": "Texto pegado 11",
+      "licitacion": 5411415,
+      "item": 1,
+      "descripcion": "INSERTO HELICOIDAL DE BLOQUEO M12X1.75",
+      "motivo": "Ya existe la hoja '5411415'"
+    },
+    {
+      "archivo_word": "Texto pegado 11",
+      "licitacion": 5411415,
+      "item": 2,
+      "descripcion": "ARANDELA PRESION AC 3/16\"",
+      "motivo": "Ya existe la hoja '5411415'"
+    },
+    {
+      "archivo_word": "Texto pegado 11",
+      "licitacion": 5411415,
+      "item": 3,
+      "descripcion": "INSERTO HELICOIDAL DE BLOQUEO M12X1.75",
+      "motivo": "Ya existe la hoja '5411415'"
+    },
+    {
+      "archivo_word": "Texto pegado 11",
+      "licitacion": 5411415,
+      "item": 4,
+      "descripcion": "PRISIONERO M12X40X1.75 14.9 DIN 916",
+      "motivo": "Ya existe la hoja '5411415'"
+    },
+    {
+      "archivo_word": "Texto pegado 11",
+      "licitacion": 5411415,
+      "item": 5,
+      "descripcion": "TORNIL HEXAG 3/8\"X2-1/2\" GALV",
+      "motivo": "Ya existe la hoja '5411415'"
+    },
+    {
+      "archivo_word": "Texto pegado 11",
+      "licitacion": 5411415,
+      "item": 6,
+      "descripcion": "TOR HEX PUNTA REBAJADA M24X3X110 8.8",
+      "motivo": "Ya existe la hoja '5411415'"
+    },
+    {
+      "archivo_word": "Texto pegado 12",
+      "licitacion": 5411487,
+      "item": 1,
+      "descripcion": "LIJA AGUA 320",
+      "motivo": "Ya existe la hoja '5411487'"
+    },
+    {
+      "archivo_word": "Texto pegado 13",
+      "licitacion": 5411430,
+      "item": 1,
+      "descripcion": "ESMALTE VERDE RAL 6017",
+      "motivo": "Ya existe la hoja '5411430'"
+    },
+    {
+      "archivo_word": "Texto pegado 13",
+      "licitacion": 5411430,
+      "item": 2,
+      "descripcion": "PINTURA BLANCO TRAFICO LIVIANO",
+      "motivo": "Ya existe la hoja '5411430'"
+    },
+    {
+      "archivo_word": "Texto pegado 13",
+      "licitacion": 5411430,
+      "item": 3,
+      "descripcion": "PINTURA CAFE RAL 8008 ENV. 1 GLN",
+      "motivo": "Ya existe la hoja '5411430'"
+    },
+    {
+      "archivo_word": "Texto pegado 13",
+      "licitacion": 5411430,
+      "item": 4,
+      "descripcion": "PINTURA VINILO TIPO II ROJA",
+      "motivo": "Ya existe la hoja '5411430'"
+    },
+    {
+      "archivo_word": "Texto pegado 13",
+      "licitacion": 5411430,
+      "item": 5,
+      "descripcion": "PINTURA VINILO TIPO II AZUL",
+      "motivo": "Ya existe la hoja '5411430'"
+    },
+    {
+      "archivo_word": "Texto pegado 14",
+      "licitacion": 5411433,
+      "item": 1,
+      "descripcion": "REDUCCION BUJE CONDUIT 1 A 3/4\"",
+      "motivo": "Ya existe la hoja '5411433'"
+    },
+    {
+      "archivo_word": "Texto pegado 14",
+      "licitacion": 5411433,
+      "item": 2,
+      "descripcion": "REDUCCION BUJE CONDUIT 1 A 3/4\"",
+      "motivo": "Ya existe la hoja '5411433'"
+    },
+    {
+      "archivo_word": "Texto pegado 14",
+      "licitacion": 5411433,
+      "item": 3,
+      "descripcion": "REDUCCION BUJE CONDUIT 3/4 X 1/2",
+      "motivo": "Ya existe la hoja '5411433'"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "fecha_ejecucion": "11/23/2026 11:27:54 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261123-112754.xlsx",
+  "hojas_creadas": [
+    "5424898"
+  ],
+  "words_generados": [],
+  "words_procesados": [
+    "5424896.docx",
+    "5424998.docx",
+    "5425087.docx",
+    "5425088.docx",
+    "5424898.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 0,
+  "total_agregados": 1,
+  "total_omitidos": 7,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5424898",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/23/2026",
+        "Fecha solicitud": "11/23/2026",
+        "No. de Licitacion": 5424898,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ELEMENTOS DE MANDO, SEÃ‘ALIZACION Y ACCESORIOS",
+        "Fecha de cierre": "11/27/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/03/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "INTERRUPTO CEM-I2-AR-U-C40-SH-124937",
+        "P": "INTERRUPTOR SELECTOR; Fusible externo (tensión de funcionamiento UB) 1 A - Corriente nominal de cortocircuito condicional 100 A - Tensión nominal de aislamiento Ui 30 V -Tensión nominal soportable a impulsos Uimp 0,5 kV - Tensión de funcionamiento CC 24 V -15 % ... +15 % - Tiempo de discrepancia máx. 10 ms - Tiempo de activación 700 ... 2500 ms - Clase de seguridad III - Tipo de salida: Salidas semiconductoras, conmutación p, a prueba de cortocircuitos; FABRICANTE 1: EUCHNER; N-PARTE 1: SKU# 124937; MODELO 1: CEM-I2-AR-U-C40-SH-124937",
+        "BRAND": "EUCHNER",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424896,
+      "item": 1,
+      "descripcion": "RELOJ COMPARADOR",
+      "motivo": "Ya existe la hoja '5424896'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424896,
+      "item": 2,
+      "descripcion": "RELOJ COMPARADOR",
+      "motivo": "Ya existe la hoja '5424896'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5424998,
+      "item": 1,
+      "descripcion": "BANDA TRANSP 350MMX7M HABASIT M2533-3500",
+      "motivo": "Ya existe la hoja '5424998'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5425087,
+      "item": 1,
+      "descripcion": "SOLENOIDE DIRECT VAL NP60338457 SANY",
+      "motivo": "Ya existe la hoja '5425087'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5425087,
+      "item": 2,
+      "descripcion": "SOLENOID VALVE DIRC,NP 60155035 SANY",
+      "motivo": "Ya existe la hoja '5425087'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5425087,
+      "item": 3,
+      "descripcion": "PRESURE SENSOR, SANY 61005331-CL",
+      "motivo": "Ya existe la hoja '5425087'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5425088,
+      "item": 1,
+      "descripcion": "REFRACTOMETRO RANGO 0.32%",
+      "motivo": "Ya existe la hoja '5425088'"
+    }
+  ]
+}

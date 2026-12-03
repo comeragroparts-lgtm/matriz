@@ -1,0 +1,88 @@
+{
+  "fecha_ejecucion": "11/18/2026 09:50:36 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261118-095036.xlsx",
+  "hojas_creadas": [
+    "5421560"
+  ],
+  "words_generados": [
+    "5421631.docx",
+    "5421560.docx"
+  ],
+  "words_procesados": [
+    "5421631.docx",
+    "5421560.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 2,
+  "total_agregados": 2,
+  "total_omitidos": 2,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5421560",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/18/2026",
+        "Fecha solicitud": "11/16/2026",
+        "No. de Licitacion": 5421560,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/03/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TORNILLO ALLEN M30X140 PASO 2.0",
+        "P": "TORNILLO BULON; TIPO: CABEZA CILINDRICA (ALLEN) CON HEXAGONO INTERIOR; D IAMETRO NOMINAL ROSCA: 30 MM; TIPO DE ROSCA: M30X2; LONGITUD: 140 MM; LO NGITUD DE ROSCA: 72 MM; NORMA DEL TORNILLO: DIN 912 - ISO 4762; MATERIAL : ACERO; TIPOS DE PROPIEDADES MECANICAS: 12.9",
+        "QUANTITY": 16,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5421560",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/18/2026",
+        "Fecha solicitud": "11/16/2026",
+        "No. de Licitacion": 5421560,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "11/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/04/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TUERCA EXAG.AUTOBLOQUEANTE M20 DIN 985 8",
+        "P": "TUERCA; TIPO: HEXAGONAL AUTOBLOCANTE; DIAMETRO NOMINAL ROSCA: 20 MM TIPO DE ROSCA: M20X2.5; NORMA DE LA TUERCA: DIN 985-8 MATERIAL: ACERO DIN 267 HOJA 4 GRADO 8; AUTOSEGURO FORMA BAJA; EJECUCION MEDIA (M). ANILLO DE SEGURO POLIAMIDA. CONDICIONES TECNICAS DE SUMINIST RO: SEGUN NORMA DIN 267. EMBALAJE, SE ENTREGARAN ACONDICIONADAS EN CAJAS DE CARTON, RESISTENTE AL MANIPULEO Y APILADO, CON LAS UNIDADES INDICADA S PARA CADA CODIGO. TODA ALTERNATIVA DE EMBALAJE DEBE SER INDICADA EN LA COTIZACION. IDENTIFICACION, EN UNO DE LOS FRENTES DE LAS CAJAS SE COLOC ARA UNA ETIQUETA O UN SELLO QUE INDIQUE CODIGO Y CARACTERISTICAS DE LAS TUERCAS. CANTIDAD POR CAJA 100",
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5421631,
+      "item": 1,
+      "descripcion": "RELE 6A 24VDC SCHRACK V23092-A1024-A301",
+      "motivo": "Ya existe la hoja '5421631'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5421631,
+      "item": 2,
+      "descripcion": "RELAU SCHRACK RT424024 2NO 2NC",
+      "motivo": "Ya existe la hoja '5421631'"
+    }
+  ]
+}

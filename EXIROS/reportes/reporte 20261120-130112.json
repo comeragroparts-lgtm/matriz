@@ -1,0 +1,83 @@
+{
+  "fecha_ejecucion": "11/20/2026 01:01:12 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261120-130112.xlsx",
+  "hojas_creadas": [
+    "5424267"
+  ],
+  "words_generados": [
+    "5424372.docx",
+    "5424267.docx"
+  ],
+  "words_procesados": [
+    "5424372.docx",
+    "5424267.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 2,
+  "total_agregados": 2,
+  "total_omitidos": 1,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5424267",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424267,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES Y ACCESORIOSP/LABORATORIO",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/10/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "ALCOHOL ANTISEPTICO 70% BIDON 20 LTS",
+        "P": "MATERIAL O ACCESORIO PARA LABORATORIO; COMPONENTE: ALCOHOL ANTISEPTICO A L 70%; APLICACIÓN: ASEPSIA DE SUPERFICIES Y CUERPO; PRESENTACION: BIDON 20 LTS (5 GLS)",
+        "QUANTITY": 5,
+        "Unit of measure": "KAN - Canister"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5424267",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/20/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424267,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES Y ACCESORIOSP/LABORATORIO",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "03/07/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "TUBO CENTRIFUGADO CAPACIDAD 100 ML.",
+        "P": "MATERIAL O ACCESORIO PARA LABORATORIO; COMPONENTE: TUBO CENTRIFUGADO; CA PACIDAD,100 ML CADA BULBO DEBE VENIR CON CERTIFICACION INDICANDO QUE LA ESCALA DEL BULBO ESTA CONTROLADA; FABRICANTE 1: PYREX; N-PARTE 1: 8220-100",
+        "BRAND": "PYREX",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424372,
+      "item": 1,
+      "descripcion": "REFLECTOR LED 100W SILVANIA JETA 100W DL",
+      "motivo": "Ya existe la hoja '5424372'"
+    }
+  ]
+}

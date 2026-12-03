@@ -1,0 +1,296 @@
+{
+  "fecha_ejecucion": "10/14/2026 10:59:48 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "error: el Excel estaba abierto, no se guardó nada",
+  "respaldo": null,
+  "hojas_creadas": [
+    "5405560"
+  ],
+  "words_generados": [
+    "5405365.docx",
+    "5405552.docx",
+    "5405560.docx"
+  ],
+  "imagenes": 9,
+  "total_agregados": 10,
+  "total_omitidos": 5,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5405560",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405560,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/08/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TOR BRISTOL PUNTA CONICA M10X30 45H",
+        "P": "71714877 - TORNILLO BULON; THREAD TYPE: METRICA M10; LENGTH: 30 MM; SCREW NORM: ISO 4027; TOR BRISTOL PUNTA CONICA M10X30 45H",
+        "MATERIAL": 71714877,
+        "QUANTITY": 9,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5405560",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405560,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/08/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TOR BRISTOL PUNTA CONICA M10X30 45H",
+        "P": "71714877 - TORNILLO BULON; THREAD TYPE: METRICA M10; LENGTH: 30 MM; SCREW NORM: ISO 4027; TOR BRISTOL PUNTA CONICA M10X30 45H",
+        "MATERIAL": 71714877,
+        "QUANTITY": 8,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5405560",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405560,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "PASADOR CILINDRICO ROSC INT TIPO A 12X70",
+        "P": "71717088 - TORNILLO BULON; TYPE: PASADOR CILINDRICO DE ROSCA INTERNA; THREAD NOMINA L DIAMETER: 12 MM; THREAD TYPE: METRICA; LENGTH: 70 MM; THREAD LENGTH: 1 2 MM; SCREW NORM: ISO 8735; PASADOR CILINDRICO DE ROSCA INTERNA 12X70; T IPO A",
+        "MATERIAL": 71717088,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5405560",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405560,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "PASADOR CILINDRICO ROSC INT TIPO A 12X70",
+        "P": "71717088 - TORNILLO BULON; TYPE: PASADOR CILINDRICO DE ROSCA INTERNA; THREAD NOMINA L DIAMETER: 12 MM; THREAD TYPE: METRICA; LENGTH: 70 MM; THREAD LENGTH: 1 2 MM; SCREW NORM: ISO 8735; PASADOR CILINDRICO DE ROSCA INTERNA 12X70; T IPO A",
+        "MATERIAL": 71717088,
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5405560",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405560,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/01/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TORNILLO BRISTOL NF 1/4\" X 1/2\"",
+        "P": "49042688 - TORNILLO BULON; TORNILLO BRISTOL NF 1/4\" X 1/2\"",
+        "MATERIAL": 49042688,
+        "QUANTITY": 100,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5405560",
+      "fila": 7,
+      "item_word": 6,
+      "datos": {
+        "Item": 6,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405560,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/15/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TORNILLO M6 X 10 ALPHA METALL DIN 7991",
+        "P": "49042960 - TORNILLO BULON; THREAD NOMINAL DIAMETER: 6 MM; THREAD LENGTH: 10 MM; SCR EW NORM: DIN 7991; SEGUN PLANO IS-ME4 POSICION 31 DEL FABRICANTE; FABRICANTE 1: ALPHA METALL",
+        "MATERIAL": 49042960,
+        "BRAND": "ALPHA METALL",
+        "QUANTITY": 260,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5405560",
+      "fila": 8,
+      "item_word": 7,
+      "datos": {
+        "Item": 7,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405560,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/01/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TORNILLO PRISIONERO M6X16 BURILA.F-ETNA.",
+        "P": "49042750 - TORNILLO BULON; TORNILLO PRISIONERO M6X16 BURILADORA HIDRAULICA F-ETNA.",
+        "MATERIAL": 49042750,
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5405560",
+      "fila": 9,
+      "item_word": 8,
+      "datos": {
+        "Item": 8,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405560,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "PASADOR CILIN ROSC INT TIPOA 20X100[08A]",
+        "P": "71717085 - TORNILLO BULON; TYPE: PASADOR CILINDRICO DE ROSCA INTERNA; THREAD NOMINA L DIAMETER: 20 MM; THREAD TYPE: METRICA; LENGTH: 100 MM; THREAD LENGTH: 18 MM; SCREW NORM: ISO 8735; MATERIAL: ACERO PARA HERRAMIENTAS 1.2067. MECHANICS PROPERTIES TYPE: DUREZA 60 ±2 HRC, REVENIDO, PULIDO Y LAPEADO. PASADOR CILINDRICO DE ROSCA INTERNA 20X100; TIPO A",
+        "MATERIAL": 71717085,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5405560",
+      "fila": 10,
+      "item_word": 9,
+      "datos": {
+        "Item": 9,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405560,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TOR HEX PUNTA REBAJADA M24X3X80 A2",
+        "P": "71725319 - TORNILLO BULON; TYPE: HEXAGONAL PUNTA REBAJADA; THREAD NOMINAL DIAMETER: 24 MM; THREAD TYPE: M24X3; LENGTH: 80 MM; SCREW NORM: DIN 561; MATERIAL : ACERO INOX; MECHANICS PROPERTIES TYPE: A2 70",
+        "MATERIAL": 71725319,
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5405560",
+      "fila": 11,
+      "item_word": 10,
+      "datos": {
+        "Item": 10,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405560,
+        "Cliente": "Ferrasa",
+        "Planta": "Bogota",
+        "Nombre petición": "TORNILLOS, ESPARRAGOS, TUERCAS Y ARANDELAS",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/19/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TORNILLO BRISTOL M16X180MM",
+        "P": "72121047 - TORNILLO BULON; TYPE: CABEZA CILINDRICA (ALLEN) CON HEXAGONO INTERIOR; T HREAD NOMINAL DIAMETER: 16 MM; THREAD TYPE: M16X2; LENGTH: 180 MM; THREA D LENGTH: 44 MM; SCREW NORM: DIN912-ISO4762; MATERIAL: ACERO; MECHANICS PROPERTIES TYPE: CLASE DE RESISTENCIA 5.8",
+        "MATERIAL": 72121047,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405365,
+      "item": 1,
+      "descripcion": "TIMING BELT 460XL-025”",
+      "motivo": "Ya existe la hoja '5405365'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405365,
+      "item": 2,
+      "descripcion": "TIMING BELT 460XL-025”",
+      "motivo": "Ya existe la hoja '5405365'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405365,
+      "item": 3,
+      "descripcion": "WASHER, MORI SEIKI CL-25, Y72010A",
+      "motivo": "Ya existe la hoja '5405365'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405365,
+      "item": 4,
+      "descripcion": "WASHER, MORI SEIKI CL-25, Y72010A",
+      "motivo": "Ya existe la hoja '5405365'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5405552,
+      "item": 1,
+      "descripcion": "REFLECTOR LED 100W SILVANIA JETA 100W DL",
+      "motivo": "Ya existe la hoja '5405552'"
+    }
+  ]
+}

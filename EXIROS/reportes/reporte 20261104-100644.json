@@ -1,0 +1,170 @@
+{
+  "fecha_ejecucion": "11/04/2026 10:06:44 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7",
+    "Texto pegado 8",
+    "Texto pegado 9",
+    "Texto pegado 10"
+  ],
+  "estado": "sin cambios",
+  "respaldo": null,
+  "hojas_creadas": [],
+  "words_generados": [
+    "5416233.docx",
+    "5416304.docx",
+    "5416304.docx",
+    "5416352.docx",
+    "5416065.docx",
+    "5416062.docx",
+    "5416038.docx",
+    "5416037.docx",
+    "5416355.docx",
+    "5416353.docx"
+  ],
+  "imagenes": 10,
+  "total_agregados": 0,
+  "total_omitidos": 19,
+  "agregados": [],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5416233,
+      "item": 1,
+      "descripcion": "FILTRO AIRE TEREX 5501661140",
+      "motivo": "Ya existe la hoja '5416233'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5416304,
+      "item": 1,
+      "descripcion": "MANGA SHOWA PB4",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5416304,
+      "item": 2,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5416304,
+      "item": 3,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5416304,
+      "item": 4,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5416304,
+      "item": 1,
+      "descripcion": "MANGA SHOWA PB4",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5416304,
+      "item": 2,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5416304,
+      "item": 3,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5416304,
+      "item": 4,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5416352,
+      "item": 1,
+      "descripcion": "NIPLE MACHO TUBO A TUBO 2083 8-4S",
+      "motivo": "Ya existe la hoja '5416352'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5416065,
+      "item": 1,
+      "descripcion": "ACOPLE SERVOMAX DE ELASTOMERO TIPO EK",
+      "motivo": "Ya existe la hoja '5416065'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5416062,
+      "item": 1,
+      "descripcion": "REFLECTOR LED 100W SILVANIA JETA 100W DL",
+      "motivo": "Ya existe la hoja '5416062'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5416038,
+      "item": 1,
+      "descripcion": "MOTOR CON FRENO MGM TIPO BAK100LB4",
+      "motivo": "Ya existe la hoja '5416038'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5416037,
+      "item": 1,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5416037'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5416037,
+      "item": 2,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5416037'"
+    },
+    {
+      "archivo_word": "Texto pegado 9",
+      "licitacion": 5416355,
+      "item": 1,
+      "descripcion": "MAGNETIC SENSOR ME5010",
+      "motivo": "Ya existe la hoja '5416355'"
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "licitacion": 5416353,
+      "item": 1,
+      "descripcion": "TORNILLO M16X2X80 MM DIN912-ISO4762",
+      "motivo": "Ya existe la hoja '5416353'"
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "licitacion": 5416353,
+      "item": 2,
+      "descripcion": "PRISIONERO S/C.T/ALLEN DIN913A-10K-MA12X",
+      "motivo": "Ya existe la hoja '5416353'"
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "licitacion": 5416353,
+      "item": 3,
+      "descripcion": "TORNILLO M6 X 10 ALPHA METALL DIN 7991",
+      "motivo": "Ya existe la hoja '5416353'"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "fecha_ejecucion": "10/14/2026 11:10:34 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "sin cambios",
+  "respaldo": null,
+  "hojas_creadas": [],
+  "words_generados": [
+    "5405365.docx",
+    "5405552.docx",
+    "5405560.docx"
+  ],
+  "imagenes": 3,
+  "total_agregados": 0,
+  "total_omitidos": 15,
+  "agregados": [],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405365,
+      "item": 1,
+      "descripcion": "TIMING BELT 460XL-025”",
+      "motivo": "Ya existe la hoja '5405365'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405365,
+      "item": 2,
+      "descripcion": "TIMING BELT 460XL-025”",
+      "motivo": "Ya existe la hoja '5405365'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405365,
+      "item": 3,
+      "descripcion": "WASHER, MORI SEIKI CL-25, Y72010A",
+      "motivo": "Ya existe la hoja '5405365'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405365,
+      "item": 4,
+      "descripcion": "WASHER, MORI SEIKI CL-25, Y72010A",
+      "motivo": "Ya existe la hoja '5405365'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5405552,
+      "item": 1,
+      "descripcion": "REFLECTOR LED 100W SILVANIA JETA 100W DL",
+      "motivo": "Ya existe la hoja '5405552'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 1,
+      "descripcion": "TOR BRISTOL PUNTA CONICA M10X30 45H",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 2,
+      "descripcion": "TOR BRISTOL PUNTA CONICA M10X30 45H",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 3,
+      "descripcion": "PASADOR CILINDRICO ROSC INT TIPO A 12X70",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 4,
+      "descripcion": "PASADOR CILINDRICO ROSC INT TIPO A 12X70",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 5,
+      "descripcion": "TORNILLO BRISTOL NF 1/4\" X 1/2\"",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 6,
+      "descripcion": "TORNILLO M6 X 10 ALPHA METALL DIN 7991",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 7,
+      "descripcion": "TORNILLO PRISIONERO M6X16 BURILA.F-ETNA.",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 8,
+      "descripcion": "PASADOR CILIN ROSC INT TIPOA 20X100[08A]",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 9,
+      "descripcion": "TOR HEX PUNTA REBAJADA M24X3X80 A2",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 10,
+      "descripcion": "TORNILLO BRISTOL M16X180MM",
+      "motivo": "Ya existe la hoja '5405560'"
+    }
+  ]
+}

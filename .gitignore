@@ -1,0 +1,114 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+
+# IMPORTANTE: Credenciales y datos sensibles (NUNCA SUBIR)
+CREDENCIALES.md
+**/CREDENCIALES.md
+*.env
+.env
+credentials.json
+secrets.json
+config_local.json
+
+# Archivos con códigos y datos reales
+CODIGOS_PROCESOS_EXTRAIDOS.txt
+*.xlsx
+*.xls
+!multimedia/*.xlsx
+!multimedia/*.xls
+
+# Documentos confidenciales
+CCore2*.pdf
+SOLICITUD*.xlsx
+
+# Build de PyInstaller
+build/
+dist/
+*.spec
+
+# Respaldos
+respaldo_*/
+*.bak
+*.backup
+respaldos/
+
+# Logs
+logs/
+*.log
+EXIROS/logs/
+**/logs/
+
+# Base de datos locales con datos reales
+*.db
+*.sqlite
+*.sqlite3
+descargas/*.db
+**/descargas/*.db
+
+# Carpeta de actualizaciones temporales
+actualizaciones/
+
+# Excluir carpetas con repositorios Git embebidos (si existen)
+**/.git/
+
+# Archivos de descarga con datos reales
+descargas/*.xlsx
+descargas/*.xls
+descargas/*.html
+**/descargas/*.xlsx
+**/descargas/*.xls
+**/descargas/*.html
+
+# Capturas de pantalla con datos reales
+oportunidad_*.png
+
+# Cache y temporales de Windows
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Archivos grandes de multimedia (opcional, comentar si se quieren subir)
+# multimedia/*.mp4
+# multimedia/*.avi
+# multimedia/*.mov

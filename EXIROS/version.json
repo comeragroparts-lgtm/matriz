@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "fecha": "2024-12-01",
+  "modulo": "EXIROS",
+  "cambios": [
+    "Generador de planos desde Word y texto",
+    "Actualización automática de Excel de control",
+    "Generación de documentos Word de solicitud",
+    "Integración con interfaz matriz"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "fecha_ejecucion": "10/14/2026 11:38:12 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261014-113812.xlsx",
+  "hojas_creadas": [
+    "5405361"
+  ],
+  "words_generados": [
+    "5405365.docx",
+    "5405552.docx",
+    "5405560.docx",
+    "5405550.docx",
+    "5405358.docx",
+    "5405389.docx",
+    "5405361.docx"
+  ],
+  "imagenes": 7,
+  "total_agregados": 1,
+  "total_omitidos": 21,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 7",
+      "hoja": "5405361",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405361,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS NEUMATICASY REPUESTOS",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/04/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "GRACO G40 AUTO SPRAY GUN, 288053",
+        "P": "55035530 - Pistola y soplete neumatico para pintar; GRACO G40 AIR/AIRLESS AUTO. REVERSE-A-CLEAN TIPS. 4000 PSI MAXIMUM WORKING PRESSURE.; Mar ca 1: GRACO; N-parte 1: 288053",
+        "MATERIAL": 55035530,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405365,
+      "item": 1,
+      "descripcion": "TIMING BELT 460XL-025”",
+      "motivo": "Ya existe la hoja '5405365'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405365,
+      "item": 2,
+      "descripcion": "TIMING BELT 460XL-025”",
+      "motivo": "Ya existe la hoja '5405365'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405365,
+      "item": 3,
+      "descripcion": "WASHER, MORI SEIKI CL-25, Y72010A",
+      "motivo": "Ya existe la hoja '5405365'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405365,
+      "item": 4,
+      "descripcion": "WASHER, MORI SEIKI CL-25, Y72010A",
+      "motivo": "Ya existe la hoja '5405365'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5405552,
+      "item": 1,
+      "descripcion": "REFLECTOR LED 100W SILVANIA JETA 100W DL",
+      "motivo": "Ya existe la hoja '5405552'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 1,
+      "descripcion": "TOR BRISTOL PUNTA CONICA M10X30 45H",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 2,
+      "descripcion": "TOR BRISTOL PUNTA CONICA M10X30 45H",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 3,
+      "descripcion": "PASADOR CILINDRICO ROSC INT TIPO A 12X70",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 4,
+      "descripcion": "PASADOR CILINDRICO ROSC INT TIPO A 12X70",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 5,
+      "descripcion": "TORNILLO BRISTOL NF 1/4\" X 1/2\"",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 6,
+      "descripcion": "TORNILLO M6 X 10 ALPHA METALL DIN 7991",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 7,
+      "descripcion": "TORNILLO PRISIONERO M6X16 BURILA.F-ETNA.",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 8,
+      "descripcion": "PASADOR CILIN ROSC INT TIPOA 20X100[08A]",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 9,
+      "descripcion": "TOR HEX PUNTA REBAJADA M24X3X80 A2",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405560,
+      "item": 10,
+      "descripcion": "TORNILLO BRISTOL M16X180MM",
+      "motivo": "Ya existe la hoja '5405560'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5405550,
+      "item": 1,
+      "descripcion": "LAMINA GALV CAL.16 DE 1 X 2 MTS",
+      "motivo": "Ya existe la hoja '5405550'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5405550,
+      "item": 2,
+      "descripcion": "LAMINA GALV CAL.14 DE 1.22 X 2.44",
+      "motivo": "Ya existe la hoja '5405550'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5405550,
+      "item": 3,
+      "descripcion": "LAMINA GALV CAL.14 DE 1.22 X 2.44",
+      "motivo": "Ya existe la hoja '5405550'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5405358,
+      "item": 1,
+      "descripcion": "RODAMIENTO MC.GILL MR-16",
+      "motivo": "Ya existe la hoja '5405358'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5405358,
+      "item": 2,
+      "descripcion": "RODAMIENTO RODILLO KJM511946-JM511910",
+      "motivo": "Ya existe la hoja '5405358'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5405389,
+      "item": 1,
+      "descripcion": "TORQUEAD MILWAUKEE M12 FUEL 2558-22",
+      "motivo": "Ya existe la hoja '5405389'"
+    }
+  ]
+}

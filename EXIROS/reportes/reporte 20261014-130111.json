@@ -1,0 +1,149 @@
+{
+  "fecha_ejecucion": "10/14/2026 01:01:11 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261014-130111.xlsx",
+  "hojas_creadas": [
+    "5405387"
+  ],
+  "words_generados": [
+    "5405561.docx",
+    "5405421.docx",
+    "5405387.docx"
+  ],
+  "imagenes": 3,
+  "total_agregados": 1,
+  "total_omitidos": 14,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5405387",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405387,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "COMPARADORES",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/26/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "RELOJ COMPARADOR",
+        "P": "37001906 - COMPARADOR; TIPO DE LECTURA: ANALOGICA; RANGO DE MEDICION: 0.125 \"; GRAD UACION: 0.0005 IN; CARACTERISTICAS: DE CARATULA; ESCALA INTERNA-EXTERNA 0-25-0.; Otras Marcas: G&G; FABRICANTE 1: AMES; N-PARTE 1: 12-009; FABRICANTE 2: SOLESA; N-PARTE 2: 11253 BJ- SOL1; FABRICANTE 3: GAGEMAKER; N-PARTE 3: 2515ASGA",
+        "MATERIAL": 37001906,
+        "BRAND": "AMES",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 1,
+      "descripcion": "LIMA ROTATIVA - SB-5DC",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 2,
+      "descripcion": "LIMA ROTATIVA - SB-5DC",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 3,
+      "descripcion": "LIMA ROTATIVA - SB-5DC",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 4,
+      "descripcion": "DADO 12 PUNTAS 15/16\"X1/2\", CORTO",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 5,
+      "descripcion": "BURIL TUNGSTENO E8 P40 1/2\" PARA ROSCAR",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 6,
+      "descripcion": "BROCHA CERDA VULCANIZADA 3\"",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 7,
+      "descripcion": "BURIL TUNGSTENO AL8 P40 1/2\" IZQUIERDO",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 8,
+      "descripcion": "MAZO 3 LB ACERO AL CARBONO",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 9,
+      "descripcion": "LLAVE SERVICIO URREA U3555M",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 10,
+      "descripcion": "BURIL DE TUNGSTENO AR8 P40 1/2\" DERECHO",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5405421,
+      "item": 1,
+      "descripcion": "LAVA OJOS Y ROST SPEAKMAN EYESAVER SE580",
+      "motivo": "Ya existe la hoja '5405421'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5405421,
+      "item": 2,
+      "descripcion": "CARETA FOTOSENSIBLE SWARM A-20",
+      "motivo": "Ya existe la hoja '5405421'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5405421,
+      "item": 3,
+      "descripcion": "OVEROL TYVEK QC (TYCHEM QC)",
+      "motivo": "Ya existe la hoja '5405421'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5405421,
+      "item": 4,
+      "descripcion": "DUCHA LAVA OJOS WG6000AC",
+      "motivo": "Ya existe la hoja '5405421'"
+    }
+  ]
+}

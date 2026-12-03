@@ -1,0 +1,69 @@
+{
+  "fecha_ejecucion": "09/30/2026 09:50:03 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260930-095003.xlsx",
+  "hojas_creadas": [
+    "5398209"
+  ],
+  "words_generados": [
+    "5398209.docx"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 3,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5398209",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398209,
+        "Cliente": "Ferrasa",
+        "Planta": "Barranquilla",
+        "Nombre petición": "ARTEFACTOS DE ILUMINACION, REPUESTOS Y ACCESORIOS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "BALIZA ESTROBOSCOPICA LED 32 TONOS-ROJO",
+        "P": "71652203 - ARTEFACTO DE ILUMINACION; TIPO DE LAMPARA: TUBULAR; CANTIDAD DE LAMPARAS DEL ARTEFACTO: 1; POTENCIA: 10 W; FRECUENCIA: 60 HZ; TIPO DE MONTAJE: S OBRE PUESTO; CARACTERISTICAS DEL REFLECTOR: ESTROBOSCOPICO; TENSION ELEC TRICA: 115 VAC; TIPO DE ARTEFACTO: BALIZA ESTROBOSCOPICA; VOLUMEN:114DB, COLOR: ROJO; FABRICANTE 1: WERMA; N-PARTE 1: 444.100.67",
+        "MATERIAL": 71652203,
+        "BRAND": "WERMA",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398473,
+      "item": 1,
+      "descripcion": "COPA DE VISCOCIDAD EZ ZAHN # 4 GARDCO",
+      "motivo": "Ya existe la hoja '5398473'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398473,
+      "item": 2,
+      "descripcion": "CINTA PARA MEDIR PH AGUA",
+      "motivo": "Ya existe la hoja '5398473'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398214,
+      "item": 1,
+      "descripcion": "BOMBA SUMERGIBLE BARNES 1C0013",
+      "motivo": "Ya existe la hoja '5398214'"
+    }
+  ]
+}

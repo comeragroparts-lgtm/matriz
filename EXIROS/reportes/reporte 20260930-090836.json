@@ -1,0 +1,128 @@
+{
+  "fecha_ejecucion": "09/30/2026 09:08:36 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260930-090836.xlsx",
+  "hojas_creadas": [
+    "5398584"
+  ],
+  "words_generados": [
+    "5398584.docx"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 11,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 7",
+      "hoja": "5398584",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398584,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "PRODUCTOS QUIMICOS PARA ANALISIS Y USO GENERAL",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/05/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "MOLYBKOMBIN UMFT 4 SPRAY (400 ML)",
+        "P": "74027569 - PRODUCTO QUIMICO DE USO GENERAL; COMPONENTE: BARNIZ DE DESLIZAMIENTO DE SECADOAL AIRE A BASE DE MOS2; PRESENTACIÓN: SPRAY DE 400 ML; FABRICANTE 1: KLUBER; N-PARTE 1: MOLYBKOMBIN UMF T4",
+        "MATERIAL": 74027569,
+        "BRAND": "KLUBER",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398570,
+      "item": 1,
+      "descripcion": "FILTRO SUCCION FNPT 1/2\"",
+      "motivo": "Ya existe la hoja '5398570'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398570,
+      "item": 2,
+      "descripcion": "PAPEL FILTRANTE DE 50 MIC.",
+      "motivo": "Ya existe la hoja '5398570'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398350,
+      "item": 1,
+      "descripcion": "VENTILADOR NIDEC BETA V M34313-16",
+      "motivo": "Ya existe la hoja '5398350'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5398571,
+      "item": 1,
+      "descripcion": "ACOPLE HIDR 1\" C.C. ACERO",
+      "motivo": "Ya existe la hoja '5398571'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5398571,
+      "item": 2,
+      "descripcion": "SUJETADOR MECANO P/TUBO 1 1/2\"",
+      "motivo": "Ya existe la hoja '5398571'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5398189,
+      "item": 1,
+      "descripcion": "MULTIMETRO FLUKE 117",
+      "motivo": "Ya existe la hoja '5398189'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5398468,
+      "item": 1,
+      "descripcion": "FUSIBLE 170M6301 315 AMP",
+      "motivo": "Ya existe la hoja '5398468'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5398468,
+      "item": 2,
+      "descripcion": "FUSIBLE 170M6712 MCA. BUSSMAN",
+      "motivo": "Ya existe la hoja '5398468'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5398469,
+      "item": 1,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5398469'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5398469,
+      "item": 2,
+      "descripcion": "TRANSPORTADOR STARRETT C19",
+      "motivo": "Ya existe la hoja '5398469'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5398469,
+      "item": 3,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5398469'"
+    }
+  ]
+}

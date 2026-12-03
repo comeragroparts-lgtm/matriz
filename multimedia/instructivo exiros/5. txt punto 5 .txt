@@ -1,0 +1,9 @@
+5. Copiar y pegar el texto del detalle de la solicitud
+
+Aquí se detalla cómo transferir la información en texto plano hacia la herramienta de procesamiento:
+
+Copiar el texto de la solicitud: En la plataforma Exiros, selecciona y copia (Ctrl + C) todo el texto de la solicitud, abarcando desde el nombre del proceso hasta la última referencia (incluyendo la información general y el detalle de los ítems).
+
+Pegar el texto en el Generador de descargas: Abre la aplicación Generador de descargas Exiros, ubica el cuadro de texto "Pegue aquí el contenido del plano (en vez del Word)...", pega el contenido con Ctrl + V y haz clic en el botón Cargar texto pegado.
+
+Resultado: El sistema procesará los datos y los mostrará organizados en la tabla inferior (indicando número de proceso, estado, ítem, descripción, cantidad, unidad, fecha compromiso, marca y referencia).

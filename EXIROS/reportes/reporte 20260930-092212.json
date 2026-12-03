@@ -1,0 +1,176 @@
+{
+  "fecha_ejecucion": "09/30/2026 09:22:12 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7",
+    "Texto pegado 8",
+    "Texto pegado 9",
+    "Texto pegado 10"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260930-092212.xlsx",
+  "hojas_creadas": [
+    "5398467"
+  ],
+  "words_generados": [
+    "5398467.docx"
+  ],
+  "total_agregados": 2,
+  "total_omitidos": 14,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 10",
+      "hoja": "5398467",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398467,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "REPUESTOS P/ALIMENTACION DE GRUAS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/03/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "U 25 C",
+        "DESCRIPTION SHORT": "CARRIL UNIPOLAR AISLADO U 25 C FASE",
+        "P": "71724945 - Repuesto o elemento para alimentacion grua; COMPONENTE: CARRIL UNIPOLAR AISLADO U 25 C FASE; CONDUCTOR DE COBRE, SECCION 125 MM2; TE NSION MAX 1000V; CORRIENTE MAX. (PARA 35 °C): 450 A: RESISTENCIA (OHM/KM): 0,140; PESO (KG/M): 1,26 COLOR GRIS; Marca 1: VAHLE; N-pa rte 1: 171 22; Modelo 1: U 25 C",
+        "MATERIAL": 71724945,
+        "QUANTITY": 6,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "hoja": "5398467",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398467,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "REPUESTOS P/ALIMENTACION DE GRUAS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/03/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "U 35 AE",
+        "DESCRIPTION SHORT": "CARRIL UNIPOLAR AISLADO U 35 AE TIERRA",
+        "P": "71724959 - Repuesto o elemento para alimentacion grua; COMPONENTE: CARRIL UNIPOLAR AISLADO U 35 AE TIERRA; CONDUCTOR DE ALUMINIO, SECCION 1450 MM2; TENSION MAX 1000V; CORRIENTE MAX. (PARA 35 °C): 800 A: RESISTENCIA (OHM/KM): 0,096; PESO (KG/M): 1,26; Marca 1: VAHLE; N-parte 1: 175 48; Modelo 1: U 35 AE",
+        "MATERIAL": 71724959,
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398570,
+      "item": 1,
+      "descripcion": "FILTRO SUCCION FNPT 1/2\"",
+      "motivo": "Ya existe la hoja '5398570'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398570,
+      "item": 2,
+      "descripcion": "PAPEL FILTRANTE DE 50 MIC.",
+      "motivo": "Ya existe la hoja '5398570'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398350,
+      "item": 1,
+      "descripcion": "VENTILADOR NIDEC BETA V M34313-16",
+      "motivo": "Ya existe la hoja '5398350'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5398571,
+      "item": 1,
+      "descripcion": "ACOPLE HIDR 1\" C.C. ACERO",
+      "motivo": "Ya existe la hoja '5398571'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5398571,
+      "item": 2,
+      "descripcion": "SUJETADOR MECANO P/TUBO 1 1/2\"",
+      "motivo": "Ya existe la hoja '5398571'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5398189,
+      "item": 1,
+      "descripcion": "MULTIMETRO FLUKE 117",
+      "motivo": "Ya existe la hoja '5398189'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5398468,
+      "item": 1,
+      "descripcion": "FUSIBLE 170M6301 315 AMP",
+      "motivo": "Ya existe la hoja '5398468'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5398468,
+      "item": 2,
+      "descripcion": "FUSIBLE 170M6712 MCA. BUSSMAN",
+      "motivo": "Ya existe la hoja '5398468'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5398469,
+      "item": 1,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5398469'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5398469,
+      "item": 2,
+      "descripcion": "TRANSPORTADOR STARRETT C19",
+      "motivo": "Ya existe la hoja '5398469'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5398469,
+      "item": 3,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5398469'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5398584,
+      "item": 1,
+      "descripcion": "MOLYBKOMBIN UMFT 4 SPRAY (400 ML)",
+      "motivo": "Ya existe la hoja '5398584'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5398472,
+      "item": 1,
+      "descripcion": "GAS REFRI 11,35KG CHEMOURS R410A",
+      "motivo": "Ya existe la hoja '5398472'"
+    },
+    {
+      "archivo_word": "Texto pegado 9",
+      "licitacion": 5398190,
+      "item": 1,
+      "descripcion": "MOTOR TRIF. 2.2KW 1740 RPM 100L",
+      "motivo": "Ya existe la hoja '5398190'"
+    }
+  ]
+}

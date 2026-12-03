@@ -1,0 +1,91 @@
+{
+  "fecha_ejecucion": "09/30/2026 08:49:00 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260930-084900.xlsx",
+  "hojas_creadas": [
+    "5398571"
+  ],
+  "words_generados": [
+    "5398571.docx"
+  ],
+  "total_agregados": 2,
+  "total_omitidos": 3,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5398571",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398571,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "CONEXIONES PARA TUBERIA",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "10/27/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "ACOPLE HIDR 1\" C.C. ACERO",
+        "P": "71643734 - CUPLA; TIPO: ACOPLE; DIAMETRO NOMINAL: 1 IN; DIAMETRO NOMINAL ROSCA: 1 I N; MATERIAL: ACERO; DIMENSIONES SEGUN NORMA: ANSI; NORMA/ESPECIFICACION/ DIBUJO: N/A; ACOPLE HIDR 1\" C.C. ACERO",
+        "MATERIAL": 71643734,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5398571",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398571,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "CONEXIONES PARA TUBERIA",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/26/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "SUJETADOR MECANO P/TUBO 1 1/2\"",
+        "P": "71645854 - GRAMPA PARA TUBO; TIPO: SUJETADOR; DIAMETRO EXTERIOR TUBO: 1 - 1/2 IN; M ATERIAL: METALICO; SUJETADOR MECANO P/TUBO 1 1/2\"; FABRICANTE 1: MECANO",
+        "MATERIAL": 71645854,
+        "BRAND": "MECANO",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398570,
+      "item": 1,
+      "descripcion": "FILTRO SUCCION FNPT 1/2\"",
+      "motivo": "Ya existe la hoja '5398570'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398570,
+      "item": 2,
+      "descripcion": "PAPEL FILTRANTE DE 50 MIC.",
+      "motivo": "Ya existe la hoja '5398570'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398350,
+      "item": 1,
+      "descripcion": "VENTILADOR NIDEC BETA V M34313-16",
+      "motivo": "Ya existe la hoja '5398350'"
+    }
+  ]
+}

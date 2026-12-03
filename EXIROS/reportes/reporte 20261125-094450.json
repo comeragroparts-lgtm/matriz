@@ -1,0 +1,139 @@
+{
+  "fecha_ejecucion": "11/25/2026 09:44:50 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261125-094450.xlsx",
+  "hojas_creadas": [
+    "5424132"
+  ],
+  "words_generados": [
+    "5424194.docx",
+    "5424132.docx"
+  ],
+  "words_procesados": [
+    "5424194.docx",
+    "5424132.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 2,
+  "total_agregados": 4,
+  "total_omitidos": 2,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5424132",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/25/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424132,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "RODAMIENTOS, REPUESTOS Y ACCESORIOS",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "04/08/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "RODAMIENTO BOLA ZKLF2068-2RS-XL",
+        "P": "RODAMIENTO DE BOLA; DIAMETRO INTERNO: 20 MM; DIAMETRO EXTERIOR: 68 MM; A NCHO: 28 MM; NUMERO HILERAS: 1; CARACTERISTICA DEL RODAMIENTO: CONTACTO ANGULAR; COEFICIENTE DE CARGA ESTATICA: 47000 N; COEFICIENTE DE CARGA DI NAMICA: 26000 N; MATERIAL DE LA JAULA: PLASTICO; PARA TORNO PMC 03.; FABRICANTE 1: INA; N-PARTE 1: ZKLF2068-2RS-XL; MODELO 1: 001562 800-0000",
+        "BRAND": "INA",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5424132",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/25/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424132,
+        "Cliente": "Ferrasa",
+        "Planta": "Itag�i",
+        "Nombre petición": "RODAMIENTOS, REPUESTOS Y ACCESORIOS",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "04/08/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "RODAMIENTO AGUJA K60X68X34-ZW/0-7",
+        "P": "RODAMIENTO OTRO TIPO; TIPO DE RODAMIENTO: RADIAL DE AGUJA; TIPO DE RODAD URA: AGUJAS; DIAMETRO INTERNO: 60 MM; DIAMETRO EXTERIOR: 68 MM; ANCHO: 3 4 MM; CARACTERISTICA DEL RODAMIENTO: RADIAL DE AGUJA DE DOBLE HILERA; CA PACIDAD DINAMICA: 48000 N; CAPACIDAD ESTATICA: 96000 N; VELOCIDAD LIMITE : 7500 RPM; FABRICANTE 1: INA; N-PARTE 1: K60X68X34-ZW/0-7; MODELO 1: 000015911-6063",
+        "BRAND": "INA",
+        "QUANTITY": 6,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5424132",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "11/25/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424132,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "RODAMIENTOS, REPUESTOS Y ACCESORIOS",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "04/11/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "RODAMIENTO.LINEAL.;HIWIN;HGW25CCZ0C",
+        "P": "RODAMIENTO OTRO TIPO; TIPO DE RODAMIENTO: RODAMIENTO LINEAL; TIPO DE ROD ADURA: BOLAS; ANCHO: 70 MM; PARA CARGAS PESADAS BLOQUE ESTANDARD CODIGO DE PRECISION :C CON CUBRE POLVOS CARGA DINAMICA: 26480 N CARGA ESTATICA : 36490 N; FABRICANTE 1: HIWIN; N-PARTE 1: HGW25CCZ0C",
+        "BRAND": "HIWIN",
+        "QUANTITY": 8,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5424132",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "11/25/2026",
+        "Fecha solicitud": "11/20/2026",
+        "No. de Licitacion": 5424132,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "RODAMIENTOS, REPUESTOS Y ACCESORIOS",
+        "Fecha de cierre": "11/26/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "04/11/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "GUIA LINEAL HIWIN HGW20HC",
+        "P": "RODAMIENTO OTRO TIPO; TIPO DE RODAMIENTO: GUIA LINEAL; TIPO DE RODADURA: A BOLAS; ANCHO: 63 MM; CARACTERISTICA DEL RODAMIENTO: CAPACIDAD DE CARG A ESTATICA: 21180 N; CAPACIDAD DE CARGA DINAMICA: 48840 N;; An Ancho de riel: 20 mmLargo: 90.3 mmPeso del patin: 0.52 kg; FABRICANTE 1: HIWIN; N-PARTE 1: HGW20HC",
+        "BRAND": "HIWIN",
+        "QUANTITY": 8,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424194,
+      "item": 1,
+      "descripcion": "CINTA AISLANTE 3M COLOR AMARILLO",
+      "motivo": "Ya existe la hoja '5424194'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424194,
+      "item": 2,
+      "descripcion": "CINTA AISLANTE 3M COLOR VERDE",
+      "motivo": "Ya existe la hoja '5424194'"
+    }
+  ]
+}

@@ -1,0 +1,477 @@
+{
+  "fecha_ejecucion": "11/04/2026 10:11:49 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7",
+    "Texto pegado 8",
+    "Texto pegado 9",
+    "Texto pegado 10",
+    "Texto pegado 11",
+    "Texto pegado 12"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261104-101149.xlsx",
+  "hojas_creadas": [
+    "5416354"
+  ],
+  "words_generados": [
+    "5416233.docx",
+    "5416304.docx",
+    "5416304.docx",
+    "5416352.docx",
+    "5416065.docx",
+    "5416062.docx",
+    "5416038.docx",
+    "5416037.docx",
+    "5416355.docx",
+    "5416353.docx",
+    "5416302.docx",
+    "5416354.docx"
+  ],
+  "imagenes": 36,
+  "total_agregados": 12,
+  "total_omitidos": 20,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 12",
+      "hoja": "5416354",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/04/2026",
+        "Fecha solicitud": "11/04/2026",
+        "No. de Licitacion": 5416354,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/10/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/15/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "CUCHILLA PARA EXACTOS INDUSTRIALES",
+        "P": "55017161 - CUTTER; TIPO: CUCHILLA PARA EXACTOS INDUSTRIALES; LONGITUD: 61.91 MM; AN CHO DE HOJA: 19 MM; MATERIAL DEL MANGO: N/A; ESPESOR: 0,024\"; FABRICANTE 1: STANLEY; N-PARTE 1: 11921",
+        "MATERIAL": 55017161,
+        "BRAND": "STANLEY",
+        "QUANTITY": 10,
+        "Unit of measure": "KI - Crate"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 12",
+      "hoja": "5416354",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/04/2026",
+        "Fecha solicitud": "11/04/2026",
+        "No. de Licitacion": 5416354,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/10/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/13/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "GRATA CIRCULAR TRENZADA 4\"DIAM.X5/8\"ORIF",
+        "P": "72117893 - CEPILLO CIRCULAR; DIAMETRO: 4 IN; ANCHO: 1/2 IN; BARRENO: 5/8 IN; VELOCI DAD MAXIMA: 20000 RPM; MATERIAL: ACERO; CALIBRE DE ALAMBRE: 0,020 \"; FOR MA DEL CABLE: TRENZADO; TIPO: GRATA CIRCULAR; BARRENO ROSCADO DE 5/8\" - 11 UNC; FABRICANTE 1: WESTWARD; N-PARTE 1: 1GBJ4; FABRICANTE 2: WEILER; N-PARTE 2: 13120; MODELO 2: DEWALT",
+        "MATERIAL": 72117893,
+        "BRAND": "WESTWARD",
+        "QUANTITY": 22,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 12",
+      "hoja": "5416354",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "11/04/2026",
+        "Fecha solicitud": "11/04/2026",
+        "No. de Licitacion": 5416354,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/10/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/03/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "PINZA SACA CLIP 7\" REF.393 PROTO EXTER.",
+        "P": "55016473 - PINZA; PINZA SACA CLIP DE 7\" REF.393 PROTO EXTERNAL",
+        "MATERIAL": 55016473,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 12",
+      "hoja": "5416354",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "11/04/2026",
+        "Fecha solicitud": "11/04/2026",
+        "No. de Licitacion": 5416354,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/10/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/09/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "BROCHA CERDA VULCANIZADA 3\"",
+        "P": "72118099 - PINCEL O BROCHA; TIPO: BROCHA RECTA; MATERIAL: CERDA VULCANIZADA NUMERO: 3; ANCHO/DIAMETRO: 3 IN",
+        "MATERIAL": 72118099,
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 12",
+      "hoja": "5416354",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "11/04/2026",
+        "Fecha solicitud": "11/04/2026",
+        "No. de Licitacion": 5416354,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/10/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/06/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "BOLSO PORTA HERRAM. STANLEY FAT MAX 19\"",
+        "P": "55037111 - CARTUCHERA PORTAHERRAMIENTA; MATERIAL: POLIESTER; ANCHO: 15-1/2 IN; LONG ITUD: 8-1/2 IN; USO: PARA PORTAR LAS HERRAMIENTAS MANUALES. LONGITUD 19\" ; ANCHO: 15-1/2\"; ALTO: 8-1/2\"; COLOR: NEGRO, GRIS Y AMARILLO; MATERIAL MANGO AGARRE: GOMA; FABRICANTE 1: STANLEY; N-PARTE 1: 501200M",
+        "MATERIAL": 55037111,
+        "BRAND": "STANLEY",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 12",
+      "hoja": "5416354",
+      "fila": 7,
+      "item_word": 6,
+      "datos": {
+        "Item": 6,
+        "Fecha de descarga": "11/04/2026",
+        "Fecha solicitud": "11/04/2026",
+        "No. de Licitacion": 5416354,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/10/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/21/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "MARTILLO DE SEGURIDAD P/TROQUELAR",
+        "P": "55036985 - MARTILLO; TIPO: BALL PEEN; PESO: 8 OZ; MATERIAL DEL CABO: PLASTICO; FABRICANTE 1: SNAP-ON; N-PARTE 1: HBBD8",
+        "MATERIAL": 55036985,
+        "BRAND": "SNAP-ON",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 12",
+      "hoja": "5416354",
+      "fila": 8,
+      "item_word": 7,
+      "datos": {
+        "Item": 7,
+        "Fecha de descarga": "11/04/2026",
+        "Fecha solicitud": "11/04/2026",
+        "No. de Licitacion": 5416354,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/10/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/06/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "BROCHA CERDA VULCANIZADA 1\" PICASSO",
+        "P": "55017473 - PINCEL O BROCHA; TIPO: BROCHA; MATERIAL: CERDA VULCANIZADA; NUMERO: 1; A NCHO/DIAMETRO: 1 IN; FABRICANTE 1: GOYA; FABRICANTE 2: INCOLMA",
+        "MATERIAL": 55017473,
+        "BRAND": "GOYA",
+        "QUANTITY": 12,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 12",
+      "hoja": "5416354",
+      "fila": 9,
+      "item_word": 8,
+      "datos": {
+        "Item": 8,
+        "Fecha de descarga": "11/04/2026",
+        "Fecha solicitud": "11/04/2026",
+        "No. de Licitacion": 5416354,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/10/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/13/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "BROCHA CERDA VULCANIZADA 4\"",
+        "P": "72118100 - PINCEL O BROCHA; TIPO: BROCHA RECTA; MATERIAL: CERDA VULCANIZADA; NUMERO : 4; ANCHO/DIAMETRO: 4 IN; FABRICANTE 1: PICASSO",
+        "MATERIAL": 72118100,
+        "BRAND": "PICASSO",
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 12",
+      "hoja": "5416354",
+      "fila": 10,
+      "item_word": 9,
+      "datos": {
+        "Item": 9,
+        "Fecha de descarga": "11/04/2026",
+        "Fecha solicitud": "11/04/2026",
+        "No. de Licitacion": 5416354,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/10/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/06/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "MEZCLADORA ELECTRICA",
+        "P": "71731168 - HERRAMIENTA PARA CONSTRUCCION OTRO TIPO; TIPO: TANQUE; CARACTERISTICAS P RINCIPALES: 1/2 BULTO; MEZCLADORA ELECTRICA 1/2 BULTO 550 W, VOLTAJE 110 /240 VAC FRECUENCIA 60Hz, VELOCIDAD DEL TANQUE 40 VUELTAS/MIN, DIAMETRO DE BOCA DEL TANQUE 365 MM; FABRICANTE 1: TOOLGRAFT; N-PARTE 1: TC5065",
+        "MATERIAL": 71731168,
+        "BRAND": "TOOLGRAFT",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 12",
+      "hoja": "5416354",
+      "fila": 11,
+      "item_word": 10,
+      "datos": {
+        "Item": 10,
+        "Fecha de descarga": "11/04/2026",
+        "Fecha solicitud": "11/04/2026",
+        "No. de Licitacion": 5416354,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/10/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/06/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "DADO 12 PUNTAS 15/16\"X1/2\", CORTO",
+        "P": "55039041 - BOCALLAVE O DADO; TIPO DE BOCA: 12 PUNTAS; MEDIDA DE BOCA: 15/16 IN; MED IDA DE CUADRO: 1/2 IN; TIPO DE DADO: CORTO; OTRAS MARCAS HOMOLOGADAS: ST ANLEY, SNAP ON, RIGID.; FABRICANTE 1: URREA; N-PARTE 1: 5430; FABRICANTE 2: PROTO; FABRICANTE 3: STAHLWILLE",
+        "MATERIAL": 55039041,
+        "BRAND": "URREA",
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 12",
+      "hoja": "5416354",
+      "fila": 12,
+      "item_word": 11,
+      "datos": {
+        "Item": 11,
+        "Fecha de descarga": "11/04/2026",
+        "Fecha solicitud": "11/04/2026",
+        "No. de Licitacion": 5416354,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/10/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/13/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "JUEGO BROCAS CILINDR.1/16\" A 1/2\" HSS",
+        "P": "55016839 - JUEGO DE MECHAS; MATERIAL: ACERO RAPIDO (HSS); DIAMETRO MINIMO: 1/16 IN DIAMETRO MAXIMO: 1/2 IN; TIPO DE VASTAGO: CILINDRICO; CANTIDAD DE MECHAS : 26; NORMA: N/A; INCLUYE LOS SIGUIENTES DIAMETROS: 1/16\" - 5/64\" - 3/32 \" - 7/64\" - 1/8\" - 9/64\" - 5/32\" - 11/64\" - 3/16\" - 13/64\" - 7/32\" - 15/ 64\" - 1/4\" - 17/64\" - 9/32\" - 19/64\" - 5/16\" - 21/64\" - 11/32\" - 23/64\" - 3/8\" - 25/64\" - 13/32\" - 27/64\" - 7/16\" - 1/2\"",
+        "MATERIAL": 55016839,
+        "QUANTITY": 4,
+        "Unit of measure": "JUE - Kit"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 12",
+      "hoja": "5416354",
+      "fila": 13,
+      "item_word": 12,
+      "datos": {
+        "Item": 12,
+        "Fecha de descarga": "11/04/2026",
+        "Fecha solicitud": "11/04/2026",
+        "No. de Licitacion": 5416354,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "HERRAMIENTAS MANUALES",
+        "Fecha de cierre": "11/10/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/27/2026",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "KIT HERRAMIENTAS AISLADAS TK-110INS",
+        "P": "55037562 - HERRAMIENTA MANUAL OTRO TIPO; TIPO: HERRAMIENTAS AISLADAS PARA ELÉCTRICO S; MATERIAL: PLÁSTICO TPE Y LAS PUNTAS SON MAGNÉTICAS.; FABRICANTE 1: JONARD; N-PARTE 1: TK-110INS",
+        "MATERIAL": 55037562,
+        "BRAND": "JONARD",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5416233,
+      "item": 1,
+      "descripcion": "FILTRO AIRE TEREX 5501661140",
+      "motivo": "Ya existe la hoja '5416233'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5416304,
+      "item": 1,
+      "descripcion": "MANGA SHOWA PB4",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5416304,
+      "item": 2,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5416304,
+      "item": 3,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5416304,
+      "item": 4,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5416304,
+      "item": 1,
+      "descripcion": "MANGA SHOWA PB4",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5416304,
+      "item": 2,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5416304,
+      "item": 3,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5416304,
+      "item": 4,
+      "descripcion": "MANGUERA SHOWA, 4MM",
+      "motivo": "Ya existe la hoja '5416304'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5416352,
+      "item": 1,
+      "descripcion": "NIPLE MACHO TUBO A TUBO 2083 8-4S",
+      "motivo": "Ya existe la hoja '5416352'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5416065,
+      "item": 1,
+      "descripcion": "ACOPLE SERVOMAX DE ELASTOMERO TIPO EK",
+      "motivo": "Ya existe la hoja '5416065'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5416062,
+      "item": 1,
+      "descripcion": "REFLECTOR LED 100W SILVANIA JETA 100W DL",
+      "motivo": "Ya existe la hoja '5416062'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5416038,
+      "item": 1,
+      "descripcion": "MOTOR CON FRENO MGM TIPO BAK100LB4",
+      "motivo": "Ya existe la hoja '5416038'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5416037,
+      "item": 1,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5416037'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5416037,
+      "item": 2,
+      "descripcion": "FLEXOMETRO 5 M",
+      "motivo": "Ya existe la hoja '5416037'"
+    },
+    {
+      "archivo_word": "Texto pegado 9",
+      "licitacion": 5416355,
+      "item": 1,
+      "descripcion": "MAGNETIC SENSOR ME5010",
+      "motivo": "Ya existe la hoja '5416355'"
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "licitacion": 5416353,
+      "item": 1,
+      "descripcion": "TORNILLO M16X2X80 MM DIN912-ISO4762",
+      "motivo": "Ya existe la hoja '5416353'"
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "licitacion": 5416353,
+      "item": 2,
+      "descripcion": "PRISIONERO S/C.T/ALLEN DIN913A-10K-MA12X",
+      "motivo": "Ya existe la hoja '5416353'"
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "licitacion": 5416353,
+      "item": 3,
+      "descripcion": "TORNILLO M6 X 10 ALPHA METALL DIN 7991",
+      "motivo": "Ya existe la hoja '5416353'"
+    },
+    {
+      "archivo_word": "Texto pegado 11",
+      "licitacion": 5416302,
+      "item": 1,
+      "descripcion": "FLAPPER WHEEL;4 IN;RUED Y DISC",
+      "motivo": "Ya existe la hoja '5416302'"
+    }
+  ]
+}

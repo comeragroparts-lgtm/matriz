@@ -1,0 +1,56 @@
+{
+  "fecha_ejecucion": "11/13/2026 11:08:59 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "error: el Excel estaba abierto, no se guardó nada",
+  "respaldo": null,
+  "hojas_creadas": [
+    "5420901"
+  ],
+  "words_generados": [
+    "5420901.docx"
+  ],
+  "words_procesados": [
+    "5420901.docx"
+  ],
+  "words_eliminados": [
+    "5420652.docx",
+    "5420656.docx",
+    "5420678.docx",
+    "5420734.docx",
+    "5420832.docx",
+    "5420961.docx",
+    "5420974.docx"
+  ],
+  "imagenes": 1,
+  "total_agregados": 1,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5420901",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/13/2026",
+        "Fecha solicitud": "11/13/2026",
+        "No. de Licitacion": 5420901,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ELEMENTOS DE SEGURIDAD VIAL Y DEMARCACION",
+        "Fecha de cierre": "11/19/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/24/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "TARJETA DE LIBRANZA",
+        "P": "ELEMENTO DE SEÑALIZACIÓN Y SEGURIDAD VIAL; TIPO: TARJETA DE LIBRANZA; DI MENSION: 11\" LARGO X 8,5\" ANCHO (TAMAÑO CARTA CON 2 TALONES POR HOJA); M ATERIAL: PAPEL BOND 115 GRS; TAMAÑO CARTA IMPRESAS A UNA TINTA 1X1 POR A MBOS LADOS SOBRE PAPEL BOND DE 115 GRS. ACABADO FINAL CON PERFORACION CI RCULAR EN LA PARTE SUPERIOR CENTRAL, HILO CAUCHO DE 10 PLGS. DE LONGITUD Y DOBLE FOLIO (DOS TALONES POR HOJA), LINEAS DE CORTE DE TARJETA Y TALO N CON EL LOGO DE TENARIS TUBOCARIBE EN EL MISMO COLOR DE LA TARJETA (ROJ O); LAS TARJETAS DEBERAN LLEVAR UN NO. CONSECUTIVO DE FOLIO",
+        "QUANTITY": 4000,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

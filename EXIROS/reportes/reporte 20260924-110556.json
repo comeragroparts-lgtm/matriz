@@ -1,0 +1,117 @@
+{
+  "fecha_ejecucion": "09/24/2026 11:05:56 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "PLANO.docx"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260924-110556.xlsx",
+  "hojas_creadas": [
+    "5394890"
+  ],
+  "total_agregados": 4,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "PLANO.docx",
+      "hoja": "5394890",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/24/2026",
+        "Fecha solicitud": "09/23/2026",
+        "No. de Licitacion": 5394890,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "09/29/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "05/10/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TUBO INSERTO AL6",
+        "P": "49082583 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: TUBO INSERTO; MA QUINA: CMH-3, SISTEMA LUBRICACION; TUBO INSERTO PARA TUBERIA DE 6MM DE D IAMETRO, LARGO 10MM, USADO EN CMH MARCA OKUMA TIPO MA-600HB-R, SERIE 141 260; FABRICANTE 1: SHOWA; N-PARTE 1: AL6; FABRICANTE 2: OKUMA; N-PARTE 2: H0012-0004-35",
+        "MATERIAL": 49082583,
+        "BRAND": "SHOWA",
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "PLANO.docx",
+      "hoja": "5394890",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "09/24/2026",
+        "Fecha solicitud": "09/23/2026",
+        "No. de Licitacion": 5394890,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "09/29/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "05/10/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "CONEXION SHOWA, PB6",
+        "P": "49082584 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: BARRIL DE COMPRE SION; MAQUINA: CMH-3, SISTEMA LUBRICACION; CONEXION DE COMPRESION PARA T UBERIA DE 6MM DE DIAMETRO, LARGO 10MM, USADO EN CMH MARCA OKUMA TIPO MA- 600HB-R, SERIE 141260; FABRICANTE 1: SHOWA; N-PARTE 1: PB6; FABRICANTE 2: OKUMA; N-PARTE 2: H0012-0001-11",
+        "MATERIAL": 49082584,
+        "BRAND": "SHOWA",
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "PLANO.docx",
+      "hoja": "5394890",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "09/24/2026",
+        "Fecha solicitud": "09/23/2026",
+        "No. de Licitacion": 5394890,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "09/29/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/09/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "CONEXION SHOWA, PB6",
+        "P": "49082584 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: BARRIL DE COMPRE SION; MAQUINA: CMH-3, SISTEMA LUBRICACION; CONEXION DE COMPRESION PARA T UBERIA DE 6MM DE DIAMETRO, LARGO 10MM, USADO EN CMH MARCA OKUMA TIPO MA- 600HB-R, SERIE 141260; FABRICANTE 1: SHOWA; N-PARTE 1: PB6; FABRICANTE 2: OKUMA; N-PARTE 2: H0012-0001-11",
+        "MATERIAL": 49082584,
+        "BRAND": "SHOWA",
+        "QUANTITY": 10,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "PLANO.docx",
+      "hoja": "5394890",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "09/24/2026",
+        "Fecha solicitud": "09/23/2026",
+        "No. de Licitacion": 5394890,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "09/29/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "05/10/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "CONEXION SHOWA, PA6",
+        "P": "49082585 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: BUSHING; MAQUINA : CMH-3, SISTEMA LUBRICACION; CONEXION BUSHING PARA TUBERIA DE 6MM DE DI AMETRO, USADO EN CMH MARCA OKUMA TIPO MA-600HB-R, SERIE 141260; FABRICANTE 1: SHOWA; N-PARTE 1: PA6; FABRICANTE 2: OKUMA; N-PARTE 2: H0012-0001-12",
+        "MATERIAL": 49082585,
+        "BRAND": "SHOWA",
+        "QUANTITY": 20,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

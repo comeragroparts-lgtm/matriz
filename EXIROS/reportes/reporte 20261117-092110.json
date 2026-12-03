@@ -1,0 +1,60 @@
+{
+  "fecha_ejecucion": "11/17/2026 09:21:10 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4"
+  ],
+  "estado": "sin cambios",
+  "respaldo": null,
+  "hojas_creadas": [],
+  "words_generados": [
+    "5421581.docx",
+    "5421567.docx",
+    "5421577.docx",
+    "5421795.docx"
+  ],
+  "words_procesados": [
+    "5421581.docx",
+    "5421567.docx",
+    "5421577.docx",
+    "5421795.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 4,
+  "total_agregados": 0,
+  "total_omitidos": 4,
+  "agregados": [],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5421581,
+      "item": 1,
+      "descripcion": "FLAP 3\"X1\"X1/4\"G80",
+      "motivo": "Ya existe la hoja '5421581'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5421567,
+      "item": 1,
+      "descripcion": "BOMBA SUMERGIBLE PARA LODOS 4SE503SS",
+      "motivo": "Ya existe la hoja '5421567'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5421577,
+      "item": 1,
+      "descripcion": "FLEXOMETRO DE 8 MTS",
+      "motivo": "Ya existe la hoja '5421577'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5421795,
+      "item": 1,
+      "descripcion": "FUENTE ALIMENT 6EP1334-1LB00 SIEMENS",
+      "motivo": "Ya existe la hoja '5421795'"
+    }
+  ]
+}

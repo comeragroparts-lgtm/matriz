@@ -1,0 +1,113 @@
+{
+  "fecha_ejecucion": "09/30/2026 08:58:16 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260930-085816.xlsx",
+  "hojas_creadas": [
+    "5398468"
+  ],
+  "words_generados": [],
+  "total_agregados": 2,
+  "total_omitidos": 6,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5398468",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398468,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "FUSIBLES Y ACCESORIOS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "FUSIBLE 170M6301 315 AMP",
+        "P": "78679359 - FUSIBLE DE FIJACION A CUCHILLA; CORRIENTE ELECTRICA: 315 A; TENSION ELEC TRICA: 1250 VAC; TAMAÑO CONSTRUCTIVO: 3; CLASE DE SERVICIO: AR; APLICACI ÓN: PROTECCION DE SEMICONDUCTORES; FUSION FUSIBLE: ULTRARAPIDOS; NORMA D E DISEÑO: DIN 43-653; Fusible de alta velocidad, 315 A, CA 1250 V, tamaño 3, 76x76x155 mm, aR, IEC, indicador único; FABRICANTE 1: BUSSMANN; N-PARTE 1: 170M6301",
+        "MATERIAL": 78679359,
+        "BRAND": "BUSSMANN",
+        "QUANTITY": 6,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5398468",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "09/30/2026",
+        "Fecha solicitud": "09/30/2026",
+        "No. de Licitacion": 5398468,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "FUSIBLES Y ACCESORIOS",
+        "Fecha de cierre": "10/06/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/29/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "FUSIBLE 170M6712 MCA. BUSSMAN",
+        "P": "71714227 - FUSIBLE DE FIJACION A TORNILLO; CORRIENTE ELECTRICA: 800 A; TIPO DE MONT AJE DEL FUSIBLE: FIJACIÓN TORNILLO; TAMAÑO CONSTRUCTIVO: 3; TENSION ELEC TRICA: 700 V; DIAMETRO X LARGO TOTAL O ANCHO (MM): 135 MM(L) × 36 MM.(W) × 51 MM(H); NORMA DE DISEÑO: IEC 269-2; FORMA: CUERPO CUADRADO ESTILO U S; FUSION FUSIBLE: ALTA VELOCIDAD; FUSIBLE DE CUERPO CUADRADO, 800A, 700 V.; FABRICANTE 1: BUSSMANN; N-PARTE 1: 170M6712; FABRICANTE 2: FERRAZ SHAWMUT; FABRICANTE 3: LITTELFUSE",
+        "MATERIAL": 71714227,
+        "BRAND": "BUSSMANN",
+        "QUANTITY": 5,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398570,
+      "item": 1,
+      "descripcion": "FILTRO SUCCION FNPT 1/2\"",
+      "motivo": "Ya existe la hoja '5398570'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5398570,
+      "item": 2,
+      "descripcion": "PAPEL FILTRANTE DE 50 MIC.",
+      "motivo": "Ya existe la hoja '5398570'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5398350,
+      "item": 1,
+      "descripcion": "VENTILADOR NIDEC BETA V M34313-16",
+      "motivo": "Ya existe la hoja '5398350'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5398571,
+      "item": 1,
+      "descripcion": "ACOPLE HIDR 1\" C.C. ACERO",
+      "motivo": "Ya existe la hoja '5398571'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5398571,
+      "item": 2,
+      "descripcion": "SUJETADOR MECANO P/TUBO 1 1/2\"",
+      "motivo": "Ya existe la hoja '5398571'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5398189,
+      "item": 1,
+      "descripcion": "MULTIMETRO FLUKE 117",
+      "motivo": "Ya existe la hoja '5398189'"
+    }
+  ]
+}

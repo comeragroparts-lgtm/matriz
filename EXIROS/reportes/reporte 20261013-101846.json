@@ -1,0 +1,105 @@
+{
+  "fecha_ejecucion": "10/13/2026 10:18:46 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261013-101846.xlsx",
+  "hojas_creadas": [
+    "5404241"
+  ],
+  "words_generados": [
+    "5404241.docx"
+  ],
+  "total_agregados": 2,
+  "total_omitidos": 5,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5404241",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404241,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "05/18/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "GASKET V/V ADMI AIRE DENAIR 1507005088",
+        "P": "78690789 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: GASKET; MAQUINA: COMPRESOR DE TORNILLO; FABRICANTE 1: DENAIR; N-PARTE 1: 1507005088",
+        "MATERIAL": 78690789,
+        "BRAND": "DENAIR",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5404241",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404241,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "05/18/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "GASKET;COMP TORNI;DENAIR 1507005116",
+        "P": "78690785 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: GASKET; MAQUINA: COMPRESOR DE TORNILLO; Gasket tuberia aceite intercambaidor; FABRICANTE 1: DENAIR; N-PARTE 1: 1507005116",
+        "MATERIAL": 78690785,
+        "BRAND": "DENAIR",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 1,
+      "descripcion": "METRIC TAP/DIE SET, RAW STEEL, 41 PIECES",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 2,
+      "descripcion": "BIT ALLEN 6 MM SLOKY 0-TPK-B03-H060-50-X",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 3,
+      "descripcion": "DESTORNILLADOR PALA 3/8\"X10\"",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 4,
+      "descripcion": "JUEGO COPAS 4MM-13MM 18 PZS STANLEY",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 5,
+      "descripcion": "JUEGO LLAVES MIXTAS MM",
+      "motivo": "Ya existe la hoja '5404066'"
+    }
+  ]
+}

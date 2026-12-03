@@ -1,0 +1,26 @@
+{
+  "fecha_ejecucion": "11/13/2026 10:15:02 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "sin cambios",
+  "respaldo": null,
+  "hojas_creadas": [],
+  "words_generados": [
+    "5420656.docx"
+  ],
+  "imagenes": 1,
+  "total_agregados": 0,
+  "total_omitidos": 1,
+  "agregados": [],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5420656,
+      "item": 1,
+      "descripcion": "RELEVO 11 PINES 220 VAC",
+      "motivo": "Ya existe la hoja '5420656'"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "fecha_ejecucion": "09/25/2026 10:09:04 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260925-100904.xlsx",
+  "hojas_creadas": [
+    "5395917"
+  ],
+  "total_agregados": 2,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5395917",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/25/2026",
+        "Fecha solicitud": "09/25/2026",
+        "No. de Licitacion": 5395917,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "BOMBAS",
+        "Fecha de cierre": "10/01/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/13/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "ADAPTADOR CAMPANA MP FILTRI FR1023S025",
+        "P": "42014668 - REPUESTO PARA BOMBA; COMPONENTE: ADAPTADOR CAMPANA; MODELO DE BOMBA: SEI M PDA032; FABRICANTE 1: MP FILTRI; N-PARTE 1: FR1023S025",
+        "MATERIAL": 42014668,
+        "BRAND": "MP FILTRI",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5395917",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "09/25/2026",
+        "Fecha solicitud": "09/25/2026",
+        "No. de Licitacion": 5395917,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "BOMBAS",
+        "Fecha de cierre": "10/01/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/13/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "SOPORTE DE PIE MP FILTRI PDMA200",
+        "P": "42014655 - REPUESTO PARA BOMBA; COMPONENTE: SOPORTE DE PIE (BRIDA DE MONTAJE); MODE LO DE BOMBA: SEIM PDA032; Compatibilidad de Motor: Diseñado para motores eléctricos estandarizados IEC con brida tipo B5. - Tamaño de Carcasa (F rame): Adecuado para motores de tamaño de carcasa D80 y D90. - Material: Aleación de aluminio inyectado a presión de alta resistencia mecánica. - Dimensiones de Base: Área de fijación de 175 mm x 98 mm con orificios para pernos de 11.5 mm. - Rango de Temperatura: Soporta de manera segura operaciones entre -30 °C y +80 °C.; FABRICANTE 1: MP FILTRI; N-PARTE 1: PDMA200",
+        "MATERIAL": 42014655,
+        "BRAND": "MP FILTRI",
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

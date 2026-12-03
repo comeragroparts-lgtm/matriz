@@ -1,0 +1,62 @@
+{
+  "fecha_ejecucion": "09/28/2026 09:30:50 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260928-093050.xlsx",
+  "hojas_creadas": [
+    "5397005"
+  ],
+  "words_generados": [
+    "5397005.docx"
+  ],
+  "total_agregados": 1,
+  "total_omitidos": 2,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5397005",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5397005,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "INSTRUMENTOS DE TEMPERTURA",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/16/2026",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "52 II",
+        "DESCRIPTION SHORT": "TERMOMETRO DUAL FLUKE 52 II",
+        "P": "37005457 - TERMOMETRO; TIPO: FLUKE DUAL (J,K,T,E) DIGITAL; DETALLES DE MONTAJE: MAN UAL; RANGO DE TEMPERATURA: -250 A 1372°C; TAMAÑO DE CARATULA: N/A; DIVIS ION: 1 C; CON CERTIFICADO DE CALIBRACION POR 1 AÑO; HANDHELD DOS ENTRADA S DIGITAL; MEDIDAS: 173 X 86 X 38 MMS; PESO: 0.4 KGS; FABRICANTE 1: FLUKE; MODELO 1: 52 II",
+        "MATERIAL": 37005457,
+        "BRAND": "FLUKE",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396982,
+      "item": 1,
+      "descripcion": "BOMBA GRUNDFOS MTH 8-8/2 A-W-A-AQQV",
+      "motivo": "Ya existe la hoja '5396982'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5396982,
+      "item": 2,
+      "descripcion": "BOMBA PULSATRON SERIE E+ LPH6SA-VTC3-XXX",
+      "motivo": "Ya existe la hoja '5396982'"
+    }
+  ]
+}

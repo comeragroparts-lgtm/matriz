@@ -1,0 +1,32 @@
+{
+  "fecha_ejecucion": "11/05/2026 08:55:41 AM",
+  "plantilla": "Formato comercial procesos de licitación.docx",
+  "planos": [
+    "plano.docx",
+    "Texto pegado 1"
+  ],
+  "total_generados": 1,
+  "total_omitidos": 1,
+  "generados": [
+    {
+      "plano": "Texto pegado 1",
+      "proceso": "OSCBT-0741-2026",
+      "archivo": "Formato comercial - OSCBT-0741-2026.docx",
+      "datos": {
+        "Cliente/ Razón social": "Aguas de Cartagena",
+        "Número del proceso / licitación": "OSCBT-0741-2026",
+        "Nombre del proceso": "SUMINISTRO DE KIT DE AISLAMIENTO DIELÉCTRICO TIPO GARLOCK DN 150 MM PN 10",
+        "Fecha y hora límite de entrega": "11 de Noviembre del 2026 / 13:00:00",
+        "Fecha límite para preguntas": "11 de Noviembre del 2026 / 13:00:00",
+        "Nombre comprador": "Juan Camilo Quijano Sanin"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "plano": "plano.docx",
+      "proceso": "OSCBT-0670-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0670-2026.docx'"
+    }
+  ]
+}

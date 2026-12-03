@@ -1,0 +1,132 @@
+{
+  "fecha_ejecucion": "09/28/2026 08:37:29 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20260928-083729.xlsx",
+  "hojas_creadas": [
+    "5396927"
+  ],
+  "total_agregados": 4,
+  "total_omitidos": 2,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5396927",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5396927,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "05/16/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "ACOPLAMIENTO EJE X NEF10WP",
+        "P": "49086476 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: UPPER X-AXIS BAL L SCREW ASSY; MAQUINA: OKUMA LU35; ACOPLAMIENTO DEL EJE X SUPERIOR NEF10WP TUBAKIMOTO, PN#: H1012-0004-01 ARTÍCULO 53-016, MÁQUINA OKUMA LU35 S/N: 116133; FABRICANTE 1: OKUMA; N-PARTE 1: H1012-0004-01; FABRICANTE 2: TSUBAKIMOTO; N-PARTE 2 : NEF10WP",
+        "MATERIAL": 49086476,
+        "BRAND": "OKUMA",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5396927",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5396927,
+        "Cliente": "Tx Colombia/Puerto Tejada",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "05/17/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "MET-6362",
+        "P": "71645601 - Elemento mecanico para maquinas especiales; MAQUINA: PISTOLA DE METALIZACION ARC 528E-CG16; Marca 1: METALLISATION",
+        "MATERIAL": 71645601,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5396927",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5396927,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "05/16/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "CILINDRO NEUMATICO BRAZO SONOSCOPE",
+        "P": "49126190 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: PNEUMATIC CYLIND ER; MAQUINA: AMALOG 5 Y 21; ALLENAIR 1.5 X .5; FABRICANTE 1: TUBOSCOPE; N-PARTE 1: 18251447-001",
+        "MATERIAL": 49126190,
+        "BRAND": "TUBOSCOPE",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "hoja": "5396927",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "09/28/2026",
+        "Fecha solicitud": "09/28/2026",
+        "No. de Licitacion": 5396927,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "ELEMENTOS MECANICOS PARA MAQUINAS ESPECIALES",
+        "Fecha de cierre": "10/02/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "05/16/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "Z-AXIS FREE END TRUST BEARING",
+        "P": "49086486 - ELEMENTO MECANICO PARA MAQUINAS ESPECIALES; COMPONENTE: UPPER AND LOWER AXIS BALL SCREW ASSEMBLY; MAQUINA: OKUMA LU35; Z-AXIS FREE END TRUST BEARING 40TAC72BDBC10PN7AU10 NSK, P/N:M009-0026-17, ITEM 5-006, OKUMA LB35 III MACHINE S/N: 212756 / 215890; FABRICANTE 1: OKUMA; N-PARTE 1: M009-0026-17; FABRICANTE 2: NSK; N-PARTE 2: 40TAC72BDBC10PN7AU10",
+        "MATERIAL": 49086486,
+        "BRAND": "OKUMA",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5397204,
+      "item": 1,
+      "descripcion": "CABLE MULTICOND 12X16 AWG CARRETE 500 M",
+      "motivo": "Ya existe la hoja '5397204'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5397008,
+      "item": 1,
+      "descripcion": "TRANSMISOR DE PRESIÓN PA9060",
+      "motivo": "Ya existe la hoja '5397008'"
+    }
+  ]
+}

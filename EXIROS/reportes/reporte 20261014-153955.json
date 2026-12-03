@@ -1,0 +1,186 @@
+{
+  "fecha_ejecucion": "10/14/2026 03:39:55 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261014-153955.xlsx",
+  "hojas_creadas": [
+    "5405563"
+  ],
+  "words_generados": [
+    "5405561.docx",
+    "5405421.docx",
+    "5405387.docx",
+    "5405422.docx",
+    "5405563.docx"
+  ],
+  "imagenes": 5,
+  "total_agregados": 1,
+  "total_omitidos": 19,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 5",
+      "hoja": "5405563",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/14/2026",
+        "Fecha solicitud": "10/14/2026",
+        "No. de Licitacion": 5405563,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "CONEXIONES PARA TUBERIA",
+        "Fecha de cierre": "10/20/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/09/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "TEE ACERO 1\" SOLDAR 300 PSI",
+        "P": "72119829 - TEE; TIPO: REDUCCION SOLDABLE SOCKET; DIAMETRO NOMINAL: 1 IN; DIAMETRO E XTERIOR TUBO: 1.315 IN; TIPO ROSCA L1: N/A; TIPO ROSCA L2: N/A; TIPO ROS CA L3: N/A; PRESION MAXIMA DE TRABAJO: 300 PSI; MATERIAL: ACERO AL CARBO NO; DIMENSIONES SEGUN NORMA: ASME B16.9; DESIGNACION: 1X1X1 \"",
+        "MATERIAL": 72119829,
+        "QUANTITY": 3,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 1,
+      "descripcion": "LIMA ROTATIVA - SB-5DC",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 2,
+      "descripcion": "LIMA ROTATIVA - SB-5DC",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 3,
+      "descripcion": "LIMA ROTATIVA - SB-5DC",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 4,
+      "descripcion": "DADO 12 PUNTAS 15/16\"X1/2\", CORTO",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 5,
+      "descripcion": "BURIL TUNGSTENO E8 P40 1/2\" PARA ROSCAR",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 6,
+      "descripcion": "BROCHA CERDA VULCANIZADA 3\"",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 7,
+      "descripcion": "BURIL TUNGSTENO AL8 P40 1/2\" IZQUIERDO",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 8,
+      "descripcion": "MAZO 3 LB ACERO AL CARBONO",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 9,
+      "descripcion": "LLAVE SERVICIO URREA U3555M",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5405561,
+      "item": 10,
+      "descripcion": "BURIL DE TUNGSTENO AR8 P40 1/2\" DERECHO",
+      "motivo": "Ya existe la hoja '5405561'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5405421,
+      "item": 1,
+      "descripcion": "LAVA OJOS Y ROST SPEAKMAN EYESAVER SE580",
+      "motivo": "Ya existe la hoja '5405421'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5405421,
+      "item": 2,
+      "descripcion": "CARETA FOTOSENSIBLE SWARM A-20",
+      "motivo": "Ya existe la hoja '5405421'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5405421,
+      "item": 3,
+      "descripcion": "OVEROL TYVEK QC (TYCHEM QC)",
+      "motivo": "Ya existe la hoja '5405421'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5405421,
+      "item": 4,
+      "descripcion": "DUCHA LAVA OJOS WG6000AC",
+      "motivo": "Ya existe la hoja '5405421'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5405387,
+      "item": 1,
+      "descripcion": "RELOJ COMPARADOR",
+      "motivo": "Ya existe la hoja '5405387'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5405422,
+      "item": 1,
+      "descripcion": "LIJA BANDA 984F C.II P60 DE 4\" X 36\"",
+      "motivo": "Ya existe la hoja '5405422'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5405422,
+      "item": 2,
+      "descripcion": "LIJA AGUA 320",
+      "motivo": "Ya existe la hoja '5405422'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5405422,
+      "item": 3,
+      "descripcion": "DISCO PULID REFOR 4.1/2\"X1/4X7/8 ABRACOL",
+      "motivo": "Ya existe la hoja '5405422'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5405422,
+      "item": 4,
+      "descripcion": "DISCO ABRASIVO FLEX. GRANO 40 DIAM 115",
+      "motivo": "Ya existe la hoja '5405422'"
+    }
+  ]
+}

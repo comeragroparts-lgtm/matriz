@@ -1,0 +1,242 @@
+{
+  "fecha_ejecucion": "10/30/2026 05:11:46 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4",
+    "Texto pegado 5",
+    "Texto pegado 6",
+    "Texto pegado 7",
+    "Texto pegado 8",
+    "Texto pegado 9",
+    "Texto pegado 10",
+    "Texto pegado 11"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261030-171146.xlsx",
+  "hojas_creadas": [
+    "5413939"
+  ],
+  "words_generados": [
+    "5414243.docx",
+    "5414241.docx",
+    "5413975.docx",
+    "5413976.docx",
+    "5414239.docx",
+    "5414238.docx",
+    "5414201.docx",
+    "5414208.docx",
+    "5413941.docx",
+    "5413937.docx",
+    "5413939.docx"
+  ],
+  "imagenes": 11,
+  "total_agregados": 1,
+  "total_omitidos": 25,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 11",
+      "hoja": "5413939",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/30/2026",
+        "Fecha solicitud": "10/30/2026",
+        "No. de Licitacion": 5413939,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "REPUESTOS P/ALIMENTACION DE GRUAS",
+        "Fecha de cierre": "11/05/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/01/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "REFERENCE": "KST 175 /25",
+        "DESCRIPTION SHORT": "TOMACORRIENTE KST FASE 175/25",
+        "P": "71646939 - REPUESTO O ELEMENTO PARA ALIMENTACION GRUA; COMPONENTE: TOMACORRIENTE SE NCILLO FASE; INTENSIDAD: 175 AMPS; DESPLAZAMIENTO HORIZONTAL: +/- 60 MMS ; DESPLAZAMIENTO VERTICAL: +/- 45 MMS; PESO: 1,7 KGS; CON CABLE DE 2 MTS; FABRICANTE 1: VAHLE; N-PARTE 1: 171 037; MODELO 1: KST 175 /25",
+        "MATERIAL": 71646939,
+        "BRAND": "VAHLE",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5414243,
+      "item": 1,
+      "descripcion": "JUNTA ROTATIVA DEUBLIN 2420-023-137",
+      "motivo": "Ya existe la hoja '5414243'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5414241,
+      "item": 1,
+      "descripcion": "INDICADOR NIVEL STEED HYDRAULICS LS-3RL",
+      "motivo": "Ya existe la hoja '5414241'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 1,
+      "descripcion": "KIT LIMPIEZA BOQUILLAS USA TOOLS TC-08W",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 2,
+      "descripcion": "JUEGO DESTORNILLADORES RELOJERIA",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 3,
+      "descripcion": "MACHUELO 1/2\" UNC",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 4,
+      "descripcion": "ADAPTADOR 1/2 A 3/4, URREA, 7652",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5413975,
+      "item": 5,
+      "descripcion": "JUEGO LLAVES ALLEN EKLIND 33910",
+      "motivo": "Ya existe la hoja '5413975'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5413976,
+      "item": 1,
+      "descripcion": "SERVICE KIT ALFA LAVAL 55856403",
+      "motivo": "Ya existe la hoja '5413976'"
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "licitacion": 5413976,
+      "item": 2,
+      "descripcion": "CUBO MEP C5C0526",
+      "motivo": "Ya existe la hoja '5413976'"
+    },
+    {
+      "archivo_word": "Texto pegado 5",
+      "licitacion": 5414239,
+      "item": 1,
+      "descripcion": "LIJA AGUA 320",
+      "motivo": "Ya existe la hoja '5414239'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5414238,
+      "item": 1,
+      "descripcion": "BOTA CAUCHO PUNTERA PLATINA T.40",
+      "motivo": "Ya existe la hoja '5414238'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5414238,
+      "item": 2,
+      "descripcion": "BOTA CAUCHO PUNTERA PLATINA T.42",
+      "motivo": "Ya existe la hoja '5414238'"
+    },
+    {
+      "archivo_word": "Texto pegado 6",
+      "licitacion": 5414238,
+      "item": 3,
+      "descripcion": "BOTA CAUCHO PUNTERA PLATINA T.41",
+      "motivo": "Ya existe la hoja '5414238'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5414201,
+      "item": 1,
+      "descripcion": "CORNETA PARA CARRO 24 VDC",
+      "motivo": "Ya existe la hoja '5414201'"
+    },
+    {
+      "archivo_word": "Texto pegado 7",
+      "licitacion": 5414201,
+      "item": 2,
+      "descripcion": "BATERIA 4D1300 MAC ARRANQUE 1300A",
+      "motivo": "Ya existe la hoja '5414201'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5414208,
+      "item": 1,
+      "descripcion": "TARJETA DIVISOR DE SEÑAL ELECTRONICA",
+      "motivo": "Ya existe la hoja '5414208'"
+    },
+    {
+      "archivo_word": "Texto pegado 8",
+      "licitacion": 5414208,
+      "item": 2,
+      "descripcion": "MODULO ENTRADA ANALOG BMX AMI 0810",
+      "motivo": "Ya existe la hoja '5414208'"
+    },
+    {
+      "archivo_word": "Texto pegado 9",
+      "licitacion": 5413941,
+      "item": 1,
+      "descripcion": "TRANSF CORRIENTE LOVATO LOV0685",
+      "motivo": "Ya existe la hoja '5413941'"
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "licitacion": 5413937,
+      "item": 1,
+      "descripcion": "SULFATO DE COBRE.",
+      "motivo": "Ya existe la hoja '5413937'"
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "licitacion": 5413937,
+      "item": 2,
+      "descripcion": "FUNDENTE;REPRORUBBE;P/OBTENER MUE",
+      "motivo": "Ya existe la hoja '5413937'"
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "licitacion": 5413937,
+      "item": 3,
+      "descripcion": "PATRON PARA GALGA DE PASO REF:1001(8RD)",
+      "motivo": "Ya existe la hoja '5413937'"
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "licitacion": 5413937,
+      "item": 4,
+      "descripcion": "PATRON PARA GALGA DE PASO REF:1001(8RD)",
+      "motivo": "Ya existe la hoja '5413937'"
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "licitacion": 5413937,
+      "item": 5,
+      "descripcion": "BLOQUE PATRON SRM 1763A",
+      "motivo": "Ya existe la hoja '5413937'"
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "licitacion": 5413937,
+      "item": 6,
+      "descripcion": "PATRON PARA GALGA DE PASO REF:1001(8RD)",
+      "motivo": "Ya existe la hoja '5413937'"
+    },
+    {
+      "archivo_word": "Texto pegado 10",
+      "licitacion": 5413937,
+      "item": 7,
+      "descripcion": "PATRON PARA GALGA DE PASO REF:1001(8RD)",
+      "motivo": "Ya existe la hoja '5413937'"
+    }
+  ]
+}

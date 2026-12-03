@@ -1,0 +1,128 @@
+{
+  "fecha_ejecucion": "10/13/2026 10:28:32 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2",
+    "Texto pegado 3",
+    "Texto pegado 4"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261013-102832.xlsx",
+  "hojas_creadas": [
+    "5404126"
+  ],
+  "words_generados": [
+    "5404126.docx"
+  ],
+  "total_agregados": 2,
+  "total_omitidos": 8,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 4",
+      "hoja": "5404126",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404126,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "BOMBAS",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/18/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "MOTOBOMBA NIPPON OIL PUMPS TOP-2MY750",
+        "P": "42013931 - BOMBA OTRO TIPO; TIPO DE BOMBA: ENGRANES; PRESION MAXIMA DE TRABAJO: 3 M PA; CAUDAL: 7.2 L/MIN; FLUIDOS: LUBE OIL; MOTOR DE INDUCCION DE 3 FASES , TYPE FELQ-8T, 0.75 KW, 4 POLOS, CLASE E, VOLTAJE 440, HZ 60, AMP. 1.55 , RPM 1730,; NIPPON OIL PUMPS; FABRICANTE 1: NIPPON OIL PUMP; N-PARTE 1: TOP2MY 750-204 HBMG",
+        "MATERIAL": 42013931,
+        "BRAND": "NIPPON OIL PUMP",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 4",
+      "hoja": "5404126",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "10/13/2026",
+        "Fecha solicitud": "10/12/2026",
+        "No. de Licitacion": 5404126,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "BOMBAS",
+        "Fecha de cierre": "10/16/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/18/2027",
+        "Comprador": "Marianita GIRALDO",
+        "DESCRIPTION SHORT": "O-RING PRP158 Ø120.32X2.62 EOV 8-200",
+        "P": "71722223 - Repuesto para bomba; COMPONENTE: JUNTA TORICA; MODELO DE BOMBA: EOV 8-200 SG LB4B; Marca 1: TURO; N-parte 1: 000120060",
+        "MATERIAL": 71722223,
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 1,
+      "descripcion": "METRIC TAP/DIE SET, RAW STEEL, 41 PIECES",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 2,
+      "descripcion": "BIT ALLEN 6 MM SLOKY 0-TPK-B03-H060-50-X",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 3,
+      "descripcion": "DESTORNILLADOR PALA 3/8\"X10\"",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 4,
+      "descripcion": "JUEGO COPAS 4MM-13MM 18 PZS STANLEY",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5404066,
+      "item": 5,
+      "descripcion": "JUEGO LLAVES MIXTAS MM",
+      "motivo": "Ya existe la hoja '5404066'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5404241,
+      "item": 1,
+      "descripcion": "GASKET V/V ADMI AIRE DENAIR 1507005088",
+      "motivo": "Ya existe la hoja '5404241'"
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "licitacion": 5404241,
+      "item": 2,
+      "descripcion": "GASKET;COMP TORNI;DENAIR 1507005116",
+      "motivo": "Ya existe la hoja '5404241'"
+    },
+    {
+      "archivo_word": "Texto pegado 3",
+      "licitacion": 5404284,
+      "item": 1,
+      "descripcion": "REFRIGERANTE GULF",
+      "motivo": "Ya existe la hoja '5404284'"
+    }
+  ]
+}

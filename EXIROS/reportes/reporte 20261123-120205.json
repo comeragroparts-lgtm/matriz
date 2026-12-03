@@ -1,0 +1,60 @@
+{
+  "fecha_ejecucion": "11/23/2026 12:02:05 PM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261123-120205.xlsx",
+  "hojas_creadas": [
+    "5424895"
+  ],
+  "words_generados": [
+    "5424893.docx",
+    "5424895.docx"
+  ],
+  "words_procesados": [
+    "5424893.docx",
+    "5424895.docx"
+  ],
+  "words_eliminados": [],
+  "imagenes": 2,
+  "total_agregados": 1,
+  "total_omitidos": 1,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5424895",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/23/2026",
+        "Fecha solicitud": "11/23/2026",
+        "No. de Licitacion": 5424895,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "RESISTENCIAS",
+        "Fecha de cierre": "11/27/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/10/2027",
+        "Comprador": "JUAN CAMILO DUQUE VALENCIA",
+        "DESCRIPTION SHORT": "BLEEDER RESISTOR ABB 3HAC032586-001",
+        "P": "RESISTOR DE FRENADO DINAMICO; BRAKE RESISTOR BLEEDER FOR IRC5 ROBOTS ABB TYPE DESIGNATION: 54X13,5X5; FABRICANTE 1: ABB; N-PARTE 1: 3HAC032586-001",
+        "BRAND": "ABB",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5424893,
+      "item": 1,
+      "descripcion": "CARRO TOMACORRIENTE TO-4X35 A",
+      "motivo": "Ya existe la hoja '5424893'"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "fecha_ejecucion": "11/09/2026 08:18:56 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1"
+  ],
+  "estado": "guardado",
+  "respaldo": "Copia de EXIROS (005) - respaldo 20261109-081856.xlsx",
+  "hojas_creadas": [
+    "5418640"
+  ],
+  "words_generados": [
+    "5418640.docx"
+  ],
+  "imagenes": 1,
+  "total_agregados": 4,
+  "total_omitidos": 0,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5418640",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418640,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "MATERIALES ABRASIVOS",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/25/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "LIJA AGUA 320",
+        "P": "72117897 - Hoja abrasiva; GRANO: 320; ANCHO: 9 \"; LONGITUD: 11 \"; DORSO: PAPEL IMPERMEABLE; MINERAL: CARBURO DE SILICIO NEGRO; ADHESIVO: RESINA SOBRE RESINA; LIJA DE AGUA",
+        "MATERIAL": 72117897,
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5418640",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418640,
+        "Cliente": "TxAtlantico/Pl. Atlantico",
+        "Nombre petición": "MATERIALES ABRASIVOS",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/20/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "REFERENCE": "CHARGER R822",
+        "DESCRIPTION SHORT": "FLAPPER WHEEL;4 IN;RUED Y DISC",
+        "P": "72143289 - RUEDA Y DISCO ABRASIVO; TIPO: FLAPPER WHEEL; DIAMETRO: 4 IN; BARRENO: 5/ 8 IN; ABRASIVO: ZIRCONIA ABRASIVE; GRANO: 40 GRIT; VELOCIDAD MAXIMA: 153 00 RPM; FABRICANTE 1: NORTON; N-PARTE 1: 66261119264; MODELO 1: CHARGER R822",
+        "MATERIAL": 72143289,
+        "BRAND": "NORTON",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5418640",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418640,
+        "Cliente": "Km 2 vía Termales - Manizales - Colombia",
+        "Nombre petición": "MATERIALES ABRASIVOS",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "11/25/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "LIJA AGUA 400",
+        "P": "72117898 - HOJA ABRASIVA; GRANO: 400; ANCHO: 9 IN; LONGITUD: 11 IN; DORSO: PAPEL IM PERMEABLE; MINERAL: CARBURO DE SILICIO NEGRO; ADHESIVO: RESINA SOBRE RES INA; LIJA DE AGUA",
+        "MATERIAL": 72117898,
+        "QUANTITY": 5,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 1",
+      "hoja": "5418640",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "11/09/2026",
+        "Fecha solicitud": "11/09/2026",
+        "No. de Licitacion": 5418640,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "MATERIALES ABRASIVOS",
+        "Fecha de cierre": "11/13/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "12/20/2026",
+        "Comprador": "RAFAEL JOSE NARVAEZ",
+        "DESCRIPTION SHORT": "DISCO FLAPPER GR 80 4-1/2\"X7/8\" 15R458",
+        "P": "55035401 - DISCO DE PAPEL ABRASIVO; GRANO: 80; DIAMETRO: 4-1/2 IN; DORSO: PLASTICO MATERIAL ABRASIVO: ZIRCONIO; LIGA: RESINA; VELOCIDAD MAXIMA: 13300 RPM AGUJERO: 7/8\"; FABRICANTE 1: WALTER; N-PARTE 1: 15-R 458",
+        "MATERIAL": 55035401,
+        "BRAND": "WALTER",
+        "QUANTITY": 4,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": []
+}

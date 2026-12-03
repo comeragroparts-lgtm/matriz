@@ -1,0 +1,46 @@
+{
+  "fecha_ejecucion": "09/29/2026 02:01:58 PM",
+  "plantilla": "Formato comercial procesos de licitación.docx",
+  "planos": [
+    "plano.docx",
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "total_generados": 2,
+  "total_omitidos": 1,
+  "generados": [
+    {
+      "plano": "plano.docx",
+      "proceso": "OSCBT-0670-2026",
+      "archivo": "Formato comercial - OSCBT-0670-2026.docx",
+      "datos": {
+        "Cliente/ Razón social": "Aguas de Cartagena",
+        "Número del proceso / licitación": "OSCBT-0670-2026",
+        "Nombre del proceso": "SUMINISTRO DE SET GAVETERO ORGANIZADORES DE 8 PZA",
+        "Fecha y hora límite de entrega": "28 de Septiembre del 2026 / 13:00:00",
+        "Fecha límite para preguntas": "28 de Septiembre del 2026 / 13:00:00",
+        "Nombre comprador": "Juan Camilo Quijano Sanin"
+      }
+    },
+    {
+      "plano": "Texto pegado 1",
+      "proceso": "OSCBT-0681-2026",
+      "archivo": "Formato comercial - OSCBT-0681-2026.docx",
+      "datos": {
+        "Cliente/ Razón social": "Aguas de Cartagena",
+        "Número del proceso / licitación": "OSCBT-0681-2026",
+        "Nombre del proceso": "SUMINISTRO DE TORNILLERIA EN ACERO INOXIDABLE",
+        "Fecha y hora límite de entrega": "2 de Octubre del 2026 / 13:00:00",
+        "Fecha límite para preguntas": "2 de Octubre del 2026 / 13:00:00",
+        "Nombre comprador": "Juan Camilo Quijano Sanin"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "plano": "Texto pegado 2",
+      "proceso": "OSCBT-0681-2026",
+      "motivo": "Ya existe 'Formato comercial - OSCBT-0681-2026.docx'"
+    }
+  ]
+}

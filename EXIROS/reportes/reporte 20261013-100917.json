@@ -1,0 +1,26 @@
+{
+  "fecha_ejecucion": "10/13/2026 10:09:17 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "5396339.docx",
+    "PLANO.docx"
+  ],
+  "estado": "sin cambios",
+  "respaldo": null,
+  "hojas_creadas": [],
+  "words_generados": [
+    "5396285.docx"
+  ],
+  "total_agregados": 0,
+  "total_omitidos": 1,
+  "agregados": [],
+  "omitidos": [
+    {
+      "archivo_word": "PLANO.docx",
+      "licitacion": 5396285,
+      "item": 1,
+      "descripcion": "TORQUIMETRO TRUENO URREA 6016",
+      "motivo": "Ya existe la hoja '5396285'"
+    }
+  ]
+}

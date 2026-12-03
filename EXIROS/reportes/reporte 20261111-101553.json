@@ -1,0 +1,177 @@
+{
+  "fecha_ejecucion": "11/11/2026 10:15:53 AM",
+  "excel": "Copia de EXIROS (005).xlsx",
+  "archivos_word": [
+    "Texto pegado 1",
+    "Texto pegado 2"
+  ],
+  "estado": "error: el Excel estaba abierto, no se guardó nada",
+  "respaldo": null,
+  "hojas_creadas": [
+    "5419681"
+  ],
+  "words_generados": [
+    "5419612.docx",
+    "5419681.docx"
+  ],
+  "imagenes": 4,
+  "total_agregados": 6,
+  "total_omitidos": 1,
+  "agregados": [
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5419681",
+      "fila": 2,
+      "item_word": 1,
+      "datos": {
+        "Item": 1,
+        "Fecha de descarga": "11/11/2026",
+        "Fecha solicitud": "11/11/2026",
+        "No. de Licitacion": 5419681,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "OTRAS MANGUERAS",
+        "Fecha de cierre": "11/17/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/10/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "DISPOSITIVO ANTILATIGO DPCCS01303221",
+        "P": "45062215 - VAINA PROTECTORA PARA MANGUERA; COMPONENTE: DISPOSITIVO ANTILATIGO; TALL A/MEDIDA: 490 MM DE LARGO; PARA DIAMETROS DE MANGUERA DE 1/2\" A 1-1/4\"; MATERIAL: ACERO ZINCADO; FABRICANTE 1: DISTRIVED; N-PARTE 1: DPCCS01303221",
+        "MATERIAL": 45062215,
+        "BRAND": "DISTRIVED",
+        "QUANTITY": 60,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5419681",
+      "fila": 3,
+      "item_word": 2,
+      "datos": {
+        "Item": 2,
+        "Fecha de descarga": "11/11/2026",
+        "Fecha solicitud": "11/11/2026",
+        "No. de Licitacion": 5419681,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "OTRAS MANGUERAS",
+        "Fecha de cierre": "11/17/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "02/11/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "ALTA PRESION DN8 MM KARCHER 6.110-",
+        "P": "45085893 - MANGUERA; TIPO: DE INALTA PRESIUNE; DIAMETRO INTERIOR NOMINAL: DN8 MM; F ORMA RACORD \"A\": M22 X 1.5; CARACTERISTICA RACORD \"A\": XXXEASY LOCK; FOR MA RACORD \"B\": M22 X 1.5; CARACTERISTICA RACORD \"B\": XXXEASY LOCK; LONGI TUD: 10 M; PRESION MAXIMA DE TRABAJO: 315 BAR; Con conector de pistola AVS rotativo patentado y acoplamiento manual; FABRICANTE 1: KARCHER; N-PARTE 1: 6.110-031.0",
+        "MATERIAL": 45085893,
+        "BRAND": "KARCHER",
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5419681",
+      "fila": 4,
+      "item_word": 3,
+      "datos": {
+        "Item": 3,
+        "Fecha de descarga": "11/11/2026",
+        "Fecha solicitud": "11/11/2026",
+        "No. de Licitacion": 5419681,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "OTRAS MANGUERAS",
+        "Fecha de cierre": "11/17/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/10/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "MANGUERA HIDRAULICA 3/8''X900MM",
+        "P": "45061987 - MANGUERA; TIPO: MEDIA PRESIÓN; DIAMETRO INTERIOR NOMINAL: 3/8 IN; FORMA RACORD \"A\": RECTO HEMBRA 06-06; FORMA RACORD \"B\": RECTO HEMBRA 06-06; LO NGITUD: 900 MM; PRESION MAXIMA DE TRABAJO: 2000 PSI; MATERIAL MANGUERA: TUBO INTERIOR TEFLON, CUBIERTA CON TRENZA EN ACERO INOXIDABLE; NORMA: SA E 100R14",
+        "MATERIAL": 45061987,
+        "QUANTITY": 15,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5419681",
+      "fila": 5,
+      "item_word": 4,
+      "datos": {
+        "Item": 4,
+        "Fecha de descarga": "11/11/2026",
+        "Fecha solicitud": "11/11/2026",
+        "No. de Licitacion": 5419681,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "OTRAS MANGUERAS",
+        "Fecha de cierre": "11/17/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/10/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "MANGUERA HIDRAULICA 3/8''X900MM",
+        "P": "45061987 - MANGUERA; TIPO: MEDIA PRESIÓN; DIAMETRO INTERIOR NOMINAL: 3/8 IN; FORMA RACORD \"A\": RECTO HEMBRA 06-06; FORMA RACORD \"B\": RECTO HEMBRA 06-06; LO NGITUD: 900 MM; PRESION MAXIMA DE TRABAJO: 2000 PSI; MATERIAL MANGUERA: TUBO INTERIOR TEFLON, CUBIERTA CON TRENZA EN ACERO INOXIDABLE; NORMA: SA E 100R14",
+        "MATERIAL": 45061987,
+        "QUANTITY": 9,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5419681",
+      "fila": 6,
+      "item_word": 5,
+      "datos": {
+        "Item": 5,
+        "Fecha de descarga": "11/11/2026",
+        "Fecha solicitud": "11/11/2026",
+        "No. de Licitacion": 5419681,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "OTRAS MANGUERAS",
+        "Fecha de cierre": "11/17/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/13/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "MANGA FLEXIBLE DE 2.1/2\" X 12\" NPT.",
+        "P": "45030977 - MANGUERA ENSAMBLADA METALICA; MANGA FLEXIBLE DE 2.1/2\" X 12\" NPT.",
+        "MATERIAL": 45030977,
+        "QUANTITY": 1,
+        "Unit of measure": "PZA - Piece"
+      }
+    },
+    {
+      "archivo_word": "Texto pegado 2",
+      "hoja": "5419681",
+      "fila": 7,
+      "item_word": 6,
+      "datos": {
+        "Item": 6,
+        "Fecha de descarga": "11/11/2026",
+        "Fecha solicitud": "11/11/2026",
+        "No. de Licitacion": 5419681,
+        "Cliente": "Tenaris Tubocaribe",
+        "Planta": "Cartagena",
+        "Nombre petición": "OTRAS MANGUERAS",
+        "Fecha de cierre": "11/17/2026",
+        "Hora de cierre": "12:00 PM",
+        "FECHA DE COMPROMISO": "01/13/2027",
+        "Comprador": "Oswaldo RIBON",
+        "DESCRIPTION SHORT": "MANGA FLEXIBLE DE 2.1/2\" X 12\" NPT.",
+        "P": "45030977 - MANGUERA ENSAMBLADA METALICA; MANGA FLEXIBLE DE 2.1/2\" X 12\" NPT.",
+        "MATERIAL": 45030977,
+        "QUANTITY": 2,
+        "Unit of measure": "PZA - Piece"
+      }
+    }
+  ],
+  "omitidos": [
+    {
+      "archivo_word": "Texto pegado 1",
+      "licitacion": 5419612,
+      "item": 1,
+      "descripcion": "EXTENSION ELECTRICA USO RUDO 10 M 3XC16",
+      "motivo": "Ya existe la hoja '5419612'"
+    }
+  ]
+}
