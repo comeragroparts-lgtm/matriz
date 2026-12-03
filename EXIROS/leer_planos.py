@@ -33,9 +33,9 @@ from openpyxl.utils import column_index_from_string, get_column_letter
 
 # Carpeta de trabajo (Excel, plantillas, SUPLOS...): la del .exe si está empaquetado, o la raíz del proyecto
 CARPETA = Path(sys.executable if getattr(sys, "frozen", False) else __file__).resolve().parent
-if getattr(sys, "frozen", False) and CARPETA.name.lower() == "dist" and (CARPETA.parent / "plantillas").exists():
+if getattr(sys, "frozen", False) and CARPETA.name.lower() == "dist" and (CARPETA.parent / "templates").exists():
     CARPETA = CARPETA.parent
-elif not getattr(sys, "frozen", False) and CARPETA.name.upper() == "EXIROS" and (CARPETA.parent / "plantillas").exists():
+elif not getattr(sys, "frozen", False) and CARPETA.name.upper() == "EXIROS" and (CARPETA.parent / "templates").exists():
     CARPETA = CARPETA.parent
 RESPALDOS = CARPETA / "apps" / "app_exiros" / "respaldos"
 REPORTES = CARPETA / "apps" / "app_exiros" / "reportes"
