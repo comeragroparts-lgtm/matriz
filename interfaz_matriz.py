@@ -652,7 +652,9 @@ class InterfazMatriz(tk.Tk):
         self.footer_lbl = tk.Label(self, bd=0, highlightthickness=0, bg="#002A66")
         self.footer_lbl.pack(fill="x", side="bottom")
 
-        self._renderizar_todo(self.ancho, self.alto)
+        # Renderizar después de que la ventana esté lista (evita problemas de tamaño)
+        self.after(10, lambda: self._renderizar_todo(self.ancho, self.alto))
+        
         self.bind("<Configure>", self._al_redimensionar)
         self.bind("<Escape>", lambda _e: self.cerrar_ayuda() if self._ayuda_activa else None)
         self.bind("<Right>", lambda _e: self._mover_ayuda(1) if self._ayuda_activa else None)
@@ -676,11 +678,17 @@ class InterfazMatriz(tk.Tk):
         if evento.widget is not self:
             return
         nuevo_tam = (evento.width, evento.height)
-        if nuevo_tam == self._ultimo_tam or evento.width < 400 or evento.height < 300:
+        # Ignorar cambios pequeños (menos de 20px) para evitar re-renders constantes
+        if self._ultimo_tam != (0, 0):
+            diff_w = abs(evento.width - self._ultimo_tam[0])
+            diff_h = abs(evento.height - self._ultimo_tam[1])
+            if diff_w < 20 and diff_h < 20:
+                return
+        if evento.width < 400 or evento.height < 300:
             return
         if self._resize_job is not None:
             self.after_cancel(self._resize_job)
-        self._resize_job = self.after(70, lambda w=evento.width, h=evento.height: self._renderizar_todo(w, h))
+        self._resize_job = self.after(150, lambda w=evento.width, h=evento.height: self._renderizar_todo(w, h))
 
     def _renderizar_todo(self, ancho: int, alto: int):
         self._resize_job = None

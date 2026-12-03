@@ -1,13 +1,13 @@
 {
-  "version": "1.5.7",
+  "version": "1.5.8",
   "fecha": "2024-12-03",
   "modulo": "Interfaz Matriz",
   "cambios": [
-    "⚡ MEGA optimización: app abre instantáneamente",
-    "🧵 Verificación actualizaciones en background (thread)",
-    "⏱️ Timeout reducido 5s → 3s para GitHub",
-    "🚀 Delay inicio verificación: 2s → 5s",
-    "✅ UI nunca se bloquea al verificar actualizaciones"
+    "⚡ Render inicial con delay de 10ms (ventana lista primero)",
+    "🎯 Redimensionado solo si cambio >20px (evita re-renders)",
+    "⏱️ Delay redimensionado 70ms → 150ms (más estable)",
+    "🖼️ Iconos y botones tamaño consistente",
+    "✅ Fix botones sobrepuestos al iniciar"
   ],
   "dependencias": {
     "exiros": "1.0.0",
