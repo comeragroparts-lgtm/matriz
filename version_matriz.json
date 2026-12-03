@@ -1,11 +1,11 @@
 {
-  "version": "1.4.1",
-  "fecha": "2024-12-01",
+  "version": "1.5.0",
+  "fecha": "2024-12-03",
   "modulo": "Interfaz Matriz",
   "cambios": [
-    "🧪 TEST: Validación completa de actualización automática",
-    "✅ Sistema de actualización FUNCIONAL con repositorio público",
-    "📌 Si ves 'v1.4.1' en footer, la actualización funcionó perfectamente"
+    "✅ Restaurado sistema de ayuda ORIGINAL del usuario",
+    "🔄 Vuelto a la versión que funcionaba bien antes",
+    "📦 Actualizador funcional preservado (v1.2.0)"
   ],
   "dependencias": {
     "exiros": "1.0.0",

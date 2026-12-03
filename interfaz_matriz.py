@@ -792,12 +792,6 @@ class InterfazMatriz(tk.Tk):
     def _construir_footer(self, ancho: int):
         f_alto = 52
         fondo_pil = crear_banner_azul(ancho, f_alto, es_header=False)
-        
-        # Agregar texto de versión
-        draw = ImageDraw.Draw(fondo_pil)
-        f_version = fuente_sistema(9, bold=False)
-        draw.text((ancho - 100, 20), "v1.4.1", font=f_version, fill=(255, 255, 255, 180))
-        
         foto = self._guardar_tk(fondo_pil)
         self.footer_lbl.configure(image=foto)
 
@@ -827,12 +821,7 @@ class InterfazMatriz(tk.Tk):
 
     def verificar_actualizaciones(self):
         """Verificar y aplicar actualizaciones de todo el sistema"""
-        print("=" * 60)
-        print("DEBUG: Bot├│n 'Actualizar Sistema' presionado")
-        print("=" * 60)
-        
         if actualizador_matriz is None:
-            print("ERROR: actualizador_matriz es None")
             messagebox.showerror(
                 "Error",
                 "No se encontr├│ el m├│dulo de actualizaci├│n.\n"
@@ -841,16 +830,11 @@ class InterfazMatriz(tk.Tk):
             return
         
         try:
-            print("Llamando a actualizador_matriz.verificar_y_actualizar()...")
             actualizador_matriz.verificar_y_actualizar(self)
-            print("Funci├│n completada sin errores")
         except Exception as e:
-            import traceback
-            print("ERROR en verificar_actualizaciones:")
-            print(traceback.format_exc())
             messagebox.showerror(
                 "Error",
-                f"Ocurri├│ un error al verificar actualizaciones:\n{e}\n\nVer consola para detalles."
+                f"Ocurri├│ un error al verificar actualizaciones:\n{e}"
             )
 
     def _mover_ayuda(self, delta: int):
