@@ -1,13 +1,14 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "fecha": "2024-12-03",
   "modulo": "Interfaz Matriz",
   "cambios": [
-    "🎨 Pantalla de carga profesional agregada",
-    "⚡ Splash screen se muestra inmediatamente al abrir",
-    "📊 Barra de progreso animada durante carga",
-    "✅ Ventana principal solo aparece cuando está 100% lista",
-    "🎯 Iconos y botones siempre en tamaño correcto desde inicio"
+    "🧹 Limpieza profesional del proyecto",
+    "📝 ARQUITECTURA.md creado (documentación estructura)",
+    "🔒 .gitignore mejorado y organizado por secciones",
+    "🗑️ Eliminados archivos test_*.py",
+    "🗑️ Eliminados backups y archivos temporales",
+    "✅ Proyecto listo para producción"
   ],
   "dependencias": {
     "exiros": "1.0.0",
