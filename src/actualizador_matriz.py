@@ -488,29 +488,35 @@ class VentanaActualizacion(tk.Toplevel):
         self.grab_set()
     
     def _crear_ui(self):
-        # Header
-        header = tk.Frame(self, bg="#002A66", height=70)
+        # Header con gradiente visual mejorado
+        header = tk.Frame(self, bg="#1E3A8A", height=80)  # Azul más intenso
         header.pack(fill="x")
         header.pack_propagate(False)
         
-        tk.Label(header, text="🔄 Actualizaciones del Sistema", 
-                 font=("Segoe UI", 16, "bold"), bg="#002A66", fg="white"
-                 ).pack(pady=20)
+        # Título con emoji más grande
+        tk.Label(header, text="✨ Actualizaciones Disponibles", 
+                 font=("Segoe UI", 18, "bold"), bg="#1E3A8A", fg="white"
+                 ).pack(pady=25)
         
-        # Contenido
-        contenido = tk.Frame(self, bg="#F5F5F5", padx=30, pady=20)
+        # Contenido con fondo mejorado
+        contenido = tk.Frame(self, bg="#F8FAFC", padx=30, pady=20)  # Fondo más claro
         contenido.pack(fill="both", expand=True)
         
-        tk.Label(contenido, text="Selecciona los módulos que deseas actualizar:", 
-                 font=("Segoe UI", 11, "bold"), bg="#F5F5F5", fg="#333333"
+        # Subtítulo con estilo mejorado
+        tk.Label(contenido, text="💡 Selecciona lo que deseas actualizar:", 
+                 font=("Segoe UI", 12, "bold"), bg="#F8FAFC", fg="#1E293B"
                  ).pack(anchor="w", pady=(0, 15))
         
-        # Frame con scroll para módulos
-        canvas_frame = tk.Frame(contenido, bg="white", relief="solid", bd=1)
+        # Frame con scroll para módulos - diseño mejorado
+        canvas_frame = tk.Frame(contenido, bg="white", relief="flat", bd=0)
         canvas_frame.pack(fill="both", expand=True, pady=(0, 20))
         
-        canvas = tk.Canvas(canvas_frame, bg="white", highlightthickness=0)
-        scrollbar = tk.Scrollbar(canvas_frame, orient="vertical", command=canvas.yview)
+        # Agregar sombra visual con borde
+        shadow_frame = tk.Frame(canvas_frame, bg="#CBD5E1", bd=0)
+        shadow_frame.pack(fill="both", expand=True, padx=1, pady=1)
+        
+        canvas = tk.Canvas(shadow_frame, bg="white", highlightthickness=0)
+        scrollbar = tk.Scrollbar(shadow_frame, orient="vertical", command=canvas.yview)
         scrollable_frame = tk.Frame(canvas, bg="white")
         
         scrollable_frame.bind(
@@ -534,78 +540,126 @@ class VentanaActualizacion(tk.Toplevel):
         for actualizacion in self.actualizador.actualizaciones_disponibles:
             self._crear_tarjeta_modulo(scrollable_frame, actualizacion)
         
-        # Botones
-        frame_botones = tk.Frame(contenido, bg="#F5F5F5")
+        # Botones con diseño moderno
+        frame_botones = tk.Frame(contenido, bg="#F8FAFC")
         frame_botones.pack(fill="x")
         
+        # Botón Cancelar con hover effect
+        btn_cancelar = tk.Button(
+            frame_botones, text="✖ Cancelar", 
+            font=("Segoe UI", 10, "bold"), bg="#F1F5F9", fg="#64748B",
+            command=self.destroy, cursor="hand2", padx=20, pady=10, 
+            relief="flat", bd=0, activebackground="#E2E8F0"
+        )
+        btn_cancelar.pack(side="right", padx=(10, 0))
+        
+        # Botón Actualizar con color VERDE MODERNO para validar cambios
         self.btn_actualizar = tk.Button(
-            frame_botones, text="⬇ Actualizar Seleccionados", 
-            font=("Segoe UI", 11, "bold"), bg="#002A66", fg="white",
-            command=self.iniciar_actualizacion, cursor="hand2", padx=25, pady=12, relief="flat"
+            frame_botones, text="⚡ Actualizar Seleccionados", 
+            font=("Segoe UI", 11, "bold"), bg="#10B981", fg="white",  # VERDE ESMERALDA
+            command=self.iniciar_actualizacion, cursor="hand2", 
+            padx=25, pady=12, relief="flat", bd=0, 
+            activebackground="#059669"  # Verde más oscuro al hacer clic
         )
         self.btn_actualizar.pack(side="right")
-        
-        tk.Button(
-            frame_botones, text="Cancelar", 
-            font=("Segoe UI", 10), bg="white", fg="#666666",
             command=self.destroy, cursor="hand2", padx=20, pady=10, relief="solid", bd=1
         ).pack(side="right", padx=(0, 10))
     
     def _crear_tarjeta_ejecutable(self, parent, info_exe):
-        """Crear tarjeta especial para actualización del ejecutable"""
-        frame = tk.Frame(parent, bg="white", relief="solid", bd=2)
+        """Crear tarjeta especial para actualización del ejecutable - DISEÑO MEJORADO"""
+        frame = tk.Frame(parent, bg="white", relief="flat", bd=0)
         frame.pack(fill="x", padx=10, pady=10)
         
-        # Header especial para ejecutable
-        header_frame = tk.Frame(frame, bg="#D97706")  # Color naranja/dorado para destacar
+        # Borde con color degradado
+        border_frame = tk.Frame(frame, bg="#FB923C", bd=0)  # Naranja más vibrante
+        border_frame.pack(fill="both", expand=True)
+        
+        inner_frame = tk.Frame(border_frame, bg="white")
+        inner_frame.pack(fill="both", expand=True, padx=3, pady=3)
+        
+        # Header con gradiente visual
+        header_frame = tk.Frame(inner_frame, bg="#F97316")  # Naranja brillante
         header_frame.pack(fill="x")
         
-        tk.Label(
-            header_frame, text="⚡ ACTUALIZACIÓN DEL SISTEMA COMPLETO (.EXE)", 
-            font=("Segoe UI", 12, "bold"), bg="#D97706", fg="white"
-        ).pack(pady=12, padx=15)
+        header_content = tk.Frame(header_frame, bg="#F97316")
+        header_content.pack(fill="x", padx=20, pady=15)
         
-        # Versiones
-        info_frame = tk.Frame(frame, bg="#FFF7ED", padx=15, pady=12)
+        tk.Label(
+            header_content, text="⚡", 
+            font=("Segoe UI", 28), bg="#F97316", fg="white"
+        ).pack(side="left", padx=(0, 10))
+        
+        tk.Label(
+            header_content, 
+            text="ACTUALIZACIÓN DEL SISTEMA COMPLETO", 
+            font=("Segoe UI", 13, "bold"), bg="#F97316", fg="white"
+        ).pack(side="left")
+        
+        # Versiones con diseño moderno
+        info_frame = tk.Frame(inner_frame, bg="#FFF7ED", padx=20, pady=15)
         info_frame.pack(fill="x")
         
         v_local = self.actualizador.versiones_locales["matriz"]["version"]
         v_remota = info_exe['version']
         
-        tk.Label(
-            info_frame, 
-            text=f"🔄 Nueva versión del ejecutable disponible: v{v_local} → v{v_remota}", 
-            font=("Segoe UI", 10, "bold"), bg="#FFF7ED", fg="#92400E"
-        ).pack(anchor="w", pady=(0, 8))
+        # Versión actual y nueva en una fila
+        version_row = tk.Frame(info_frame, bg="#FFF7ED")
+        version_row.pack(fill="x", pady=(0, 10))
         
         tk.Label(
+            version_row, 
+            text=f"📦 Nueva versión disponible:", 
+            font=("Segoe UI", 11, "bold"), bg="#FFF7ED", fg="#C2410C"
+        ).pack(side="left")
+        
+        tk.Label(
+            version_row, 
+            text=f"  v{v_local}", 
+            font=("Segoe UI", 11), bg="#FFF7ED", fg="#78350F"
+        ).pack(side="left")
+        
+        tk.Label(
+            version_row, 
+            text=" → ", 
+            font=("Segoe UI", 14, "bold"), bg="#FFF7ED", fg="#EA580C"
+        ).pack(side="left")
+        
+        tk.Label(
+            version_row, 
+            text=f"v{v_remota}", 
+            font=("Segoe UI", 11, "bold"), bg="#FFF7ED", fg="#C2410C"
+        ).pack(side="left")
+        
+        # Info adicional
+        tk.Label(
             info_frame, 
-            text=f"📦 Tamaño: {info_exe['size'] / 1024 / 1024:.1f} MB", 
+            text=f"💾 Tamaño: {info_exe['size'] / 1024 / 1024:.1f} MB  •  📅 Publicado: {info_exe['published_at'][:10]}", 
             font=("Segoe UI", 9), bg="#FFF7ED", fg="#78350F"
         ).pack(anchor="w")
         
-        tk.Label(
-            info_frame, 
-            text=f"📅 Publicado: {info_exe['published_at'][:10]}", 
-            font=("Segoe UI", 9), bg="#FFF7ED", fg="#78350F"
-        ).pack(anchor="w")
-        
-        # Botón de actualización
-        btn_frame = tk.Frame(frame, bg="white", padx=15, pady=12)
+        # Botón de actualización con diseño destacado
+        btn_frame = tk.Frame(inner_frame, bg="white", padx=20, pady=15)
         btn_frame.pack(fill="x")
         
-        tk.Button(
-            btn_frame, text="⚡ Actualizar Sistema Completo", 
-            font=("Segoe UI", 10, "bold"), bg="#D97706", fg="white",
-            command=self.actualizar_ejecutable, cursor="hand2", 
-            padx=20, pady=10, relief="flat"
-        ).pack(side="right")
+        # Advertencia con icono
+        warning_frame = tk.Frame(btn_frame, bg="#FEF3C7", bd=0)
+        warning_frame.pack(fill="x", pady=(0, 10))
         
         tk.Label(
-            btn_frame, 
-            text="⚠️ Esto cerrará y reiniciará la aplicación", 
-            font=("Segoe UI", 8, "italic"), bg="white", fg="#DC2626"
-        ).pack(side="left")
+            warning_frame, 
+            text="⚠️  Esto cerrará y reiniciará la aplicación automáticamente", 
+            font=("Segoe UI", 9, "italic"), bg="#FEF3C7", fg="#92400E",
+            padx=10, pady=8
+        ).pack()
+        
+        # Botón grande y llamativo - COLOR MORADO para validar
+        tk.Button(
+            btn_frame, text="⚡ Actualizar Sistema Completo Ahora", 
+            font=("Segoe UI", 12, "bold"), bg="#8B5CF6", fg="white",  # MORADO VIBRANTE
+            command=self.actualizar_ejecutable, cursor="hand2", 
+            padx=30, pady=15, relief="flat", bd=0,
+            activebackground="#7C3AED"  # Morado más oscuro al hacer clic
+        ).pack()
     
     def _crear_tarjeta_modulo(self, parent, act):
         frame = tk.Frame(parent, bg="white", relief="solid", bd=1)
@@ -733,34 +787,68 @@ class VentanaActualizacion(tk.Toplevel):
             messagebox.showwarning("Sin Selección", "Selecciona al menos un módulo para actualizar")
             return
         
-        # Crear ventana de progreso
+        # Crear ventana de progreso - DISEÑO MEJORADO
         self.ventana_progreso = tk.Toplevel(self)
-        self.ventana_progreso.title("Actualizando...")
-        self.ventana_progreso.geometry("500x300")
+        self.ventana_progreso.title("🔄 Actualizando Sistema")
+        self.ventana_progreso.geometry("550x350")
         self.ventana_progreso.resizable(False, False)
-        self.ventana_progreso.configure(bg="#F5F5F5")
+        self.ventana_progreso.configure(bg="#F8FAFC")
         
         # Centrar
         self.ventana_progreso.update_idletasks()
-        x = (self.ventana_progreso.winfo_screenwidth() // 2) - (500 // 2)
-        y = (self.ventana_progreso.winfo_screenheight() // 2) - (300 // 2)
-        self.ventana_progreso.geometry(f"500x300+{x}+{y}")
+        x = (self.ventana_progreso.winfo_screenwidth() // 2) - (550 // 2)
+        y = (self.ventana_progreso.winfo_screenheight() // 2) - (350 // 2)
+        self.ventana_progreso.geometry(f"550x350+{x}+{y}")
+        
+        # Header con color
+        header = tk.Frame(self.ventana_progreso, bg="#10B981", height=60)  # Verde esmeralda
+        header.pack(fill="x")
+        header.pack_propagate(False)
         
         tk.Label(
-            self.ventana_progreso, text="Actualizando Módulos...", 
-            font=("Segoe UI", 14, "bold"), bg="#F5F5F5", fg="#333333"
-        ).pack(pady=20)
+            header, text="⚡ Actualizando Sistema", 
+            font=("Segoe UI", 16, "bold"), bg="#10B981", fg="white"
+        ).pack(pady=15)
         
+        # Contenido
+        content = tk.Frame(self.ventana_progreso, bg="#F8FAFC")
+        content.pack(fill="both", expand=True, padx=30, pady=30)
+        
+        # Icono animado grande
+        tk.Label(
+            content, text="🔄", 
+            font=("Segoe UI", 48), bg="#F8FAFC"
+        ).pack(pady=(0, 20))
+        
+        # Label de estado
         self.progreso_label = tk.Label(
-            self.ventana_progreso, text="Preparando...", 
-            font=("Segoe UI", 10), bg="#F5F5F5", fg="#666666"
+            content, text="Preparando actualización...", 
+            font=("Segoe UI", 11, "bold"), bg="#F8FAFC", fg="#1E293B"
         )
         self.progreso_label.pack(pady=10)
         
+        # Barra de progreso moderna
+        style = ttk.Style()
+        style.theme_use('clam')
+        style.configure("green.Horizontal.TProgressbar", 
+                       troughcolor='#E2E8F0',
+                       background='#10B981',  # Verde esmeralda
+                       bordercolor='#E2E8F0',
+                       lightcolor='#10B981',
+                       darkcolor='#059669')
+        
         self.progreso_bar = ttk.Progressbar(
-            self.ventana_progreso, length=400, mode='determinate'
+            content, length=450, mode='determinate',
+            style="green.Horizontal.TProgressbar"
         )
         self.progreso_bar.pack(pady=20)
+        
+        # Porcentaje
+        self.porcentaje_label = tk.Label(
+            content, text="0%", 
+            font=("Segoe UI", 10), bg="#F8FAFC", fg="#64748B"
+        )
+        self.porcentaje_label.pack()
         
         self.ventana_progreso.transient(self)
         self.ventana_progreso.grab_set()
@@ -781,8 +869,10 @@ class VentanaActualizacion(tk.Toplevel):
         for i, modulo in enumerate(self.modulos_seleccionados):
             print(f"\n[PKG] [{i+1}/{total_modulos}] Procesando: {MODULOS[modulo]['nombre']}")
             
+            porcentaje = int((i / total_modulos) * 100)
             self.progreso_label.config(text=f"Actualizando {MODULOS[modulo]['nombre']}...")
-            self.progreso_bar['value'] = (i / total_modulos) * 100
+            self.progreso_bar['value'] = porcentaje
+            self.porcentaje_label.config(text=f"{porcentaje}%")
             
             # Obtener versiones
             v_actual = self.actualizador.versiones_locales[modulo]["version"]
@@ -814,6 +904,8 @@ class VentanaActualizacion(tk.Toplevel):
             })
         
         self.progreso_bar['value'] = 100
+        self.porcentaje_label.config(text="100%")
+        self.progreso_label.config(text="✅ Actualización completada!")
         self.ventana_progreso.after(500, self.ventana_progreso.destroy)
         
         print("\n" + "=" * 70)
