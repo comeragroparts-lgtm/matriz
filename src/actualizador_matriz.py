@@ -544,7 +544,7 @@ class VentanaActualizacion(tk.Toplevel):
         frame_botones = tk.Frame(contenido, bg="#F8FAFC")
         frame_botones.pack(fill="x")
         
-        # Botón Cancelar con hover effect
+        # Botón Cancelar
         btn_cancelar = tk.Button(
             frame_botones, text="✖ Cancelar", 
             font=("Segoe UI", 10, "bold"), bg="#F1F5F9", fg="#64748B",
@@ -553,13 +553,13 @@ class VentanaActualizacion(tk.Toplevel):
         )
         btn_cancelar.pack(side="right", padx=(10, 0))
         
-        # Botón Actualizar con color VERDE MODERNO para validar cambios
+        # Botón Actualizar CYAN/TURQUESA - v1.9.2
         self.btn_actualizar = tk.Button(
             frame_botones, text="⚡ Actualizar Seleccionados", 
-            font=("Segoe UI", 11, "bold"), bg="#10B981", fg="white",  # VERDE ESMERALDA
+            font=("Segoe UI", 11, "bold"), bg="#06B6D4", fg="white",  # CYAN VIBRANTE
             command=self.iniciar_actualizacion, cursor="hand2", 
             padx=25, pady=12, relief="flat", bd=0, 
-            activebackground="#059669"  # Verde más oscuro al hacer clic
+            activebackground="#0891B2"  # Cyan más oscuro al hacer clic
         )
         self.btn_actualizar.pack(side="right")
             command=self.destroy, cursor="hand2", padx=20, pady=10, relief="solid", bd=1
@@ -652,13 +652,13 @@ class VentanaActualizacion(tk.Toplevel):
             padx=10, pady=8
         ).pack()
         
-        # Botón grande y llamativo - COLOR MORADO para validar
+        # Botón grande y llamativo - COLOR CYAN para v1.9.2
         tk.Button(
             btn_frame, text="⚡ Actualizar Sistema Completo Ahora", 
-            font=("Segoe UI", 12, "bold"), bg="#8B5CF6", fg="white",  # MORADO VIBRANTE
+            font=("Segoe UI", 12, "bold"), bg="#06B6D4", fg="white",  # CYAN VIBRANTE
             command=self.actualizar_ejecutable, cursor="hand2", 
             padx=30, pady=15, relief="flat", bd=0,
-            activebackground="#7C3AED"  # Morado más oscuro al hacer clic
+            activebackground="#0891B2"  # Cyan más oscuro al hacer clic
         ).pack()
     
     def _crear_tarjeta_modulo(self, parent, act):
@@ -800,14 +800,14 @@ class VentanaActualizacion(tk.Toplevel):
         y = (self.ventana_progreso.winfo_screenheight() // 2) - (350 // 2)
         self.ventana_progreso.geometry(f"550x350+{x}+{y}")
         
-        # Header con color
-        header = tk.Frame(self.ventana_progreso, bg="#10B981", height=60)  # Verde esmeralda
+        # Header con color CYAN - v1.9.2
+        header = tk.Frame(self.ventana_progreso, bg="#06B6D4", height=60)  # CYAN
         header.pack(fill="x")
         header.pack_propagate(False)
         
         tk.Label(
             header, text="⚡ Actualizando Sistema", 
-            font=("Segoe UI", 16, "bold"), bg="#10B981", fg="white"
+            font=("Segoe UI", 16, "bold"), bg="#06B6D4", fg="white"
         ).pack(pady=15)
         
         # Contenido
@@ -827,19 +827,19 @@ class VentanaActualizacion(tk.Toplevel):
         )
         self.progreso_label.pack(pady=10)
         
-        # Barra de progreso moderna
+        # Barra de progreso moderna CYAN - v1.9.2
         style = ttk.Style()
         style.theme_use('clam')
-        style.configure("green.Horizontal.TProgressbar", 
+        style.configure("cyan.Horizontal.TProgressbar", 
                        troughcolor='#E2E8F0',
-                       background='#10B981',  # Verde esmeralda
+                       background='#06B6D4',  # CYAN
                        bordercolor='#E2E8F0',
-                       lightcolor='#10B981',
-                       darkcolor='#059669')
+                       lightcolor='#06B6D4',
+                       darkcolor='#0891B2')
         
         self.progreso_bar = ttk.Progressbar(
             content, length=450, mode='determinate',
-            style="green.Horizontal.TProgressbar"
+            style="cyan.Horizontal.TProgressbar"
         )
         self.progreso_bar.pack(pady=20)
         
