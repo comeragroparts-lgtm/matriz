@@ -20,22 +20,76 @@ try:
     from github_config import get_token, is_configured
     GITHUB_TOKEN = get_token()
     if is_configured():
-        print("🔑 Token de GitHub configurado - Acceso a repositorio privado habilitado")
+        print("[TOKEN] Configurado - Acceso a repositorio privado habilitado")
 except ImportError:
     GITHUB_TOKEN = None
-    print("⚠️  No se encontró github_config.py - Solo funcionará con repositorios públicos")
+    print("[ADVERTENCIA] No se encontró github_config.py - Solo funcionará con repositorios públicos")
 
 # Configuración
-GITHUB_RAW_URL = "https://raw.githubusercontent.com/comeragroparts-lgtm/matriz/main/"
+GITHUB_OWNER = "comeragroparts-lgtm"
+GITHUB_REPO = "matriz"
+GITHUB_BRANCH = "main"
+GITHUB_API_URL = f"https://api.github.com/repos/{GITHUB_OWNER}/{GITHUB_REPO}/contents/"
+GITHUB_RAW_URL = f"https://raw.githubusercontent.com/{GITHUB_OWNER}/{GITHUB_REPO}/{GITHUB_BRANCH}/"
 VERSION_FILE = "version_matriz.json"
 
 # Headers para requests
 def _get_headers():
     """Obtener headers con token si está configurado"""
-    headers = {}
+    headers = {
+        'Accept': 'application/vnd.github.v3+json',
+        'User-Agent': 'AGROPARTS-Actualizador'
+    }
     if GITHUB_TOKEN:
         headers['Authorization'] = f'token {GITHUB_TOKEN}'
     return headers
+
+def _download_file_content(archivo_path, is_binary=False):
+    """
+    Descargar contenido de un archivo usando GitHub API o raw
+    Funciona con repositorios privados (con token) y públicos
+    """
+    try:
+        # OPCIÓN 1: Intentar con API (funciona con token correcto)
+        if GITHUB_TOKEN:
+            api_url = f"{GITHUB_API_URL}{archivo_path}"
+            print(f"   🔍 Intentando API: {api_url[:80]}...")
+            
+            response = requests.get(api_url, headers=_get_headers(), timeout=10)
+            
+            if response.status_code == 200:
+                import base64
+                data = response.json()
+                decoded_content = base64.b64decode(data['content'])
+                
+                if is_binary:
+                    return decoded_content, 200
+                else:
+                    return decoded_content.decode('utf-8'), 200
+            else:
+                print(f"   ⚠️ API retornó {response.status_code}: {response.json().get('message', '')}")
+        
+        # OPCIÓN 2: Intentar con raw.githubusercontent (funciona con repos públicos)
+        raw_url = f"{GITHUB_RAW_URL}{archivo_path}"
+        print(f"   🔍 Intentando RAW: {raw_url[:80]}...")
+        
+        headers = _get_headers() if GITHUB_TOKEN else {}
+        response = requests.get(raw_url, headers=headers, timeout=10)
+        
+        if response.status_code == 200:
+            if is_binary:
+                return response.content, 200
+            else:
+                return response.text, 200
+        else:
+            print(f"   ⚠️ RAW retornó {response.status_code}")
+            return None, response.status_code
+            
+    except Exception as e:
+        import traceback
+        print(f"   ❌ Error en descarga: {e}")
+        traceback.print_exc()
+        return None, 500
 
 # Estructura del proyecto
 BASE_DIR = Path(__file__).parent.resolve()
@@ -148,23 +202,23 @@ class ActualizadorMatriz:
                     break
             
             if version_file:
-                url = f"{GITHUB_RAW_URL}{version_file}"
-                print(f"   🌐 Intentando descargar: {url}")
-                response = requests.get(url, headers=_get_headers(), timeout=10)
+                print(f"   🌐 Descargando: {version_file}")
+                content, status_code = _download_file_content(version_file)
                 
-                print(f"   📡 Status Code: {response.status_code}")
+                print(f"   📡 Status: {status_code}")
                 
-                if response.status_code == 200:
-                    data = response.json()
+                if status_code == 200 and content:
+                    import json
+                    data = json.loads(content)
                     return (
                         data.get('version', '0.0.0'),
                         data.get('fecha', 'Desconocida'),
                         data.get('cambios', [])
                     )
                 else:
-                    print(f"   ❌ Error HTTP {response.status_code}")
-                    if response.status_code == 404:
-                        print(f"   💡 Sugerencia: El repositorio puede ser privado. Configura GITHUB_TOKEN en actualizador_matriz.py")
+                    print(f"   ❌ Error HTTP {status_code}")
+                    if status_code == 404:
+                        print(f"   💡 Archivo no encontrado o sin permisos")
         except Exception as e:
             print(f"   ❌ Excepción: {type(e).__name__}: {e}")
         
@@ -252,11 +306,14 @@ class ActualizadorMatriz:
                 if progress_callback:
                     progress_callback(i + 1, total, f"Descargando {archivo}...")
                 
-                url = f"{GITHUB_RAW_URL}{archivo}"
-                print(f"🌐 Descargando: {url}")
-                response = requests.get(url, headers=_get_headers(), timeout=30)
+                print(f"🌐 Descargando: {archivo}")
                 
-                if response.status_code == 200:
+                # Detectar si es binario
+                is_binary = archivo.endswith(('.png', '.jpg', '.ico', '.exe', '.dll', '.so'))
+                
+                content, status_code = _download_file_content(archivo, is_binary=is_binary)
+                
+                if status_code == 200 and content is not None:
                     # Mantener estructura de carpetas completa
                     archivo_path = Path(archivo)
                     archivo_local = update_dir / archivo_path
@@ -265,18 +322,20 @@ class ActualizadorMatriz:
                     archivo_local.parent.mkdir(parents=True, exist_ok=True)
                     
                     # Guardar archivo
-                    if archivo.endswith(('.png', '.jpg', '.ico', '.exe')):
+                    if is_binary:
                         with open(archivo_local, 'wb') as f:
-                            f.write(response.content)
+                            f.write(content)
                     else:
                         with open(archivo_local, 'w', encoding='utf-8') as f:
-                            f.write(response.text)
+                            f.write(content)
                     
                     print(f"✓ Descargado: {archivo} → {archivo_local}")
                 else:
-                    print(f"✗ Error {response.status_code} al descargar: {archivo}")
-                    if response.status_code == 404:
-                        print(f"💡 Sugerencia: Verifica que GITHUB_TOKEN esté configurado correctamente")
+                    print(f"✗ Error {status_code} al descargar: {archivo}")
+                    if status_code == 404:
+                        print(f"💡 Archivo no encontrado: {archivo}")
+                    elif status_code == 403:
+                        print(f"💡 Acceso denegado. Verifica permisos del token")
                     return False
             
             return True
