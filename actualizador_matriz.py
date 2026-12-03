@@ -1,7 +1,7 @@
 """
 Sistema de Actualización Centralizado - Interfaz Matriz
 Actualiza todo el ecosistema: Matriz + EXIROS + SUPLOS + SIDOC + RIOPAILA + MANUELITA
-Versión: 1.1.0
+Versión: 1.2.0
 """
 
 import os
@@ -15,9 +15,27 @@ import tkinter as tk
 from tkinter import messagebox, ttk
 from datetime import datetime
 
+# Importar configuración de GitHub
+try:
+    from github_config import get_token, is_configured
+    GITHUB_TOKEN = get_token()
+    if is_configured():
+        print("🔑 Token de GitHub configurado - Acceso a repositorio privado habilitado")
+except ImportError:
+    GITHUB_TOKEN = None
+    print("⚠️  No se encontró github_config.py - Solo funcionará con repositorios públicos")
+
 # Configuración
 GITHUB_RAW_URL = "https://raw.githubusercontent.com/comeragroparts-lgtm/matriz/main/"
 VERSION_FILE = "version_matriz.json"
+
+# Headers para requests
+def _get_headers():
+    """Obtener headers con token si está configurado"""
+    headers = {}
+    if GITHUB_TOKEN:
+        headers['Authorization'] = f'token {GITHUB_TOKEN}'
+    return headers
 
 # Estructura del proyecto
 BASE_DIR = Path(__file__).parent.resolve()
@@ -131,7 +149,10 @@ class ActualizadorMatriz:
             
             if version_file:
                 url = f"{GITHUB_RAW_URL}{version_file}"
-                response = requests.get(url, timeout=10)
+                print(f"   🌐 Intentando descargar: {url}")
+                response = requests.get(url, headers=_get_headers(), timeout=10)
+                
+                print(f"   📡 Status Code: {response.status_code}")
                 
                 if response.status_code == 200:
                     data = response.json()
@@ -140,8 +161,12 @@ class ActualizadorMatriz:
                         data.get('fecha', 'Desconocida'),
                         data.get('cambios', [])
                     )
+                else:
+                    print(f"   ❌ Error HTTP {response.status_code}")
+                    if response.status_code == 404:
+                        print(f"   💡 Sugerencia: El repositorio puede ser privado. Configura GITHUB_TOKEN en actualizador_matriz.py")
         except Exception as e:
-            print(f"Error al obtener versión remota de {modulo}: {e}")
+            print(f"   ❌ Excepción: {type(e).__name__}: {e}")
         
         return None, None, []
     
@@ -229,7 +254,7 @@ class ActualizadorMatriz:
                 
                 url = f"{GITHUB_RAW_URL}{archivo}"
                 print(f"🌐 Descargando: {url}")
-                response = requests.get(url, timeout=30)
+                response = requests.get(url, headers=_get_headers(), timeout=30)
                 
                 if response.status_code == 200:
                     # Mantener estructura de carpetas completa
@@ -250,6 +275,8 @@ class ActualizadorMatriz:
                     print(f"✓ Descargado: {archivo} → {archivo_local}")
                 else:
                     print(f"✗ Error {response.status_code} al descargar: {archivo}")
+                    if response.status_code == 404:
+                        print(f"💡 Sugerencia: Verifica que GITHUB_TOKEN esté configurado correctamente")
                     return False
             
             return True

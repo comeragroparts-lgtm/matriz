@@ -50,6 +50,7 @@ CREDENCIALES.md
 credentials.json
 secrets.json
 config_local.json
+github_config.py  # Token de GitHub - NUNCA SUBIR
 
 # Archivos con códigos y datos reales
 CODIGOS_PROCESOS_EXTRAIDOS.txt
