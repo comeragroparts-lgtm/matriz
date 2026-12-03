@@ -1,13 +1,13 @@
 {
-  "version": "1.5.8",
+  "version": "1.6.0",
   "fecha": "2024-12-03",
   "modulo": "Interfaz Matriz",
   "cambios": [
-    "⚡ Render inicial con delay de 10ms (ventana lista primero)",
-    "🎯 Redimensionado solo si cambio >20px (evita re-renders)",
-    "⏱️ Delay redimensionado 70ms → 150ms (más estable)",
-    "🖼️ Iconos y botones tamaño consistente",
-    "✅ Fix botones sobrepuestos al iniciar"
+    "🎨 Pantalla de carga profesional agregada",
+    "⚡ Splash screen se muestra inmediatamente al abrir",
+    "📊 Barra de progreso animada durante carga",
+    "✅ Ventana principal solo aparece cuando está 100% lista",
+    "🎯 Iconos y botones siempre en tamaño correcto desde inicio"
   ],
   "dependencias": {
     "exiros": "1.0.0",

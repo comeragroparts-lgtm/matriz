@@ -578,6 +578,100 @@ def crear_indicador_3d_img(texto: str, apunta: str = "abajo", bg_fondo: str = "#
     return lienzo.resize((w // s, h // s), Image.LANCZOS).convert("RGB")
 
 
+class SplashScreen(tk.Toplevel):
+    """Pantalla de carga que se muestra mientras la aplicación se inicializa"""
+    def __init__(self, parent):
+        super().__init__(parent)
+        self.overrideredirect(True)  # Sin bordes de ventana
+        
+        # Tamaño y posición centrada
+        width = 500
+        height = 300
+        x = (self.winfo_screenwidth() - width) // 2
+        y = (self.winfo_screenheight() - height) // 2
+        self.geometry(f"{width}x{height}+{x}+{y}")
+        
+        # Fondo azul corporativo
+        self.configure(bg="#002A66")
+        
+        # Frame contenedor
+        container = tk.Frame(self, bg="#002A66")
+        container.pack(expand=True, fill="both", padx=40, pady=40)
+        
+        # Logo (si existe)
+        try:
+            logo_img = Image.open(LOGO_AGROPARTS).convert("RGBA")
+            logo_img.thumbnail((200, 100), Image.LANCZOS)
+            self._logo_photo = ImageTk.PhotoImage(logo_img)
+            logo_label = tk.Label(container, image=self._logo_photo, bg="#002A66")
+            logo_label.pack(pady=(0, 20))
+        except:
+            pass
+        
+        # Título
+        tk.Label(
+            container,
+            text="PANEL MATRIZ",
+            font=("Segoe UI", 24, "bold"),
+            fg="#FFFFFF",
+            bg="#002A66"
+        ).pack(pady=(0, 10))
+        
+        tk.Label(
+            container,
+            text="Generadores de Planos",
+            font=("Segoe UI", 14),
+            fg="#93C5FD",
+            bg="#002A66"
+        ).pack(pady=(0, 30))
+        
+        # Barra de progreso simulada
+        progress_frame = tk.Frame(container, bg="#1D4ED8", height=4)
+        progress_frame.pack(fill="x", pady=(0, 15))
+        
+        self._progress_bar = tk.Frame(progress_frame, bg="#60A5FA", height=4)
+        self._progress_bar.place(x=0, y=0, relwidth=0, relheight=1)
+        
+        # Texto de estado
+        self._status_label = tk.Label(
+            container,
+            text="Cargando aplicación...",
+            font=("Segoe UI", 10),
+            fg="#DBEAFE",
+            bg="#002A66"
+        )
+        self._status_label.pack()
+        
+        # Animar barra de progreso
+        self._progress = 0
+        self._animate_progress()
+        
+        # Mantener al frente
+        self.lift()
+        self.attributes("-topmost", True)
+        self.update()
+    
+    def _animate_progress(self):
+        """Anima la barra de progreso"""
+        if self._progress < 0.95:
+            self._progress += 0.05
+            self._progress_bar.place(x=0, y=0, relwidth=self._progress, relheight=1)
+            self.after(50, self._animate_progress)
+    
+    def update_status(self, text):
+        """Actualiza el texto de estado"""
+        self._status_label.config(text=text)
+        self.update()
+    
+    def finish(self):
+        """Completa la barra y cierra el splash"""
+        self._progress = 1.0
+        self._progress_bar.place(x=0, y=0, relwidth=1.0, relheight=1)
+        self._status_label.config(text="¡Listo!")
+        self.update()
+        self.after(300, self.destroy)
+
+
 class InterfazMatriz(tk.Tk):
     def __init__(self):
         try:
@@ -586,6 +680,14 @@ class InterfazMatriz(tk.Tk):
         except (OSError, AttributeError):
             pass
         super().__init__()
+        
+        # Ocultar ventana principal mientras carga
+        self.withdraw()
+        
+        # Mostrar splash screen
+        splash = SplashScreen(self)
+        splash.update_status("Inicializando interfaz...")
+        
         self.title("Interfaz Matriz - Generadores de Planos")
         poner_icono(self)
         self.ancho = 1340
@@ -610,6 +712,7 @@ class InterfazMatriz(tk.Tk):
         self._ayuda_base_pos = (0, 0)
         self._ayuda_ind_img = None
 
+        splash.update_status("Configurando ventana...")
         self._centrar_ventana(self.ancho, self.alto)
 
         # Contenedores principales
@@ -652,8 +755,15 @@ class InterfazMatriz(tk.Tk):
         self.footer_lbl = tk.Label(self, bd=0, highlightthickness=0, bg="#002A66")
         self.footer_lbl.pack(fill="x", side="bottom")
 
+        splash.update_status("Cargando contenido...")
+        
         # Renderizar después de que la ventana esté lista (evita problemas de tamaño)
-        self.after(10, lambda: self._renderizar_todo(self.ancho, self.alto))
+        def _finalizar_carga():
+            self._renderizar_todo(self.ancho, self.alto)
+            splash.update_status("Finalizando...")
+            self.after(100, lambda: self._mostrar_ventana(splash))
+        
+        self.after(10, _finalizar_carga)
         
         self.bind("<Configure>", self._al_redimensionar)
         self.bind("<Escape>", lambda _e: self.cerrar_ayuda() if self._ayuda_activa else None)
@@ -662,6 +772,13 @@ class InterfazMatriz(tk.Tk):
         
         # Verificar actualizaciones automáticamente al iniciar (después de 5 segundos, en background)
         self.after(5000, self._verificar_actualizacion_automatica)
+    
+    def _mostrar_ventana(self, splash):
+        """Cierra el splash y muestra la ventana principal"""
+        splash.finish()
+        self.deiconify()  # Mostrar ventana principal
+        self.lift()
+        self.focus_force()
 
     def _centrar_ventana(self, ancho, alto):
         self.update_idletasks()
