@@ -1,14 +1,13 @@
 {
-  "version": "1.3.2",
+  "version": "1.4.0",
   "fecha": "2024-12-01",
   "modulo": "Interfaz Matriz",
   "cambios": [
-    "🐛 Corregido actualizador que no descargaba archivos correctamente",
-    "📁 Ahora respeta estructura de carpetas al descargar (EXIROS/, SIDOC/, etc.)",
-    "🔍 Debug detallado agregado a todo el proceso de actualización",
-    "💾 Respaldos con timestamp para evitar sobrescrituras",
-    "📊 Logs completos en consola para diagnóstico",
-    "✅ Actualización de archivos ahora funcional"
+    "🔄 Restaurado sistema de ayuda original (versión 1.0.0)",
+    "♻️ Eliminado sistema de tutorial moderno que causaba problemas",
+    "✅ Sistema de ayuda con indicador 3D y tarjeta flotante clásica",
+    "🐛 Mantenido debug en botón de actualización",
+    "📦 Actualizador funcional (v1.1.0) preservado"
   ],
   "dependencias": {
     "exiros": "1.0.0",

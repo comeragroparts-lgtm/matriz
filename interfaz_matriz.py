@@ -1,4 +1,4 @@
-"""Interfaz Matriz para abrir cada generador de planos (EXIROS, SUPLOS, SIDOC, RIOPAILA y MANUELITA) en procesos independientes."""
+﻿"""Interfaz Matriz para abrir cada generador de planos (EXIROS, SUPLOS, SIDOC, RIOPAILA y MANUELITA) en procesos independientes."""
 import os
 import shutil
 import subprocess
@@ -45,8 +45,8 @@ GENERADORES = [
         "subtitulo": "Generador de Planos y Solicitudes Exiros",
         "descripcion": (
             "Genera planos de Exiros desde Word (.docx) o texto\n"
-            "pegado, actualiza automáticamente el Excel de control\n"
-            "y genera documentos Word de solicitud con imágenes."
+            "pegado, actualiza autom├íticamente el Excel de control\n"
+            "y genera documentos Word de solicitud con im├ígenes."
         ),
         "color": "#004B9B",
         "color_hover": "#003B7A",
@@ -66,8 +66,8 @@ GENERADORES = [
         "subtitulo": "Generador de Formato Comercial SUPLOS",
         "descripcion": (
             "Genera planos de SUPLOS desde Word (.docx) o texto\n"
-            "pegado, registra número de proceso, cliente, comprador\n"
-            "y fecha límite, y genera el Formato Comercial de licitación\n"
+            "pegado, registra n├║mero de proceso, cliente, comprador\n"
+            "y fecha l├¡mite, y genera el Formato Comercial de licitaci├│n\n"
             "en Word."
         ),
         "color": "#006837",
@@ -88,9 +88,9 @@ GENERADORES = [
         "subtitulo": "Generador de Formato Comercial SIDOC",
         "descripcion": (
             "Genera correos/planos de SIDOC (Abastyc) desde texto o\n"
-            "Excel y programa automáticamente la hora 10:00:00 a. m.\n"
-            "a la fecha límite, y genera el Formato Comercial diligenciado\n"
-            "para Auditoría."
+            "Excel y programa autom├íticamente la hora 10:00:00 a. m.\n"
+            "a la fecha l├¡mite, y genera el Formato Comercial diligenciado\n"
+            "para Auditor├¡a."
         ),
         "color": "#B84308",
         "color_btn": "#D35400",
@@ -138,7 +138,7 @@ GENERADORES = [
             "Ejecuta la interfaz independiente de\n"
             "Manuelita para extraer procesos,\n"
             "procesar documentos y actualizar\n"
-            "el Excel automáticamente."
+            "el Excel autom├íticamente."
         ),
         "color": "#0F766E",
         "color_btn": "#0D9488",
@@ -156,10 +156,10 @@ PASOS_AYUDA = [
     {
         "titulo": "1. Bienvenido al Panel Matriz",
         "texto": (
-            "Esta ventana central reúne todos los generadores de planos y descargas "
+            "Esta ventana central re├║ne todos los generadores de planos y descargas "
             "en un solo lugar.\n\n"
-            "• Cada aplicativo se abre en su propia ventana independiente.\n"
-            "• Puedes abrir varios aplicativos al mismo tiempo sin cerrar este panel."
+            "ÔÇó Cada aplicativo se abre en su propia ventana independiente.\n"
+            "ÔÇó Puedes abrir varios aplicativos al mismo tiempo sin cerrar este panel."
         ),
         "objetivo": "header",
         "etiqueta": "PANEL PRINCIPAL DE ACCESO",
@@ -170,7 +170,7 @@ PASOS_AYUDA = [
         "texto": (
             "Cada columna corresponde a una empresa o portal diferente: "
             "EXIROS, SUPLOS, SIDOC, RIOPAILA y MANUELITA.\n\n"
-            "En la parte superior verás el logo de la empresa y debajo un resumen "
+            "En la parte superior ver├ís el logo de la empresa y debajo un resumen "
             "general de lo que realiza ese aplicativo."
         ),
         "objetivo": "tarjeta_0",
@@ -178,23 +178,23 @@ PASOS_AYUDA = [
         "apunta": "abajo",
     },
     {
-        "titulo": "3. Cómo ingresar a cada aplicativo",
+        "titulo": "3. C├│mo ingresar a cada aplicativo",
         "texto": (
-            "Para abrir cualquiera de los programas, solo haz clic en su botón "
+            "Para abrir cualquiera de los programas, solo haz clic en su bot├│n "
             "principal de color (por ejemplo, 'Abrir EXIROS', 'Abrir SUPLOS', etc.).\n\n"
-            "• Se abrirá una ventana nueva con el aplicativo seleccionado.\n"
-            "• El Panel Matriz permanecerá abierto por si necesitas ingresar a otro."
+            "ÔÇó Se abrir├í una ventana nueva con el aplicativo seleccionado.\n"
+            "ÔÇó El Panel Matriz permanecer├í abierto por si necesitas ingresar a otro."
         ),
         "objetivo": "btn_abrir_0",
-        "etiqueta": "CLIC AQUÍ PARA ABRIR",
+        "etiqueta": "CLIC AQU├ì PARA ABRIR",
         "apunta": "abajo",
     },
     {
         "titulo": "4. Acceso directo a las carpetas de salida",
         "texto": (
-            "Debajo de cada botón principal tienes un botón blanco con borde de color "
+            "Debajo de cada bot├│n principal tienes un bot├│n blanco con borde de color "
             "('Abrir Carpeta Solicitudes', 'Abrir Carpeta Formatos' o 'Abrir Carpeta Descargas').\n\n"
-            "• Al pulsarlo se abrirá el Explorador de Windows directamente en la carpeta "
+            "ÔÇó Al pulsarlo se abrir├í el Explorador de Windows directamente en la carpeta "
             "donde ese aplicativo guarda sus archivos generados."
         ),
         "objetivo": "btn_carpeta_0",
@@ -205,12 +205,12 @@ PASOS_AYUDA = [
         "titulo": "5. Ventana ajustable y Ayuda disponible",
         "texto": (
             "Puedes agrandar, achicar o maximizar esta ventana libremente usando los bordes "
-            "o el botón de maximizar arriba a la derecha.\n\n"
-            "Si necesitas volver a ver esta guía paso a paso, haz clic nuevamente en el "
-            "botón '? Modo Ayuda' en la barra superior."
+            "o el bot├│n de maximizar arriba a la derecha.\n\n"
+            "Si necesitas volver a ver esta gu├¡a paso a paso, haz clic nuevamente en el "
+            "bot├│n '? Modo Ayuda' en la barra superior."
         ),
         "objetivo": "btn_ayuda",
-        "etiqueta": "REACTIVA LA AYUDA AQUÍ",
+        "etiqueta": "REACTIVA LA AYUDA AQU├ì",
         "apunta": "arriba",
     },
 ]
@@ -226,7 +226,7 @@ def abrir_generador(gen, lbl_estado=None):
     if not script_path.exists():
         messagebox.showerror(
             "Archivo no encontrado",
-            f"No se encontró el archivo del generador:\n{script_path}",
+            f"No se encontr├│ el archivo del generador:\n{script_path}",
         )
         return
 
@@ -249,7 +249,7 @@ def abrir_generador(gen, lbl_estado=None):
                 creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
             )
             if lbl_estado is not None:
-                lbl_estado.configure(text=f"✔ Generador {gen['titulo']} abierto")
+                lbl_estado.configure(text=f"Ô£ö Generador {gen['titulo']} abierto")
         except OSError as e:
             messagebox.showerror("Error", f"No se pudo abrir {gen['titulo']}:\n{e}")
     else:
@@ -272,13 +272,13 @@ def abrir_generador(gen, lbl_estado=None):
                 creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
             )
             if lbl_estado is not None:
-                lbl_estado.configure(text=f"✔ Generador {gen['titulo']} abierto")
+                lbl_estado.configure(text=f"Ô£ö Generador {gen['titulo']} abierto")
         except OSError as e:
             messagebox.showerror("Error", f"No se pudo abrir {gen['titulo']}:\n{e}")
 
 
 def abrir_carpeta(ruta: Path):
-    """Abre una carpeta en el Explorador de Windows, creándola si no existe."""
+    """Abre una carpeta en el Explorador de Windows, cre├índola si no existe."""
     try:
         ruta.mkdir(parents=True, exist_ok=True)
         os.startfile(ruta)
@@ -287,7 +287,7 @@ def abrir_carpeta(ruta: Path):
 
 
 def poner_icono(ventana):
-    """Pone el icono de la aplicación en la ventana y en la barra de tareas de Windows."""
+    """Pone el icono de la aplicaci├│n en la ventana y en la barra de tareas de Windows."""
     try:
         import ctypes
         ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("agroparts.planos.matriz")
@@ -345,7 +345,7 @@ def dibujar_icono_carpeta(draw: ImageDraw.ImageDraw, x: int, y: int, w: int, h: 
 
 
 def dibujar_icono_documento(draw: ImageDraw.ImageDraw, x: int, y: int, w: int, h: int, color: tuple):
-    """Dibuja un icono pequeño de documento con líneas."""
+    """Dibuja un icono peque├▒o de documento con l├¡neas."""
     draw.rounded_rectangle([x, y, x + w, y + h], radius=4, outline=color, width=3)
     for i in range(3):
         ly = y + int(h * (0.32 + i * 0.2))
@@ -357,7 +357,7 @@ def crear_banner_azul(ancho: int, alto: int, es_header: bool = True) -> Image.Im
     ancho = max(ancho, 100)
     alto = max(alto, 20)
 
-    # Degradado horizontal rápido de 256x1 escalado en C
+    # Degradado horizontal r├ípido de 256x1 escalado en C
     grad_1d = Image.new("RGBA", (256, 1))
     c1 = (0, 42, 102)
     c2 = (0, 74, 153)
@@ -388,7 +388,7 @@ def crear_banner_azul(ancho: int, alto: int, es_header: bool = True) -> Image.Im
 
 
 def crear_imagen_tarjeta(gen: dict, ancho: int, alto: int) -> Image.Image:
-    """Dibuja la tarjeta redondeada con ondas superiores, logo de empresa, pill de título y subtítulo."""
+    """Dibuja la tarjeta redondeada con ondas superiores, logo de empresa, pill de t├¡tulo y subt├¡tulo."""
     s = 2
     w, h = max(ancho * s, 200), max(alto * s, 300)
     im = Image.new("RGBA", (w, h), (255, 255, 255, 255))
@@ -503,48 +503,41 @@ def crear_boton_secundario_img(gen: dict, ancho: int, alto: int, hover: bool = F
 
 
 def crear_indicador_3d_img(texto: str, apunta: str = "abajo", bg_fondo: str = "#FFFFFF") -> Image.Image:
-    """Dibuja un badge 3D moderno con sombra, flecha grande y cursor/mano señalando."""
-    s = 3  # Aumentar escala para mejor visibilidad
-    f_txt = fuente_sistema(13 * s, bold=True)
+    """Dibuja un badge 3D moderno con sombra, bisel brillante y un dedito 3D se├▒alando."""
+    s = 2
+    f_txt = fuente_sistema(14 * s, bold=True)
     tmp = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
     bbox = tmp.textbbox((0, 0), texto, font=f_txt)
     tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
 
-    pad_x = 20 * s
-    hand_area = 50 * s
+    pad_x = 18 * s
+    hand_area = 44 * s
     pill_w = hand_area + tw + pad_x * 2
-    pill_h = 50 * s
-    margen = 15 * s
-    
-    # Espacio extra para la flecha
-    arrow_space = 40 * s if apunta in ("arriba", "abajo") else 0
-    
+    pill_h = 46 * s
+    margen = 12 * s
     w = pill_w + margen * 2
-    h = pill_h + margen * 2 + arrow_space
+    h = pill_h + margen * 2
 
     fondo_rgb = hex_rgb(bg_fondo)
-    lienzo = Image.new("RGBA", (w, h), (*fondo_rgb, 0))
+    lienzo = Image.new("RGBA", (w, h), (*fondo_rgb, 255))
 
-    # Posición del pill
-    pill_y = arrow_space if apunta == "abajo" else margen
-    
-    # 1. Sombra del pill
+    # 1. Sombra 3D simplificada (menos blur)
     sombra = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     sd = ImageDraw.Draw(sombra)
     sd.rounded_rectangle(
-        [margen, pill_y + 4 * s, margen + pill_w, pill_y + pill_h + 4 * s],
-        radius=25 * s,
-        fill=(15, 23, 42, 100),
+        [margen, margen + 3 * s, margen + pill_w, margen + pill_h + 3 * s],
+        radius=23 * s,
+        fill=(15, 23, 42, 90),
     )
-    sombra = sombra.filter(ImageFilter.GaussianBlur(radius=4 * s))
+    sombra = sombra.filter(ImageFilter.GaussianBlur(radius=3 * s))  # Reducido de 5 a 3
     lienzo = Image.alpha_composite(lienzo, sombra)
 
-    # 2. Cuerpo del pill azul con degradado
+    # 2. Cuerpo del pill con degradado 3D (azul el├®ctrico a azul profundo)
     pill = Image.new("RGBA", (pill_w, pill_h), (0, 0, 0, 0))
     grad = Image.new("RGBA", (pill_w, pill_h), (0, 0, 0, 0))
     gd = ImageDraw.Draw(grad)
-    c_top = (37, 99, 235)     # #2563EB - Azul brillante
-    c_bot = (29, 78, 216)     # #1D4ED8 - Azul oscuro
+    c_top = (37, 99, 235)     # #2563EB
+    c_bot = (29, 78, 216)     # #1D4ED8
     for y in range(pill_h):
         t = y / max(pill_h - 1, 1)
         r = int(c_top[0] + (c_bot[0] - c_top[0]) * t)
@@ -553,90 +546,45 @@ def crear_indicador_3d_img(texto: str, apunta: str = "abajo", bg_fondo: str = "#
         gd.line([(0, y), (pill_w, y)], fill=(r, g, b, 255))
 
     mask = Image.new("L", (pill_w, pill_h), 0)
-    ImageDraw.Draw(mask).rounded_rectangle([0, 0, pill_w - 1, pill_h - 1], radius=25 * s, fill=255)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, pill_w - 1, pill_h - 1], radius=23 * s, fill=255)
     pill.paste(grad, (0, 0), mask)
 
     pd = ImageDraw.Draw(pill)
-    # Borde brillante
-    pd.rounded_rectangle([2, 2, pill_w - 3, pill_h - 3], radius=24 * s, outline=(147, 197, 253, 220), width=3)
-    # Brillo superior
-    pd.arc([6, 3, pill_w - 7, pill_h // 2], start=180, end=360, fill=(255, 255, 255, 120), width=3)
+    # Borde 3D superior brillante (highlight) e inferior oscuro (bevel)
+    pd.rounded_rectangle([1, 1, pill_w - 2, pill_h - 2], radius=23 * s, outline=(147, 197, 253, 210), width=2)
+    pd.arc([4, 2, pill_w - 5, pill_h // 2], start=190, end=350, fill=(255, 255, 255, 110), width=2)
 
-    # 3. CURSOR/MANO señalando (más grande y visible)
-    hx = 22 * s
+    # 3. Dedito 3D estilizado (mano con volumen, sombra y brillo)
+    hx = 18 * s
     hy = pill_h // 2
-    
-    # Círculo amarillo brillante detrás (efecto de clic)
-    pd.ellipse([hx - 14 * s, hy - 14 * s, hx + 14 * s, hy + 14 * s],
-               fill=(250, 204, 21, 255), outline=(254, 240, 138, 255), width=3)
-    # Brillo en el círculo
-    pd.ellipse([hx - 10 * s, hy - 11 * s, hx + 4 * s, hy - 3 * s], fill=(254, 249, 195, 200))
+    # Esfera/c├¡rculo brillante de acento detr├ís del dedito
+    pd.ellipse([hx - 10 * s, hy - 15 * s, hx + 20 * s, hy + 15 * s],
+               fill=(250, 204, 21, 255), outline=(254, 240, 138, 255), width=2)
+    # Brillo 3D en la esfera
+    pd.ellipse([hx - 6 * s, hy - 12 * s, hx + 8 * s, hy - 2 * s], fill=(254, 249, 195, 180))
 
-    # CURSOR/MANO más grande y clara
-    cx = hx + 2 * s
-    cy = hy
-    
-    # Mano blanca con borde oscuro (estilo cursor)
+    # Silueta 3D de mano/dedo apuntando arriba o abajo
+    cx = hx + 5 * s
     if apunta == "arriba":
-        # Palma
-        pd.rounded_rectangle([cx - 8 * s, cy - 3 * s, cx + 8 * s, cy + 12 * s], radius=5 * s,
-                             fill=(255, 255, 255, 255), outline=(30, 41, 59, 255), width=3)
-        # Dedo índice apuntando arriba
-        pd.rounded_rectangle([cx - 4 * s, cy - 16 * s, cx + 4 * s, cy + 3 * s], radius=4 * s,
-                             fill=(255, 255, 255, 255), outline=(30, 41, 59, 255), width=3)
-        # Brillo en el dedo
-        pd.ellipse([cx - 2 * s, cy - 12 * s, cx + 2 * s, cy - 8 * s], fill=(220, 220, 220, 180))
+        # Palma abajo, dedo ├¡ndice apuntando arriba
+        pd.rounded_rectangle([cx - 6 * s, hy - 2 * s, cx + 6 * s, hy + 9 * s], radius=4 * s,
+                             fill=(255, 255, 255, 255), outline=(180, 83, 9, 255), width=2)
+        pd.rounded_rectangle([cx - 3 * s, hy - 12 * s, cx + 3 * s, hy + 2 * s], radius=3 * s,
+                             fill=(255, 255, 255, 255), outline=(180, 83, 9, 255), width=2)
     else:
-        # Palma
-        pd.rounded_rectangle([cx - 8 * s, cy - 12 * s, cx + 8 * s, cy + 3 * s], radius=5 * s,
-                             fill=(255, 255, 255, 255), outline=(30, 41, 59, 255), width=3)
-        # Dedo índice apuntando abajo
-        pd.rounded_rectangle([cx - 4 * s, cy - 3 * s, cx + 4 * s, cy + 16 * s], radius=4 * s,
-                             fill=(255, 255, 255, 255), outline=(30, 41, 59, 255), width=3)
-        # Brillo en el dedo
-        pd.ellipse([cx - 2 * s, cy + 8 * s, cx + 2 * s, cy + 12 * s], fill=(220, 220, 220, 180))
+        # Palma arriba, dedo ├¡ndice apuntando abajo
+        pd.rounded_rectangle([cx - 6 * s, hy - 9 * s, cx + 6 * s, hy + 2 * s], radius=4 * s,
+                             fill=(255, 255, 255, 255), outline=(180, 83, 9, 255), width=2)
+        pd.rounded_rectangle([cx - 3 * s, hy - 2 * s, cx + 3 * s, hy + 12 * s], radius=3 * s,
+                             fill=(255, 255, 255, 255), outline=(180, 83, 9, 255), width=2)
 
-    # 4. Texto con sombra
+    # 4. Texto moderno con ligera sombra para profundidad
     tx = hand_area + pad_x // 2
     ty = (pill_h - th) // 2 - 2 * s
-    # Sombra del texto
-    pd.text((tx + 2, ty + 2), texto, font=f_txt, fill=(15, 23, 42, 140))
-    # Texto principal
+    pd.text((tx + 1, ty + 2), texto, font=f_txt, fill=(15, 23, 42, 120))
     pd.text((tx, ty), texto, font=f_txt, fill=(255, 255, 255, 255))
 
-    lienzo.paste(pill, (margen, pill_y), pill)
-    
-    # 5. FLECHA GRANDE apuntando al botón (más visible que la mano)
-    arrow_draw = ImageDraw.Draw(lienzo)
-    arrow_x = margen + pill_w // 2
-    
-    if apunta == "abajo":
-        # Flecha apuntando abajo (desde el pill hacia el botón)
-        arrow_y = pill_y + pill_h + 5 * s
-        # Línea vertical gruesa
-        arrow_draw.line([(arrow_x, arrow_y), (arrow_x, arrow_y + 25 * s)], 
-                       fill=(37, 99, 235, 255), width=8)
-        # Punta de flecha (triángulo)
-        points = [
-            (arrow_x, arrow_y + 30 * s),  # Punta
-            (arrow_x - 12 * s, arrow_y + 15 * s),  # Izquierda
-            (arrow_x + 12 * s, arrow_y + 15 * s)   # Derecha
-        ]
-        arrow_draw.polygon(points, fill=(37, 99, 235, 255), outline=(29, 78, 216, 255), width=2)
-    else:
-        # Flecha apuntando arriba (desde el pill hacia arriba)
-        arrow_y = pill_y - 5 * s
-        # Línea vertical gruesa
-        arrow_draw.line([(arrow_x, arrow_y), (arrow_x, arrow_y - 25 * s)], 
-                       fill=(37, 99, 235, 255), width=8)
-        # Punta de flecha (triángulo)
-        points = [
-            (arrow_x, arrow_y - 30 * s),  # Punta
-            (arrow_x - 12 * s, arrow_y - 15 * s),  # Izquierda
-            (arrow_x + 12 * s, arrow_y - 15 * s)   # Derecha
-        ]
-        arrow_draw.polygon(points, fill=(37, 99, 235, 255), outline=(29, 78, 216, 255), width=2)
-
+    lienzo.paste(pill, (margen, margen), pill)
     return lienzo.resize((w // s, h // s), Image.LANCZOS).convert("RGB")
 
 
@@ -695,7 +643,7 @@ class InterfazMatriz(tk.Tk):
 
         self.btn_actualizar = tk.Button(
             self.header_lbl,
-            text="🔄  Actualizar Sistema",
+            text="­ƒöä  Actualizar Sistema",
             font=("Segoe UI", 10, "bold"),
             fg="#FFFFFF",
             bg="#15803D",
@@ -747,7 +695,7 @@ class InterfazMatriz(tk.Tk):
         self.ancho = ancho
         self.alto = alto
 
-        # Limpiar imágenes previas y tarjetas
+        # Limpiar im├ígenes previas y tarjetas
         self._imagenes.clear()
         for child in self.cuerpo.winfo_children():
             child.destroy()
@@ -847,439 +795,59 @@ class InterfazMatriz(tk.Tk):
         foto = self._guardar_tk(fondo_pil)
         self.footer_lbl.configure(image=foto)
 
-    # ========== NUEVO SISTEMA DE AYUDA MODERNO ==========
+    # ---------- Modo Ayuda (Tutorial paso a paso) ----------
     def alternar_ayuda(self):
-        """Activar/desactivar el sistema de ayuda interactivo"""
         if self._ayuda_activa:
             self.cerrar_ayuda()
         else:
             self._ayuda_activa = True
             self._ayuda_paso = 0
-            self.btn_ayuda.configure(text="✖  Cerrar Tutorial", bg="#FEF08A", fg="#713F12")
-            self._crear_overlay_oscuro()
+            self.btn_ayuda.configure(text="Ô£û  Cerrar Ayuda", bg="#FEF08A", fg="#713F12")
             self._mostrar_paso_ayuda()
 
     def cerrar_ayuda(self):
-        """Cerrar el sistema de ayuda"""
         self._ayuda_activa = False
-        
-        # Cancelar animaciones
         if self._ayuda_anim_job is not None:
             self.after_cancel(self._ayuda_anim_job)
             self._ayuda_anim_job = None
-        
-        # Restaurar botón
         self.btn_ayuda.configure(text="?  Modo Ayuda", bg="#FFFFFF", fg="#003B7A")
-        
-        # Eliminar todos los elementos del tutorial
-        for widget in (self._ayuda_panel, self._ayuda_indicador, self._ayuda_borde, 
-                      getattr(self, '_ayuda_overlay', None), 
-                      getattr(self, '_ayuda_spotlight', None),
-                      getattr(self, '_ayuda_mano', None)):
-            if widget is not None and hasattr(widget, 'destroy'):
+        for widget in (self._ayuda_panel, self._ayuda_indicador, self._ayuda_borde):
+            if widget is not None:
                 widget.destroy()
-        
         self._ayuda_panel = None
         self._ayuda_indicador = None
         self._ayuda_borde = None
         self._ayuda_ind_img = None
-        if hasattr(self, '_ayuda_overlay'):
-            self._ayuda_overlay = None
-        if hasattr(self, '_ayuda_spotlight'):
-            self._ayuda_spotlight = None
-        if hasattr(self, '_ayuda_mano'):
-            self._ayuda_mano = None
-
-    def _crear_overlay_oscuro(self):
-        """Crear overlay oscuro semi-transparente que no bloquee todo"""
-        # NO crear overlay por ahora - causar problemas de visualización
-        # En su lugar, solo oscureceremos con el spotlight
-        pass
-    
-    def _crear_spotlight(self, x, y, width, height):
-        """Crear efecto de spotlight en el elemento objetivo"""
-        if hasattr(self, '_ayuda_spotlight') and self._ayuda_spotlight:
-            self._ayuda_spotlight.destroy()
-        
-        # Obtener el color de fondo de la ventana principal
-        bg_color = '#FFFFFF'  # Fondo blanco del cuerpo
-        
-        # Frame transparente para el borde luminoso
-        self._ayuda_spotlight = tk.Frame(self, bg=bg_color, highlightthickness=0)
-        self._ayuda_spotlight.place(x=x-6, y=y-6, width=width+12, height=height+12)
-        
-        # Canvas para dibujar solo el borde (sin tapar el fondo)
-        canvas = tk.Canvas(self._ayuda_spotlight, bg=bg_color, highlightthickness=0)
-        canvas.pack(fill="both", expand=True)
-        
-        # Borde azul luminoso animado (efecto glow)
-        for i in range(4):
-            # Colores del azul al azul claro (efecto de resplandor)
-            intensidad = 60 + i * 30
-            color = f'#{intensidad:02x}{130+i*15:02x}{246:02x}'
-            canvas.create_rectangle(
-                i*2, i*2, width+12-i*2, height+12-i*2,
-                outline=color, width=3, fill=''
-            )
-        
-        self._ayuda_spotlight.lift()
-
-    def _crear_senalador_mano(self, target_x, target_y, apunta="abajo"):
-        """Crear señalador con mano y flecha curva apuntando directamente al botón"""
-        if hasattr(self, '_ayuda_mano') and self._ayuda_mano:
-            self._ayuda_mano.destroy()
-        
-        # Tamaño del señalador
-        ancho = 100
-        alto = 120
-        
-        # Canvas para el señalador (SIN intentar transparencia que causa problemas)
-        self._ayuda_mano = tk.Canvas(self, highlightthickness=0)
-        
-        # Configurar fondo del mismo color que la ventana
-        bg_color = self.cget('bg') if self.cget('bg') else '#FFFFFF'
-        self._ayuda_mano.configure(bg=bg_color)
-        
-        # Posicionar según dirección
-        if apunta == "abajo":
-            # Señalador arriba del botón
-            x = target_x - ancho // 2
-            y = target_y - alto - 15
-            
-            # Dibujar flecha apuntando hacia abajo
-            # Línea
-            self._ayuda_mano.create_line(
-                ancho//2, 30, ancho//2, alto-15,
-                width=5, fill='#3B82F6', arrow=tk.LAST, arrowshape=(20, 25, 8)
-            )
-            
-            # Mano/círculo amarillo con dedo
-            # Círculo principal (palma)
-            self._ayuda_mano.create_oval(
-                ancho//2-18, 10, ancho//2+18, 46,
-                fill='#FBBF24', outline='#F59E0B', width=3
-            )
-            
-            # Dedo índice apuntando hacia abajo
-            self._ayuda_mano.create_oval(
-                ancho//2-8, 5, ancho//2+8, 35,
-                fill='#FBBF24', outline='#F59E0B', width=3
-            )
-            
-            # Brillo en la mano
-            self._ayuda_mano.create_oval(
-                ancho//2-6, 15, ancho//2+6, 27,
-                fill='#FDE68A', outline=''
-            )
-            
-        elif apunta == "arriba":
-            # Señalador abajo del botón
-            x = target_x - ancho // 2
-            y = target_y + 15
-            
-            # Flecha hacia arriba
-            self._ayuda_mano.create_line(
-                ancho//2, alto-30, ancho//2, 15,
-                width=5, fill='#3B82F6', arrow=tk.FIRST, arrowshape=(20, 25, 8)
-            )
-            
-            # Mano
-            self._ayuda_mano.create_oval(
-                ancho//2-18, alto-46, ancho//2+18, alto-10,
-                fill='#FBBF24', outline='#F59E0B', width=3
-            )
-            
-            # Dedo
-            self._ayuda_mano.create_oval(
-                ancho//2-8, alto-35, ancho//2+8, alto-5,
-                fill='#FBBF24', outline='#F59E0B', width=3
-            )
-            
-            # Brillo
-            self._ayuda_mano.create_oval(
-                ancho//2-6, alto-27, ancho//2+6, alto-15,
-                fill='#FDE68A', outline=''
-            )
-        
-        self._ayuda_mano.place(x=x, y=y, width=ancho, height=alto)
-        self._ayuda_mano.lift()
-        self._animar_senalador()
-    
-    def _animar_senalador(self):
-        """Animar el señalador con efecto de pulsación"""
-        if not self._ayuda_activa or not hasattr(self, '_ayuda_mano') or self._ayuda_mano is None:
-            return
-        
-        try:
-            if not self._ayuda_mano.winfo_exists():
-                return
-        except:
-            return
-        
-        self._ayuda_anim_fase = (self._ayuda_anim_fase + 1) % 20
-        
-        # Efecto de escala (pulsación)
-        if self._ayuda_anim_fase < 10:
-            scale = 1.0 + (self._ayuda_anim_fase / 10) * 0.1
-        else:
-            scale = 1.1 - ((self._ayuda_anim_fase - 10) / 10) * 0.1
-        
-        # Movimiento vertical suave
-        offset = int((self._ayuda_anim_fase % 10) * 0.5)
-        
-        self._ayuda_anim_job = self.after(80, self._animar_senalador)
-
-    def _mostrar_paso_ayuda(self):
-        """Mostrar el paso actual del tutorial"""
-        if not self._ayuda_activa:
-            return
-        
-        self.update_idletasks()
-        paso = PASOS_AYUDA[self._ayuda_paso]
-        total = len(PASOS_AYUDA)
-        
-        # Limpiar elementos previos
-        if self._ayuda_anim_job is not None:
-            self.after_cancel(self._ayuda_anim_job)
-            self._ayuda_anim_job = None
-        
-        for widget in (self._ayuda_panel, self._ayuda_indicador, self._ayuda_borde,
-                      getattr(self, '_ayuda_spotlight', None),
-                      getattr(self, '_ayuda_mano', None)):
-            if widget is not None and hasattr(widget, 'destroy'):
-                widget.destroy()
-        
-        # Obtener elemento objetivo
-        target = self._widget_objetivo(paso["objetivo"])
-        
-        if target is not None and target.winfo_exists():
-            # Coordenadas del elemento
-            tx = target.winfo_rootx() - self.winfo_rootx()
-            ty = target.winfo_rooty() - self.winfo_rooty()
-            tw = target.winfo_width()
-            th = target.winfo_height()
-            
-            # Centro del elemento para señalar
-            center_x = tx + tw // 2
-            center_y = ty + th // 2
-            
-            # Crear spotlight (borde azul luminoso)
-            self._crear_spotlight(tx, ty, tw, th)
-            
-            # Crear señalador con mano
-            self._crear_senalador_mano(center_x, center_y, apunta=paso["apunta"])
-        
-        # Crear ventana flotante del tutorial
-        self._crear_ventana_tutorial(paso, total)
-    
-    def _crear_ventana_tutorial(self, paso, total):
-        """Crear ventana flotante moderna del tutorial"""
-        # Contenedor principal con sombra
-        contenedor = tk.Frame(self, bg='#E2E8F0')
-        self._ayuda_panel = contenedor
-        
-        # Frame principal con bordes redondeados (simulados)
-        panel = tk.Frame(contenedor, bg='#FFFFFF', padx=0, pady=0)
-        panel.pack(fill="both", expand=True, padx=3, pady=3)
-        
-        # ==== HEADER AZUL CON DEGRADADO ====
-        header = tk.Frame(panel, bg='#1E40AF', height=60)
-        header.pack(fill="x")
-        header.pack_propagate(False)
-        
-        # Título del header
-        header_content = tk.Frame(header, bg='#1E40AF')
-        header_content.pack(fill="both", expand=True, padx=20, pady=15)
-        
-        tk.Label(
-            header_content,
-            text="💡 Tutorial del Sistema",
-            font=("Segoe UI", 14, "bold"),
-            fg="#FFFFFF",
-            bg='#1E40AF'
-        ).pack(side="left")
-        
-        # Botón cerrar en header
-        btn_cerrar = tk.Label(
-            header_content,
-            text="✖",
-            font=("Segoe UI", 16, "bold"),
-            fg="#FFFFFF",
-            bg='#1E40AF',
-            cursor="hand2"
-        )
-        btn_cerrar.pack(side="right")
-        btn_cerrar.bind("<Button-1>", lambda e: self.cerrar_ayuda())
-        
-        # ==== INDICADOR DE PROGRESO ====
-        progreso_frame = tk.Frame(panel, bg='#F8FAFC', height=50)
-        progreso_frame.pack(fill="x")
-        progreso_frame.pack_propagate(False)
-        
-        progreso_content = tk.Frame(progreso_frame, bg='#F8FAFC')
-        progreso_content.pack(expand=True)
-        
-        tk.Label(
-            progreso_content,
-            text=f"Paso {self._ayuda_paso + 1} de {total}",
-            font=("Segoe UI", 10, "bold"),
-            fg='#64748B',
-            bg='#F8FAFC'
-        ).pack(side="left", padx=(20, 10))
-        
-        # Puntos de progreso
-        puntos_frame = tk.Frame(progreso_content, bg='#F8FAFC')
-        puntos_frame.pack(side="left")
-        
-        for i in range(total):
-            color = '#3B82F6' if i <= self._ayuda_paso else '#CBD5E1'
-            tamano = 10 if i == self._ayuda_paso else 8
-            canvas = tk.Canvas(puntos_frame, width=tamano, height=tamano, 
-                             bg='#F8FAFC', highlightthickness=0)
-            canvas.pack(side="left", padx=3)
-            canvas.create_oval(2, 2, tamano-2, tamano-2, fill=color, outline=color)
-        
-        # ==== CONTENIDO ====
-        contenido = tk.Frame(panel, bg='#FFFFFF', padx=30, pady=25)
-        contenido.pack(fill="both", expand=True)
-        
-        # Título del paso
-        tk.Label(
-            contenido,
-            text=paso["titulo"],
-            font=("Segoe UI", 13, "bold"),
-            fg='#0F172A',
-            bg='#FFFFFF',
-            anchor="w",
-            justify="left"
-        ).pack(fill="x", pady=(0, 12))
-        
-        # Descripción
-        tk.Label(
-            contenido,
-            text=paso["texto"],
-            font=("Segoe UI", 10),
-            fg='#475569',
-            bg='#FFFFFF',
-            anchor="w",
-            justify="left",
-            wraplength=480
-        ).pack(fill="x", pady=(0, 20))
-        
-        # ==== BOTONES DE NAVEGACIÓN ====
-        botones = tk.Frame(panel, bg='#F8FAFC', height=70)
-        botones.pack(fill="x")
-        botones.pack_propagate(False)
-        
-        botones_content = tk.Frame(botones, bg='#F8FAFC')
-        botones_content.pack(fill="x", padx=30, pady=15)
-        
-        # Botón Anterior
-        if self._ayuda_paso > 0:
-            btn_anterior = tk.Button(
-                botones_content,
-                text="← Anterior",
-                font=("Segoe UI", 10, "bold"),
-                fg='#3B82F6',
-                bg='#EFF6FF',
-                activebackground='#DBEAFE',
-                activeforeground='#2563EB',
-                relief="flat",
-                cursor="hand2",
-                padx=20,
-                pady=10,
-                command=lambda: self._mover_ayuda(-1),
-                borderwidth=0
-            )
-            btn_anterior.pack(side="left")
-        
-        # Botón Omitir
-        btn_omitir = tk.Button(
-            botones_content,
-            text="Omitir tutorial",
-            font=("Segoe UI", 9),
-            fg='#94A3B8',
-            bg='#F8FAFC',
-            activebackground='#E2E8F0',
-            activeforeground='#64748B',
-            relief="flat",
-            cursor="hand2",
-            padx=15,
-            pady=8,
-            command=self.cerrar_ayuda,
-            borderwidth=0
-        )
-        btn_omitir.pack(side="left", padx=10)
-        
-        # Botón Siguiente/Finalizar
-        es_ultimo = self._ayuda_paso == total - 1
-        texto_btn = "Finalizar ✓" if es_ultimo else "Siguiente →"
-        color_btn = '#15803D' if es_ultimo else '#3B82F6'
-        color_hover = '#166534' if es_ultimo else '#2563EB'
-        
-        btn_siguiente = tk.Button(
-            botones_content,
-            text=texto_btn,
-            font=("Segoe UI", 10, "bold"),
-            fg='#FFFFFF',
-            bg=color_btn,
-            activebackground=color_hover,
-            activeforeground='#FFFFFF',
-            relief="flat",
-            cursor="hand2",
-            padx=25,
-            pady=10,
-            command=lambda: self._mover_ayuda(1),
-            borderwidth=0
-        )
-        btn_siguiente.pack(side="right")
-        
-        # Posicionar ventana
-        panel_w = 550
-        panel_h = 320
-        panel_x = max(30, (self.ancho - panel_w) // 2)
-        
-        if paso["objetivo"] == "header":
-            panel_y = 120
-        elif paso["objetivo"] in ("btn_abrir_0", "btn_carpeta_0"):
-            panel_y = max(100, int(self.alto * 0.20))
-        else:
-            panel_y = max(150, int(self.alto * 0.25))
-        
-        contenedor.place(x=panel_x, y=panel_y, width=panel_w, height=panel_h)
-        contenedor.lift()
 
     def verificar_actualizaciones(self):
         """Verificar y aplicar actualizaciones de todo el sistema"""
         print("=" * 60)
-        print("DEBUG: Botón 'Actualizar Sistema' presionado")
+        print("DEBUG: Bot├│n 'Actualizar Sistema' presionado")
         print("=" * 60)
         
         if actualizador_matriz is None:
             print("ERROR: actualizador_matriz es None")
             messagebox.showerror(
                 "Error",
-                "No se encontró el módulo de actualización.\n"
-                "Verifica que el archivo actualizador_matriz.py esté presente."
+                "No se encontr├│ el m├│dulo de actualizaci├│n.\n"
+                "Verifica que el archivo actualizador_matriz.py est├® presente."
             )
             return
         
         try:
             print("Llamando a actualizador_matriz.verificar_y_actualizar()...")
             actualizador_matriz.verificar_y_actualizar(self)
-            print("Función completada sin errores")
+            print("Funci├│n completada sin errores")
         except Exception as e:
             import traceback
             print("ERROR en verificar_actualizaciones:")
             print(traceback.format_exc())
             messagebox.showerror(
                 "Error",
-                f"Ocurrió un error al verificar actualizaciones:\n{e}\n\nVer consola para detalles."
+                f"Ocurri├│ un error al verificar actualizaciones:\n{e}\n\nVer consola para detalles."
             )
 
-
     def _mover_ayuda(self, delta: int):
-        """Mover al siguiente o anterior paso del tutorial"""
         nuevo = self._ayuda_paso + delta
         if 0 <= nuevo < len(PASOS_AYUDA):
             self._ayuda_paso = nuevo
@@ -1288,13 +856,10 @@ class InterfazMatriz(tk.Tk):
             self.cerrar_ayuda()
 
     def _widget_objetivo(self, clave: str):
-        """Obtener el widget objetivo para el paso actual"""
         if clave == "header":
             return self.header_lbl
         if clave == "btn_ayuda":
             return self.btn_ayuda
-        if clave == "btn_actualizar":
-            return self.btn_actualizar
         if clave == "tarjeta_0" and self._tarjetas_ui:
             return self._tarjetas_ui[0]["canvas"]
         if clave == "btn_abrir_0" and self._tarjetas_ui:
@@ -1302,6 +867,171 @@ class InterfazMatriz(tk.Tk):
         if clave == "btn_carpeta_0" and self._tarjetas_ui:
             return self._tarjetas_ui[0]["btn_carpeta"]
         return None
+
+    def _animar_indicador(self):
+        if not self._ayuda_activa or self._ayuda_indicador is None or not self._ayuda_indicador.winfo_exists():
+            return
+        self._ayuda_anim_fase = (self._ayuda_anim_fase + 1) % 6
+        offset_y = (0, -2, -4, -5, -4, -2)[self._ayuda_anim_fase]
+        bx, by = self._ayuda_base_pos
+        self._ayuda_indicador.place(x=bx, y=by + offset_y)
+        self._ayuda_anim_job = self.after(110, self._animar_indicador)
+
+    def _mostrar_paso_ayuda(self):
+        if not self._ayuda_activa:
+            return
+        self.update_idletasks()
+        paso = PASOS_AYUDA[self._ayuda_paso]
+        total = len(PASOS_AYUDA)
+
+        if self._ayuda_anim_job is not None:
+            self.after_cancel(self._ayuda_anim_job)
+            self._ayuda_anim_job = None
+
+        for widget in (self._ayuda_panel, self._ayuda_indicador, self._ayuda_borde):
+            if widget is not None:
+                widget.destroy()
+
+        # 1. Indicador 3D moderno animado apuntando al elemento
+        target = self._widget_objetivo(paso["objetivo"])
+        if target is not None and target.winfo_exists():
+            tx = target.winfo_rootx() - self.winfo_rootx()
+            ty = target.winfo_rooty() - self.winfo_rooty()
+            tw = target.winfo_width()
+            th = target.winfo_height()
+
+            if paso["objetivo"] != "header":
+                self._ayuda_borde = tk.Frame(self, bg="#2563EB")
+                self._ayuda_borde.place(x=max(0, tx - 3), y=max(0, ty - 3), width=tw + 6, height=4)
+
+            ind_pil = crear_indicador_3d_img(paso["etiqueta"], apunta=paso["apunta"], bg_fondo="#FFFFFF")
+            self._ayuda_ind_img = ImageTk.PhotoImage(ind_pil)
+            self._ayuda_indicador = tk.Label(
+                self,
+                image=self._ayuda_ind_img,
+                bg="#FFFFFF",
+                bd=0,
+                highlightthickness=0,
+            )
+            ind_x = max(12, min(tx + 4, self.ancho - ind_pil.width - 12))
+            if paso["objetivo"] in ("header", "btn_ayuda"):
+                ind_y = ty + th + 4
+            else:
+                ind_y = max(92, ty - ind_pil.height - 2)
+            self._ayuda_base_pos = (ind_x, ind_y)
+            self._ayuda_anim_fase = 0
+            self._ayuda_indicador.place(x=ind_x, y=ind_y)
+            self._ayuda_indicador.lift()
+            self._animar_indicador()
+
+        # 2. Tarjeta flotante moderna con barra de acento 3D y progreso
+        borde_panel = tk.Frame(self, bg="#1D4ED8", padx=2, pady=2)
+        self._ayuda_panel = borde_panel
+        tk.Frame(borde_panel, bg="#3B82F6", height=4).pack(fill="x")
+        panel = tk.Frame(borde_panel, bg="#FFFFFF", padx=22, pady=16)
+        panel.pack(fill="both", expand=True)
+
+        # Cabecera del paso + puntos de progreso
+        top = tk.Frame(panel, bg="#FFFFFF")
+        top.pack(fill="x", pady=(0, 8))
+        tk.Label(
+            top,
+            text=f"TUTORIAL ┬À PASO {self._ayuda_paso + 1} DE {total}",
+            font=("Segoe UI", 9, "bold"),
+            fg="#1D4ED8",
+            bg="#EFF6FF",
+            padx=10,
+            pady=4,
+        ).pack(side="left")
+
+        puntos = "  ".join("ÔùÅ" if i == self._ayuda_paso else "Ôùï" for i in range(total))
+        tk.Label(
+            top,
+            text=puntos,
+            font=("Segoe UI", 10),
+            fg="#2563EB",
+            bg="#FFFFFF",
+        ).pack(side="left", padx=12)
+
+        tk.Button(
+            top,
+            text="Ô£û",
+            font=("Segoe UI", 10, "bold"),
+            fg="#64748B",
+            bg="#FFFFFF",
+            activebackground="#F1F5F9",
+            relief="flat",
+            cursor="hand2",
+            command=self.cerrar_ayuda,
+        ).pack(side="right")
+
+        tk.Label(
+            panel,
+            text=paso["titulo"],
+            font=("Segoe UI", 13, "bold"),
+            fg="#0F172A",
+            bg="#FFFFFF",
+            anchor="w",
+        ).pack(fill="x", pady=(2, 6))
+
+        tk.Label(
+            panel,
+            text=paso["texto"],
+            font=("Segoe UI", 10),
+            fg="#334155",
+            bg="#FFFFFF",
+            justify="left",
+            wraplength=430,
+            anchor="w",
+        ).pack(fill="x", pady=(0, 14))
+
+        # Controles de navegaci├│n
+        nav = tk.Frame(panel, bg="#FFFFFF")
+        nav.pack(fill="x")
+
+        if self._ayuda_paso > 0:
+            tk.Button(
+                nav,
+                text="ÔåÉ Anterior",
+                font=("Segoe UI", 9, "bold"),
+                fg="#1D4ED8",
+                bg="#EFF6FF",
+                activebackground="#DBEAFE",
+                relief="flat",
+                cursor="hand2",
+                padx=14,
+                pady=7,
+                command=lambda: self._mover_ayuda(-1),
+            ).pack(side="left")
+
+        es_ultimo = self._ayuda_paso == total - 1
+        tk.Button(
+            nav,
+            text="Finalizar Ô£ö" if es_ultimo else "Siguiente ÔåÆ",
+            font=("Segoe UI", 9, "bold"),
+            fg="#FFFFFF",
+            bg="#15803D" if es_ultimo else "#1D4ED8",
+            activebackground="#166534" if es_ultimo else "#1E40AF",
+            activeforeground="#FFFFFF",
+            relief="flat",
+            cursor="hand2",
+            padx=16,
+            pady=7,
+            command=lambda: self._mover_ayuda(1),
+        ).pack(side="right")
+
+        panel_w = 490
+        panel_x = max(20, min(self.ancho - panel_w - 28, int(self.ancho * 0.42)))
+        if paso["objetivo"] == "btn_ayuda":
+            panel_x = max(20, (self.ancho - panel_w) // 2)
+            panel_y = 160
+        elif paso["objetivo"] in ("btn_abrir_0", "btn_carpeta_0"):
+            panel_y = max(115, int(self.alto * 0.25))
+        else:
+            panel_y = max(145, int(self.alto * 0.30))
+
+        borde_panel.place(x=panel_x, y=panel_y, width=panel_w)
+        borde_panel.lift()
 
 
 def main():
