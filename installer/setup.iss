@@ -58,6 +58,11 @@ Name: "quicklaunchicon"; Description: "Crear icono en Inicio rápido"; GroupDesc
 Source: "..\dist\Lector de planos\Lector de planos.exe"; DestDir: "{app}"; Flags: ignoreversion
 Source: "..\dist\Lector de planos\_internal\*"; DestDir: "{app}\_internal"; Flags: ignoreversion recursesubdirs createallsubdirs
 
+; Plantillas necesarias para EXIROS, SUPLOS, SIDOC
+Source: "..\templates\*.xlsx"; DestDir: "{app}\templates"; Flags: ignoreversion
+Source: "..\templates\*.docx"; DestDir: "{app}\templates"; Flags: ignoreversion
+Source: "..\templates\*.json"; DestDir: "{app}\templates"; Flags: ignoreversion
+
 [Icons]
 ; Acceso directo en Menú Inicio
 Name: "{group}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"

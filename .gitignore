@@ -79,8 +79,9 @@ CODIGOS_PROCESOS_EXTRAIDOS.txt
 *.xls
 !multimedia/*.xlsx  # Excepto multimedia
 !multimedia/*.xls
-!plantillas/*.xlsx
-!plantillas/*.docx
+!templates/*.xlsx  # Plantillas sin datos
+!templates/*.xls
+!templates/*.docx
 
 # PDFs confidenciales
 CCore2*.pdf
