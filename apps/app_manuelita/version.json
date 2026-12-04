@@ -1,0 +1,12 @@
+{
+  "version": "1.0.1",
+  "fecha": "2026-12-01",
+  "modulo": "MANUELITA",
+  "cambios": [
+    "Interfaz funcional con ExtractorMultiItem",
+    "Soporte multi-item (varios artículos por proceso)",
+    "Filas adicionales marcadas en verde",
+    "Integración con portal Egixia",
+    "Generación de Excel lleno automático"
+  ]
+}

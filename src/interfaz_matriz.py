@@ -144,7 +144,7 @@ GENERADORES = [
     },
     {
         "id": "manuelita",
-        "script": CARPETA / "apps" / "app_manuelita" / "interfaz_manuelita_azul_blanco.py",
+        "script": CARPETA / "apps" / "app_manuelita" / "interfaz_manuelita.py",
         "externo": True,
         "titulo": "MANUELITA",
         "titulo_pill": "GENERADOR MANUELITA",
