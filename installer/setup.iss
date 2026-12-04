@@ -2,7 +2,7 @@
 ; Generado con Inno Setup
 
 #define MyAppName "Sistema Matriz AGROPARTS"
-#define MyAppVersion "1.9.1"
+#define MyAppVersion "1.9.2"
 #define MyAppPublisher "AGROPARTS"
 #define MyAppURL "https://github.com/comeragroparts-lgtm/matriz"
 #define MyAppExeName "Lector de planos.exe"

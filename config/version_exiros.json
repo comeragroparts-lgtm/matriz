@@ -1,0 +1,12 @@
+{
+  "version": "1.1.0",
+  "fecha": "2026-12-01",
+  "modulo": "EXIROS",
+  "cambios": [
+    "Botón 'Crear Excel de muestra' para generar Excel automáticamente",
+    "Plantilla Excel incluida sin datos privados",
+    "Auto-creación de EXIROS.xlsx desde plantilla",
+    "Mejoras en gestión de archivos Excel",
+    "Integración con sistema de actualización"
+  ]
+}
