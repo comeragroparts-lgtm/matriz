@@ -214,22 +214,32 @@ class ActualizadorMatriz:
             
             if version_file:
                 print(f"   [WEB] Descargando: {version_file}")
+                print(f"   [WEB] URL API: {GITHUB_API_URL}{version_file}")
+                print(f"   [WEB] URL RAW: {GITHUB_RAW_URL}{version_file}")
                 content, status_code = _download_file_content(version_file)
                 
                 print(f"   [NET] Status: {status_code}")
+                print(f"   [NET] Content length: {len(content) if content else 0}")
                 
                 if status_code == 200 and content:
                     import json
-                    data = json.loads(content)
-                    return (
-                        data.get('version', '0.0.0'),
-                        data.get('fecha', 'Desconocida'),
-                        data.get('cambios', [])
-                    )
+                    try:
+                        data = json.loads(content)
+                        print(f"   [OK] JSON parseado: version={data.get('version')}")
+                        return (
+                            data.get('version', '0.0.0'),
+                            data.get('fecha', 'Desconocida'),
+                            data.get('cambios', [])
+                        )
+                    except json.JSONDecodeError as e:
+                        print(f"   [X] Error al parsear JSON: {e}")
+                        print(f"   [X] Content: {content[:200]}")
                 else:
                     print(f"   [X] Error HTTP {status_code}")
                     if status_code == 404:
                         print(f"   [i] Archivo no encontrado o sin permisos")
+                    elif status_code == 403:
+                        print(f"   [i] Acceso denegado - verifica token de GitHub")
         except Exception as e:
             print(f"   [X] Excepción: {type(e).__name__}: {e}")
         
