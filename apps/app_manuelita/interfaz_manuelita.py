@@ -4,8 +4,8 @@ Usa extractor_multiitem.py (hereda de extractor_deepseek_api.py sin modificarlo)
 - Procesos con VARIOS items: el item 1 va en la fila del proceso y los demás se agregan como
   filas nuevas, bajo el mismo N° PROCESO, marcadas en VERDE.
 - Conserva las demás hojas del Excel.
-Uso: python interfaz_cargar_excel.py                (abre la interfaz)
-     python interfaz_cargar_excel.py archivo.xlsx   (modo consola)
+Uso: python interfaz_manuelita.py                (abre la interfaz)
+     python interfaz_manuelita.py archivo.xlsx   (modo consola)
 """
 import os
 import re
@@ -24,6 +24,7 @@ from extractor_multiitem import ExtractorMultiItem
 CARPETA = os.path.dirname(os.path.abspath(__file__))
 VERDE = PatternFill(start_color="C6EFCE", end_color="C6EFCE", fill_type="solid")
 BASURA = re.compile(r'alexander|RFQ Solicitud|Recordatorio|^\s*MPW', re.I)
+PLANTILLA_NOMBRE = "Plantilla Excel Manuelita.xlsx"
 
 
 def _limpiar_desc(texto):
@@ -49,20 +50,19 @@ def procesar(ruta_excel, log=print):
     """Procesa el Excel y devuelve la ruta del Excel lleno (o None)."""
     ruta_excel = os.path.abspath(ruta_excel)
     if not os.path.exists(ruta_excel):
-        log(f"No existe el archivo: {ruta_excel}")
+        log(f"Archivo no encontrado: {ruta_excel}", "error")
         return None
 
-    log("Ejecutando extractor (se abrirá Chrome, no lo cierres)...")
+    log("Iniciando navegador Chrome (en segundo plano)...", "info")
     extractor = ExtractorMultiItem()
     crudo = extractor.procesar_con_deepseek(ruta_excel)
     if not crudo or not os.path.exists(str(crudo)):
-        log("No se generaron resultados (no hay filas por llenar o falló la extracción).")
+        log("No hay registros por procesar o falló la extracción", "warning")
         return None
 
-    base = os.path.splitext(os.path.basename(ruta_excel))[0]
-    base = re.sub(r'_LLENO_\d+_\d+$', '', base)
+    log("Generando Excel con resultados...", "info")
     salida = os.path.join(os.path.dirname(ruta_excel),
-                          f"{base}_LLENO_{datetime.now():%Y%m%d_%H%M%S}.xlsx")
+                          f"Excel Cargado - {datetime.now():%Y%m%d_%H%M%S}.xlsx")
     shutil.copy2(ruta_excel, salida)
 
     src = openpyxl.load_workbook(crudo).active
@@ -125,17 +125,17 @@ def procesar(ruta_excel, log=print):
             nuevas += 1
     wb.save(salida)
 
-    log(f"Filas llenas: {llenas}")
+    log(f"✅ Filas procesadas exitosamente: {llenas}", "success")
     if nuevas:
-        log(f"Filas nuevas (verdes) por items adicionales: {nuevas} en {len(extras)} proceso(s): "
-            + ', '.join(v[0] for v in extras.values()))
+        log(f"✅ Filas adicionales (items múltiples): {nuevas} en {len(extras)} proceso(s)", "success")
+        log(f"   Procesos multi-item: {', '.join(v[0] for v in extras.values())}", "info")
     for p, v in extractor.validacion_ds.items():
-        log(f"Validación DeepSeek {p}: {v}")
+        log(f"ℹ️  Validación DeepSeek proceso {p}: {v}", "info")
     if descartadas:
-        log(f"Lectura no confiable (se dejó vacío): {', '.join(descartadas)}")
+        log(f"⚠️  Lectura no confiable (dejados vacíos): {', '.join(descartadas)}", "warning")
     if sin_dato:
-        log(f"Sin datos (revisar en el portal): {', '.join(sin_dato)}")
-    log(f"Excel lleno: {salida}")
+        log(f"⚠️  Sin datos en portal (revisar manualmente): {', '.join(sin_dato)}", "warning")
+    log(f"📁 Excel generado: {os.path.basename(salida)}", "success")
     return salida
 
 
@@ -144,64 +144,194 @@ def abrir_interfaz():
     from tkinter import filedialog, messagebox, scrolledtext
 
     root = tk.Tk()
-    root.title("Manuelita - Llenado automático de Excel")
-    root.geometry("640x460")
-    root.configure(bg="white")
-
+    root.title("Manuelita - Extractor Automatizado")
+    root.geometry("800x650")
+    root.configure(bg="#0F766E")  # Verde Manuelita
+    
+    # Variables
     ruta = tk.StringVar()
-    tk.Label(root, text="Manuelita Automatización", font=("Segoe UI", 16, "bold"),
-             bg="white", fg="#0b3d91").pack(pady=(14, 2))
-    tk.Label(root, text="Carga el Excel y el sistema lo llena con los datos del portal",
-             bg="white").pack()
+    ultimo_excel_lleno = tk.StringVar()
 
-    fila = tk.Frame(root, bg="white")
-    fila.pack(fill="x", padx=16, pady=12)
-    tk.Entry(fila, textvariable=ruta).pack(side="left", fill="x", expand=True)
+    # Marco principal con padding
+    main_frame = tk.Frame(root, bg="white", relief="flat")
+    main_frame.pack(fill="both", expand=True, padx=3, pady=3)
+
+    # Header elegante
+    header = tk.Frame(main_frame, bg="#0F766E", height=100)
+    header.pack(fill="x")
+    header.pack_propagate(False)
+    
+    tk.Label(header, text="🏭 MANUELITA", font=("Segoe UI", 20, "bold"),
+             bg="#0F766E", fg="white").pack(pady=(15, 0))
+    tk.Label(header, text="Sistema de Extracción Automatizada de Procesos", 
+             font=("Segoe UI", 10), bg="#0F766E", fg="#99F6E4").pack()
+
+    # Área de contenido
+    content = tk.Frame(main_frame, bg="white")
+    content.pack(fill="both", expand=True, padx=20, pady=20)
+
+    # Sección 1: Plantilla
+    sec_plantilla = tk.LabelFrame(content, text="📋 PASO 1: Obtener Plantilla", 
+                                   font=("Segoe UI", 11, "bold"), bg="white", 
+                                   fg="#0F766E", relief="solid", bd=2)
+    sec_plantilla.pack(fill="x", pady=(0, 15))
+    
+    tk.Label(sec_plantilla, text="Descarga la plantilla Excel y llena los N° de Proceso", 
+             bg="white", fg="#666", font=("Segoe UI", 9)).pack(pady=10, padx=15, anchor="w")
+    
+    def descargar_plantilla():
+        try:
+            plantilla_origen = os.path.join(CARPETA, "exel de prueba.xlsx")
+            if not os.path.exists(plantilla_origen):
+                messagebox.showerror("Error", "No se encuentra la plantilla base")
+                return
+            
+            destino = filedialog.asksaveasfilename(
+                defaultextension=".xlsx",
+                filetypes=[("Excel", "*.xlsx")],
+                initialfile=PLANTILLA_NOMBRE,
+                title="Guardar plantilla como..."
+            )
+            
+            if destino:
+                shutil.copy2(plantilla_origen, destino)
+                messagebox.showinfo("✅ Plantilla Descargada", 
+                                    f"Plantilla guardada en:\n{destino}\n\n"
+                                    "Llénala con los N° de Proceso y vuelve a cargarla aquí.")
+        except Exception as e:
+            messagebox.showerror("Error", f"No se pudo descargar plantilla:\n{e}")
+    
+    tk.Button(sec_plantilla, text="📥 Descargar Plantilla Excel", 
+              command=descargar_plantilla, bg="#0D9488", fg="white",
+              font=("Segoe UI", 10, "bold"), relief="flat", padx=20, pady=8,
+              cursor="hand2").pack(pady=10)
+
+    # Sección 2: Cargar Excel
+    sec_cargar = tk.LabelFrame(content, text="📂 PASO 2: Cargar Excel de Carga", 
+                                font=("Segoe UI", 11, "bold"), bg="white", 
+                                fg="#0F766E", relief="solid", bd=2)
+    sec_cargar.pack(fill="x", pady=(0, 15))
+    
+    fila = tk.Frame(sec_cargar, bg="white")
+    fila.pack(fill="x", padx=15, pady=10)
+    
+    entry_ruta = tk.Entry(fila, textvariable=ruta, font=("Segoe UI", 9), 
+                          relief="solid", bd=1)
+    entry_ruta.pack(side="left", fill="x", expand=True, ipady=4)
 
     def elegir():
-        f = filedialog.askopenfilename(initialdir=CARPETA, filetypes=[("Excel", "*.xlsx")])
+        f = filedialog.askopenfilename(initialdir=CARPETA, 
+                                       filetypes=[("Excel", "*.xlsx")],
+                                       title="Selecciona Excel de Carga")
         if f:
             ruta.set(f)
+            log("✅ Excel cargado: " + os.path.basename(f), "success")
 
-    tk.Button(fila, text="Cargar Excel", command=elegir, bg="#0b3d91", fg="white").pack(side="left", padx=6)
+    tk.Button(fila, text="Buscar", command=elegir, bg="#0D9488", fg="white",
+              font=("Segoe UI", 9, "bold"), relief="flat", padx=15,
+              cursor="hand2").pack(side="left", padx=(10, 0))
 
-    caja = scrolledtext.ScrolledText(root, height=16, state="disabled")
-    caja.pack(fill="both", expand=True, padx=16)
+    # Logs con estilo
+    log_frame = tk.LabelFrame(content, text="📊 Registro de Actividad", 
+                              font=("Segoe UI", 11, "bold"), bg="white",
+                              fg="#0F766E", relief="solid", bd=2)
+    log_frame.pack(fill="both", expand=True, pady=(0, 15))
+    
+    caja = scrolledtext.ScrolledText(log_frame, height=12, state="disabled",
+                                      bg="#F9FAFB", fg="#1F2937", 
+                                      font=("Consolas", 9), relief="flat",
+                                      wrap="word")
+    caja.pack(fill="both", expand=True, padx=10, pady=10)
+    
+    # Tags para colores
+    caja.tag_config("success", foreground="#059669", font=("Consolas", 9, "bold"))
+    caja.tag_config("error", foreground="#DC2626", font=("Consolas", 9, "bold"))
+    caja.tag_config("warning", foreground="#D97706", font=("Consolas", 9, "bold"))
+    caja.tag_config("info", foreground="#0284C7", font=("Consolas", 9))
+    caja.tag_config("header", foreground="#0F766E", font=("Consolas", 10, "bold"))
 
-    def log(msg):
+    def log(msg, tipo="info"):
         def _w():
             caja.configure(state="normal")
-            caja.insert("end", str(msg) + "\n")
+            timestamp = datetime.now().strftime("%H:%M:%S")
+            prefix = ""
+            if tipo == "success": prefix = "✅"
+            elif tipo == "error": prefix = "❌"
+            elif tipo == "warning": prefix = "⚠️"
+            elif tipo == "info": prefix = "ℹ️"
+            elif tipo == "header": prefix = "═══"
+            
+            caja.insert("end", f"[{timestamp}] {prefix} ", tipo)
+            caja.insert("end", f"{msg}\n")
             caja.see("end")
             caja.configure(state="disabled")
         root.after(0, _w)
+    
+    # Botones de acción
+    botones_frame = tk.Frame(content, bg="white")
+    botones_frame.pack(fill="x")
+    
+    boton_ejecutar = tk.Button(botones_frame, text="🚀 EJECUTAR EXTRACCIÓN", 
+                                bg="#0F766E", fg="white",
+                                font=("Segoe UI", 12, "bold"), relief="flat",
+                                padx=30, pady=12, cursor="hand2")
+    boton_ejecutar.pack(side="left", expand=True, fill="x", padx=(0, 5))
+    
+    boton_abrir = tk.Button(botones_frame, text="📂 Abrir Excel Cargado", 
+                            bg="#0D9488", fg="white",
+                            font=("Segoe UI", 10, "bold"), relief="flat",
+                            padx=20, pady=12, cursor="hand2", state="disabled")
+    boton_abrir.pack(side="left", expand=True, fill="x", padx=(5, 0))
 
-    boton = tk.Button(root, text="EJECUTAR", bg="#0b3d91", fg="white",
-                      font=("Segoe UI", 12, "bold"))
-    boton.pack(pady=12)
+    def abrir_resultado():
+        if ultimo_excel_lleno.get() and os.path.exists(ultimo_excel_lleno.get()):
+            os.startfile(ultimo_excel_lleno.get())
+        else:
+            messagebox.showwarning("Sin resultado", "Primero ejecuta una extracción")
+
+    boton_abrir.configure(command=abrir_resultado)
 
     def trabajo():
         try:
+            log("═══ INICIANDO PROCESO DE EXTRACCIÓN ═══", "header")
+            log(f"Excel de entrada: {os.path.basename(ruta.get())}", "info")
+            
             salida = procesar(ruta.get(), log)
+            
             if salida:
-                root.after(0, lambda: (messagebox.showinfo("Listo", f"Excel lleno:\n{salida}"),
-                                       os.startfile(os.path.dirname(salida))))
+                ultimo_excel_lleno.set(salida)
+                boton_abrir.configure(state="normal")
+                log("═══ PROCESO COMPLETADO EXITOSAMENTE ═══", "header")
+                root.after(0, lambda: messagebox.showinfo("✅ Completado", 
+                    f"Excel listo:\n{os.path.basename(salida)}\n\n"
+                    "Usa el botón 'Abrir Excel Cargado' para verlo."))
             else:
-                root.after(0, lambda: messagebox.showwarning("Aviso", "No se generó el Excel. Revisa el registro."))
-        except Exception:
-            log(traceback.format_exc())
+                log("No se generó el Excel. Revisa el registro.", "error")
+                root.after(0, lambda: messagebox.showwarning("Aviso", 
+                    "No se generó el Excel. Revisa el registro de actividad."))
+        except Exception as e:
+            log(f"ERROR CRÍTICO: {str(e)}", "error")
+            log(traceback.format_exc(), "error")
         finally:
-            root.after(0, lambda: boton.configure(state="normal"))
+            root.after(0, lambda: boton_ejecutar.configure(state="normal", 
+                text="🚀 EJECUTAR EXTRACCIÓN"))
 
     def ejecutar():
         if not ruta.get():
-            messagebox.showwarning("Falta Excel", "Primero carga el Excel.")
+            messagebox.showwarning("Falta Excel", "Primero carga el Excel de Carga.")
             return
-        boton.configure(state="disabled")
-        log(f"Procesando: {ruta.get()}")
+        boton_ejecutar.configure(state="disabled", text="⏳ Procesando...")
+        caja.configure(state="normal")
+        caja.delete(1.0, "end")
+        caja.configure(state="disabled")
         threading.Thread(target=trabajo, daemon=True).start()
 
-    boton.configure(command=ejecutar)
+    boton_ejecutar.configure(command=ejecutar)
+    
+    # Log inicial
+    log("═══ SISTEMA LISTO ═══", "header")
+    log("Descarga la plantilla, llénala y cárgala aquí", "info")
+    
     root.mainloop()
 
 
