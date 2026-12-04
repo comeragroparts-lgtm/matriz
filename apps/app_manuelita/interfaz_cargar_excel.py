@@ -46,21 +46,32 @@ def _num(v):
         return v
 
 
-def procesar(ruta_excel, log=print):
+def procesar(ruta_excel, log=print, actualizar_progreso=None):
     """Procesa el Excel y devuelve la ruta del Excel lleno (o None)."""
     ruta_excel = os.path.abspath(ruta_excel)
     if not os.path.exists(ruta_excel):
         log(f"Archivo no encontrado: {ruta_excel}", "error")
         return None
 
+    if actualizar_progreso:
+        actualizar_progreso(15, "Iniciando navegador...")
     log("Iniciando navegador Chrome (en segundo plano)...", "info")
+    
     extractor = ExtractorMultiItem()
+    
+    if actualizar_progreso:
+        actualizar_progreso(30, "Extrayendo datos del portal...")
+    
     crudo = extractor.procesar_con_deepseek(ruta_excel)
+    
     if not crudo or not os.path.exists(str(crudo)):
         log("No hay registros por procesar o falló la extracción", "warning")
         return None
 
+    if actualizar_progreso:
+        actualizar_progreso(70, "Generando Excel con resultados...")
     log("Generando Excel con resultados...", "info")
+    
     salida = os.path.join(os.path.dirname(ruta_excel),
                           f"Excel Cargado - {datetime.now():%Y%m%d_%H%M%S}.xlsx")
     shutil.copy2(ruta_excel, salida)
@@ -124,6 +135,9 @@ def procesar(ruta_excel, log=print):
                 ws.cell(nr, col).fill = VERDE
             nuevas += 1
     wb.save(salida)
+
+    if actualizar_progreso:
+        actualizar_progreso(95, "Finalizando...")
 
     log(f"✅ Filas procesadas exitosamente: {llenas}", "success")
     if nuevas:
@@ -237,11 +251,38 @@ def abrir_interfaz():
                               fg="#0F766E", relief="solid", bd=2)
     log_frame.pack(fill="both", expand=True, pady=(0, 15))
     
-    caja = scrolledtext.ScrolledText(log_frame, height=12, state="disabled",
+    # Barra de progreso
+    progress_frame = tk.Frame(log_frame, bg="white")
+    progress_frame.pack(fill="x", padx=10, pady=(10, 5))
+    
+    progress_label = tk.Label(progress_frame, text="Listo para comenzar", 
+                              font=("Segoe UI", 9), bg="white", fg="#666")
+    progress_label.pack(anchor="w")
+    
+    from tkinter import ttk
+    progress_bar = ttk.Progressbar(progress_frame, mode='determinate', 
+                                   length=400, style="green.Horizontal.TProgressbar")
+    progress_bar.pack(fill="x", pady=5)
+    
+    # Configurar estilo de la barra
+    style = ttk.Style()
+    style.theme_use('default')
+    style.configure("green.Horizontal.TProgressbar", 
+                    troughcolor='#E5E7EB',
+                    background='#0F766E',
+                    bordercolor='#0F766E',
+                    lightcolor='#0D9488',
+                    darkcolor='#0F766E')
+    
+    progress_percent = tk.Label(progress_frame, text="0%", 
+                                font=("Segoe UI", 9, "bold"), bg="white", fg="#0F766E")
+    progress_percent.pack(anchor="e")
+    
+    caja = scrolledtext.ScrolledText(log_frame, height=10, state="disabled",
                                       bg="#F9FAFB", fg="#1F2937", 
                                       font=("Consolas", 9), relief="flat",
                                       wrap="word")
-    caja.pack(fill="both", expand=True, padx=10, pady=10)
+    caja.pack(fill="both", expand=True, padx=10, pady=(0, 10))
     
     # Tags para colores
     caja.tag_config("success", foreground="#059669", font=("Consolas", 9, "bold"))
@@ -265,6 +306,13 @@ def abrir_interfaz():
             caja.insert("end", f"{msg}\n")
             caja.see("end")
             caja.configure(state="disabled")
+        root.after(0, _w)
+    
+    def actualizar_progreso(porcentaje, texto="Procesando..."):
+        def _w():
+            progress_bar['value'] = porcentaje
+            progress_percent.config(text=f"{int(porcentaje)}%")
+            progress_label.config(text=texto)
         root.after(0, _w)
     
     # Botones de acción
@@ -293,12 +341,20 @@ def abrir_interfaz():
 
     def trabajo():
         try:
+            actualizar_progreso(0, "Iniciando...")
             log("═══ INICIANDO PROCESO DE EXTRACCIÓN ═══", "header")
             log(f"Excel de entrada: {os.path.basename(ruta.get())}", "info")
             
-            salida = procesar(ruta.get(), log)
+            actualizar_progreso(10, "Configurando navegador...")
+            
+            # Wrapper para log con progreso
+            def log_progreso(msg, tipo="info"):
+                log(msg, tipo)
+            
+            salida = procesar(ruta.get(), log_progreso, actualizar_progreso)
             
             if salida:
+                actualizar_progreso(100, "✅ Completado")
                 ultimo_excel_lleno.set(salida)
                 boton_abrir.configure(state="normal")
                 log("═══ PROCESO COMPLETADO EXITOSAMENTE ═══", "header")
@@ -306,10 +362,12 @@ def abrir_interfaz():
                     f"Excel listo:\n{os.path.basename(salida)}\n\n"
                     "Usa el botón 'Abrir Excel Cargado' para verlo."))
             else:
+                actualizar_progreso(0, "Error - No se generó Excel")
                 log("No se generó el Excel. Revisa el registro.", "error")
                 root.after(0, lambda: messagebox.showwarning("Aviso", 
                     "No se generó el Excel. Revisa el registro de actividad."))
         except Exception as e:
+            actualizar_progreso(0, "Error crítico")
             log(f"ERROR CRÍTICO: {str(e)}", "error")
             log(traceback.format_exc(), "error")
         finally:
@@ -324,6 +382,9 @@ def abrir_interfaz():
         caja.configure(state="normal")
         caja.delete(1.0, "end")
         caja.configure(state="disabled")
+        progress_bar['value'] = 0
+        progress_percent.config(text="0%")
+        progress_label.config(text="Iniciando...")
         threading.Thread(target=trabajo, daemon=True).start()
 
     boton_ejecutar.configure(command=ejecutar)
