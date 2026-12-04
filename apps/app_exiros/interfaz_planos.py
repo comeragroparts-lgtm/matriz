@@ -482,6 +482,8 @@ class App(tk.Tk):
         self.lbl_excel = tk.Label(barra, text="Estándar configurado", font=(FUENTE, 9), fg="#CBD5E1",
                                   bg=COLOR_AZUL_MARINO, anchor="w")
         self.lbl_excel.pack(side="left", padx=(12, 8), fill="x", expand=True)
+        ttk.Button(barra, text="Crear Excel de muestra", style="BotonSecundarioClaro.TButton",
+                   command=self.crear_excel_muestra).pack(side="left", padx=4)
         ttk.Button(barra, text="Abrir Excel", style="BotonSecundarioClaro.TButton",
                    command=self.abrir_excel).pack(side="left", padx=4)
         self.btn_ayuda = tk.Button(
@@ -1038,6 +1040,55 @@ class App(tk.Tk):
     def abrir_excel(self):
         if self.excel:
             os.startfile(self.excel)
+
+    def crear_excel_muestra(self):
+        """Crea un Excel de muestra desde la plantilla si no existe."""
+        try:
+            # Verificar si ya existe un Excel
+            try:
+                excel_existente = buscar_excel()
+                respuesta = messagebox.askyesno(
+                    "Excel ya existe",
+                    f"Ya existe un Excel de control:\n{excel_existente.name}\n\n"
+                    "¿Deseas crear uno nuevo de todas formas?\n"
+                    "(El existente NO se borrará)"
+                )
+                if not respuesta:
+                    return
+            except ValueError:
+                pass  # No existe Excel, continuar creando
+            
+            # Copiar plantilla
+            plantilla = CARPETA / "templates" / "Plantilla EXIROS.xlsx"
+            if not plantilla.exists():
+                messagebox.showerror(
+                    "Plantilla no encontrada",
+                    f"No se encuentra la plantilla en:\n{plantilla}\n\n"
+                    "Asegúrate de que la carpeta 'templates' existe y contiene 'Plantilla EXIROS.xlsx'"
+                )
+                return
+            
+            # Crear nombre único si ya existe
+            contador = 1
+            destino = CARPETA / "EXIROS.xlsx"
+            while destino.exists():
+                destino = CARPETA / f"EXIROS ({contador}).xlsx"
+                contador += 1
+            
+            shutil.copy(plantilla, destino)
+            self.set_excel(destino)
+            
+            messagebox.showinfo(
+                "Excel creado",
+                f"✅ Excel de muestra creado exitosamente:\n{destino.name}\n\n"
+                "Ahora puedes cargar planos y actualizar el Excel."
+            )
+            self.log(f"✅ Excel de muestra creado: {destino.name}")
+            log_debug.info(f"Excel de muestra creado: {destino}")
+            
+        except Exception as e:
+            log_debug.exception("Error al crear Excel de muestra")
+            messagebox.showerror("Error", f"No se pudo crear el Excel:\n{e}")
 
     def abrir_reporte(self):
         reporte = self.ultimo_reporte or max(REPORTES.glob("*.json"), default=None, key=os.path.getmtime)
