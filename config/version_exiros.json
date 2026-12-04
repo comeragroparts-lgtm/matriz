@@ -1,12 +1,12 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "fecha": "2026-12-01",
   "modulo": "EXIROS",
   "cambios": [
-    "Botón 'Crear Excel de muestra' para generar Excel automáticamente",
-    "Plantilla Excel incluida sin datos privados",
-    "Auto-creación de EXIROS.xlsx desde plantilla",
-    "Mejoras en gestión de archivos Excel",
-    "Integración con sistema de actualización"
+    "Botón 'Cargar plantilla Excel...' para seleccionar archivo desde cualquier ubicación",
+    "Usuario puede traer plantilla por WhatsApp, USB, etc.",
+    "Validación automática de hoja 'Control actual Exiros'",
+    "Gestión inteligente de nombres duplicados",
+    "Mensaje claro cuando no hay Excel configurado"
   ]
 }

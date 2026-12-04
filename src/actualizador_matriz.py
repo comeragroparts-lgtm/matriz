@@ -118,7 +118,7 @@ MODULOS = {
         "archivos": [
             "apps/app_exiros/interfaz_planos.py",
             "apps/app_exiros/leer_planos.py",
-            "apps/app_exiros/version.json"
+            "config/version_exiros.json"
         ],
         "icono": "📋",
         "color": "#004B9B"

@@ -482,7 +482,7 @@ class App(tk.Tk):
         self.lbl_excel = tk.Label(barra, text="Estándar configurado", font=(FUENTE, 9), fg="#CBD5E1",
                                   bg=COLOR_AZUL_MARINO, anchor="w")
         self.lbl_excel.pack(side="left", padx=(12, 8), fill="x", expand=True)
-        ttk.Button(barra, text="Crear Excel de muestra", style="BotonSecundarioClaro.TButton",
+        ttk.Button(barra, text="Cargar plantilla Excel...", style="BotonSecundarioClaro.TButton",
                    command=self.crear_excel_muestra).pack(side="left", padx=4)
         ttk.Button(barra, text="Abrir Excel", style="BotonSecundarioClaro.TButton",
                    command=self.abrir_excel).pack(side="left", padx=4)
@@ -1042,7 +1042,7 @@ class App(tk.Tk):
             os.startfile(self.excel)
 
     def crear_excel_muestra(self):
-        """Crea un Excel de muestra desde la plantilla si no existe."""
+        """Permite cargar una plantilla Excel desde cualquier ubicación."""
         try:
             # Verificar si ya existe un Excel
             try:
@@ -1050,21 +1050,44 @@ class App(tk.Tk):
                 respuesta = messagebox.askyesno(
                     "Excel ya existe",
                     f"Ya existe un Excel de control:\n{excel_existente.name}\n\n"
-                    "¿Deseas crear uno nuevo de todas formas?\n"
+                    "¿Deseas cargar otro de todas formas?\n"
                     "(El existente NO se borrará)"
                 )
                 if not respuesta:
                     return
             except ValueError:
-                pass  # No existe Excel, continuar creando
+                pass  # No existe Excel, continuar
             
-            # Copiar plantilla
-            plantilla = CARPETA / "templates" / "Plantilla EXIROS.xlsx"
-            if not plantilla.exists():
+            # Abrir diálogo para seleccionar plantilla
+            archivo_plantilla = filedialog.askopenfilename(
+                title="Selecciona la plantilla Excel de EXIROS",
+                filetypes=[
+                    ("Archivos Excel", "*.xlsx *.xls"),
+                    ("Todos los archivos", "*.*")
+                ],
+                initialdir=str(Path.home() / "Downloads")
+            )
+            
+            if not archivo_plantilla:
+                return  # Usuario canceló
+            
+            plantilla_path = Path(archivo_plantilla)
+            
+            # Verificar que tenga la hoja requerida
+            try:
+                wb_test = openpyxl.load_workbook(plantilla_path, read_only=True)
+                if HOJA not in wb_test.sheetnames:
+                    messagebox.showerror(
+                        "Excel inválido",
+                        f"El archivo seleccionado no tiene la hoja requerida:\n'{HOJA}'\n\n"
+                        f"Hojas encontradas: {', '.join(wb_test.sheetnames)}"
+                    )
+                    return
+                wb_test.close()
+            except Exception as e:
                 messagebox.showerror(
-                    "Plantilla no encontrada",
-                    f"No se encuentra la plantilla en:\n{plantilla}\n\n"
-                    "Asegúrate de que la carpeta 'templates' existe y contiene 'Plantilla EXIROS.xlsx'"
+                    "Error al leer Excel",
+                    f"No se pudo leer el archivo:\n{e}"
                 )
                 return
             
@@ -1075,20 +1098,21 @@ class App(tk.Tk):
                 destino = CARPETA / f"EXIROS ({contador}).xlsx"
                 contador += 1
             
-            shutil.copy(plantilla, destino)
+            # Copiar archivo
+            shutil.copy(plantilla_path, destino)
             self.set_excel(destino)
             
             messagebox.showinfo(
-                "Excel creado",
-                f"✅ Excel de muestra creado exitosamente:\n{destino.name}\n\n"
+                "Excel cargado",
+                f"✅ Excel cargado exitosamente:\n{destino.name}\n\n"
                 "Ahora puedes cargar planos y actualizar el Excel."
             )
-            self.log(f"✅ Excel de muestra creado: {destino.name}")
-            log_debug.info(f"Excel de muestra creado: {destino}")
+            self.log(f"✅ Excel cargado desde: {plantilla_path.name} → {destino.name}")
+            log_debug.info(f"Excel cargado: {destino}")
             
         except Exception as e:
-            log_debug.exception("Error al crear Excel de muestra")
-            messagebox.showerror("Error", f"No se pudo crear el Excel:\n{e}")
+            log_debug.exception("Error al cargar Excel")
+            messagebox.showerror("Error", f"No se pudo cargar el Excel:\n{e}")
 
     def abrir_reporte(self):
         reporte = self.ultimo_reporte or max(REPORTES.glob("*.json"), default=None, key=os.path.getmtime)
