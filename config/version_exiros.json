@@ -1,12 +1,12 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0",
   "fecha": "2026-12-01",
   "modulo": "EXIROS",
   "cambios": [
-    "Botón 'Cargar plantilla Excel...' para seleccionar archivo desde cualquier ubicación",
-    "Usuario puede traer plantilla por WhatsApp, USB, etc.",
-    "Validación automática de hoja 'Control actual Exiros'",
-    "Gestión inteligente de nombres duplicados",
-    "Mensaje claro cuando no hay Excel configurado"
+    "Plantillas Excel y Word desde templates/ automáticamente",
+    "Sin botones manuales, todo automático",
+    "Actualizador descarga plantillas binarias (.xlsx, .docx)",
+    "Copia automática de Plantilla EXIROS.xlsx al iniciar",
+    "Sistema de templates estándar para todos los PC"
   ]
 }

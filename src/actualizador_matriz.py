@@ -118,7 +118,10 @@ MODULOS = {
         "archivos": [
             "apps/app_exiros/interfaz_planos.py",
             "apps/app_exiros/leer_planos.py",
-            "config/version_exiros.json"
+            "config/version_exiros.json",
+            "templates/Plantilla EXIROS.xlsx",
+            "templates/Plantilla solicitud.docx",
+            "templates/correos_compradores.json"
         ],
         "icono": "📋",
         "color": "#004B9B"
@@ -371,7 +374,7 @@ class ActualizadorMatriz:
                 print(f"[WEB] Descargando: {archivo}")
                 
                 # Detectar si es binario
-                is_binary = archivo.endswith(('.png', '.jpg', '.ico', '.exe', '.dll', '.so'))
+                is_binary = archivo.endswith(('.png', '.jpg', '.ico', '.exe', '.dll', '.so', '.xlsx', '.docx', '.xls', '.doc'))
                 
                 content, status_code = _download_file_content(archivo, is_binary=is_binary)
                 

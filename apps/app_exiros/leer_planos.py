@@ -574,7 +574,15 @@ def buscar_excel():
     candidatos = [p for p in CARPETA.glob("*.xlsx")
                   if not p.name.startswith("~$") and HOJA in openpyxl.load_workbook(p, read_only=True).sheetnames]
     if len(candidatos) == 0:
-        raise ValueError(f"No hay Excel con la hoja '{HOJA}'.\n\nUsa el botón 'Cargar plantilla Excel...' para comenzar.")
+        # No hay Excel, copiar plantilla desde templates
+        plantilla = CARPETA / "templates" / "Plantilla EXIROS.xlsx"
+        if plantilla.exists():
+            destino = CARPETA / "EXIROS.xlsx"
+            shutil.copy(plantilla, destino)
+            log_debug.info(f"No se encontró Excel. Copiada plantilla desde templates: {destino.name}")
+            return destino
+        else:
+            raise ValueError(f"No hay Excel con la hoja '{HOJA}' y no se encuentra plantilla en templates/Plantilla EXIROS.xlsx")
     elif len(candidatos) > 1:
         nombres = ", ".join(p.name for p in candidatos)
         raise ValueError(f"Debe haber un solo Excel con la hoja '{HOJA}' en la carpeta (encontrados: {nombres}).")
