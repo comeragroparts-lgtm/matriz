@@ -25,6 +25,17 @@ else:
 
 EMPAQUETADO = getattr(sys, "frozen", False)
 
+# Si está empaquetado, agregar paths necesarios para los módulos
+if EMPAQUETADO:
+    # Agregar _internal al path para que encuentre los módulos empaquetados
+    internal_path = CARPETA / "_internal"
+    if internal_path.exists() and str(internal_path) not in sys.path:
+        sys.path.insert(0, str(internal_path))
+    # Agregar apps al path
+    apps_path = internal_path / "apps" if internal_path.exists() else CARPETA / "apps"
+    if apps_path.exists() and str(apps_path) not in sys.path:
+        sys.path.insert(0, str(apps_path))
+
 
 def ruta_recurso(relativa: str) -> Path:
     """Busca un recurso en assets/ local o dentro de _MEIPASS."""
@@ -1157,21 +1168,41 @@ class InterfazMatriz(tk.Tk):
 
 def main():
     if "--exiros" in sys.argv:
+        # Agregar directorio al path
         exiros_dir = str(CARPETA / "apps" / "app_exiros")
         if exiros_dir not in sys.path:
             sys.path.insert(0, exiros_dir)
+        
+        # Si está empaquetado, también intentar desde _internal
+        if EMPAQUETADO:
+            internal_exiros = str(CARPETA / "_internal" / "apps" / "app_exiros")
+            if internal_exiros not in sys.path:
+                sys.path.insert(0, internal_exiros)
+        
         from interfaz_planos import App
         App().mainloop()
     elif "--suplos" in sys.argv:
         suplos_dir = str(CARPETA / "apps" / "app_suplos")
         if suplos_dir not in sys.path:
             sys.path.insert(0, suplos_dir)
+        
+        if EMPAQUETADO:
+            internal_suplos = str(CARPETA / "_internal" / "apps" / "app_suplos")
+            if internal_suplos not in sys.path:
+                sys.path.insert(0, internal_suplos)
+        
         from interfaz_suplos import App
         App().mainloop()
     elif "--sidoc" in sys.argv:
         sidoc_dir = str(CARPETA / "apps" / "app_sidoc")
         if sidoc_dir not in sys.path:
             sys.path.insert(0, sidoc_dir)
+        
+        if EMPAQUETADO:
+            internal_sidoc = str(CARPETA / "_internal" / "apps" / "app_sidoc")
+            if internal_sidoc not in sys.path:
+                sys.path.insert(0, internal_sidoc)
+        
         from interfaz_sidoc import App
         App().mainloop()
     else:
