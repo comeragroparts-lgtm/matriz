@@ -50,7 +50,7 @@ ArchitecturesInstallIn64BitMode=x64compatible
 Name: "spanish"; MessagesFile: "compiler:Languages\Spanish.isl"
 
 [Tasks]
-Name: "desktopicon"; Description: "Crear icono en el {cm:Desktop}"; GroupDescription: "Iconos adicionales:"
+Name: "desktopicon"; Description: "Crear icono en el Escritorio"; GroupDescription: "Iconos adicionales:"
 Name: "quicklaunchicon"; Description: "Crear icono en Inicio rápido"; GroupDescription: "Iconos adicionales:"; Flags: unchecked
 
 [Files]
