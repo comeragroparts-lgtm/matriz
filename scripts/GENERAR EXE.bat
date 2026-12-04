@@ -2,49 +2,61 @@
 rem ═══════════════════════════════════════════════════════════════════
 rem  🏗️  GENERADOR DE EJECUTABLE - Sistema Matriz AGROPARTS
 rem ═══════════════════════════════════════════════════════════════════
-rem  Genera "Lector de planos.exe" usando PyInstaller
-rem  Estructura profesional con src/, apps/, assets/, config/
+rem  Genera carpeta "Lector de planos/" con ejecutable optimizado
+rem  Versión ONEDIR: Abre en 2-3 segundos (rápido)
 rem ═══════════════════════════════════════════════════════════════════
 
 echo.
 echo ╔═══════════════════════════════════════════════════════════════╗
 echo ║          GENERADOR DE EJECUTABLE - Sistema Matriz            ║
+echo ║                   Version Optimizada (Rapida)                 ║
 echo ╚═══════════════════════════════════════════════════════════════╝
 echo.
 
 cd /d "%~dp0.."
 
-echo [1/4] Verificando estructura...
-if not exist "src\interfaz_matriz.py" (
-    echo ERROR: No se encuentra src\interfaz_matriz.py
+echo [1/5] Verificando Python...
+python --version >nul 2>&1
+if errorlevel 1 (
+    echo ❌ ERROR: Python no esta instalado
     pause
     exit /b 1
 )
+echo      ✅ Python encontrado
 
-echo [2/4] Configurando PyInstaller...
-python -m PyInstaller --noconfirm --onefile --windowed ^
+echo [2/5] Verificando estructura del proyecto...
+if not exist "src\interfaz_matriz.py" (
+    echo ❌ ERROR: No se encuentra src\interfaz_matriz.py
+    pause
+    exit /b 1
+)
+echo      ✅ Estructura correcta
+
+echo [3/5] Limpiando builds anteriores...
+if exist "dist\Lector de planos" (
+    rmdir /S /Q "dist\Lector de planos" 2>nul
+)
+if exist "build\Lector de planos" (
+    rmdir /S /Q "build\Lector de planos" 2>nul
+)
+echo      ✅ Limpieza completada
+
+echo [4/5] Generando ejecutable (esto tarda 2-3 minutos)...
+echo.
+
+python -m PyInstaller --noconfirm --onedir --windowed ^
   --name "Lector de planos" ^
   --icon "%~dp0..\assets\images\dddddd.ico" ^
-  --paths "%~dp0..\src" ^
-  --paths "%~dp0..\apps\app_exiros" ^
-  --paths "%~dp0..\apps\app_suplos" ^
-  --paths "%~dp0..\apps\app_sidoc" ^
-  --paths "%~dp0..\apps\app_riopaila" ^
-  --paths "%~dp0..\apps\app_manuelita" ^
-  --paths "%~dp0..\config" ^
   --add-data "%~dp0..\assets;assets" ^
   --add-data "%~dp0..\templates;templates" ^
   --add-data "%~dp0..\config;config" ^
   --add-data "%~dp0..\apps;apps" ^
-  --hidden-import interfaz_matriz ^
-  --hidden-import actualizador_matriz ^
-  --hidden-import actualizar_exe ^
   --hidden-import interfaz_planos ^
   --hidden-import interfaz_suplos ^
   --hidden-import interfaz_sidoc ^
   --hidden-import leer_planos ^
-  --hidden-import leer_suplos ^
-  --hidden-import leer_sidoc ^
+  --hidden-import actualizador_matriz ^
+  --hidden-import actualizar_exe ^
   --distpath "%~dp0..\dist" ^
   --workpath "%~dp0..\build" ^
   --specpath "%~dp0..\build" ^
@@ -52,24 +64,27 @@ python -m PyInstaller --noconfirm --onefile --windowed ^
 
 if errorlevel 1 (
     echo.
-    echo ✗ ERROR al generar el ejecutable
+    echo ❌ ERROR al generar el ejecutable
+    echo    Revisa los mensajes de error arriba
     pause
     exit /b 1
 )
 
-echo [3/4] Copiando ejecutable a raíz...
-copy /y "dist\Lector de planos.exe" "Lector de planos.exe" >nul
-
-echo [4/4] Limpiando archivos temporales...
-rem Los archivos temporales ya están en %TEMP%
+echo.
+echo [5/5] Creando acceso directo...
+powershell -Command "$WS = New-Object -ComObject WScript.Shell; $SC = $WS.CreateShortcut('%~dp0..\Lector de Planos.lnk'); $SC.TargetPath = '%~dp0..\dist\Lector de planos\Lector de planos.exe'; $SC.WorkingDirectory = '%~dp0..\dist\Lector de planos'; $SC.IconLocation = '%~dp0..\assets\images\dddddd.ico'; $SC.Description = 'Sistema Matriz AGROPARTS'; $SC.Save()"
 
 echo.
 echo ╔═══════════════════════════════════════════════════════════════╗
-echo ║  ✓ EJECUTABLE GENERADO EXITOSAMENTE                          ║
+echo ║  ✅ EJECUTABLE GENERADO EXITOSAMENTE                          ║
 echo ║                                                               ║
-echo ║  Ubicación: Lector de planos.exe                             ║
-echo ║  También en: dist\Lector de planos.exe                       ║
+echo ║  📂 Ubicación: dist\Lector de planos\                        ║
+echo ║  🔗 Acceso directo: Lector de Planos.lnk (en raíz)           ║
+echo ║  ⚡ Tiempo de apertura: 2-3 segundos                          ║
+echo ║                                                               ║
+echo ║  🚀 Para ejecutar:                                            ║
+echo ║     Doble click en "Lector de Planos.lnk"                   ║
+echo ║     o ejecuta: dist\Lector de planos\Lector de planos.exe   ║
 echo ╚═══════════════════════════════════════════════════════════════╝
 echo.
 pause
-
