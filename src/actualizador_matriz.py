@@ -562,8 +562,6 @@ class VentanaActualizacion(tk.Toplevel):
             activebackground="#059669"  # Verde más oscuro al hacer clic
         )
         self.btn_actualizar.pack(side="right")
-            command=self.destroy, cursor="hand2", padx=20, pady=10, relief="solid", bd=1
-        ).pack(side="right", padx=(0, 10))
     
     def _crear_tarjeta_ejecutable(self, parent, info_exe):
         """Crear tarjeta especial para actualización del ejecutable - DISEÑO MEJORADO"""
