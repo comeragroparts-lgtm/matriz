@@ -236,7 +236,17 @@ def abrir_generador(gen, lbl_estado=None):
     """Abre el generador seleccionado en un proceso nuevo e independiente."""
     programa = gen["id"]
     es_externo = gen.get("externo", False)
-    script_path = Path(gen["script"]) if es_externo else CARPETA / gen["script"]
+    
+    # Determinar ruta del script
+    if es_externo:
+        if EMPAQUETADO:
+            # En empaquetado, los scripts externos están en _internal/apps/
+            script_path = CARPETA / "_internal" / gen["script"].relative_to(CARPETA) if isinstance(gen["script"], Path) else CARPETA / "_internal" / gen["script"]
+        else:
+            script_path = Path(gen["script"]) if isinstance(gen["script"], Path) else CARPETA / gen["script"]
+    else:
+        script_path = CARPETA / gen["script"]
+    
     workdir = script_path.parent if es_externo else CARPETA
 
     # Solo verificar existencia si NO está empaquetado y NO es externo
@@ -249,6 +259,14 @@ def abrir_generador(gen, lbl_estado=None):
 
     # Para aplicaciones externas, usar pythonw.exe (sin ventana de consola)
     if es_externo:
+        # Verificar que el script existe cuando está empaquetado
+        if EMPAQUETADO and not script_path.exists():
+            messagebox.showerror(
+                "Archivo no encontrado",
+                f"No se encontró el script empaquetado:\n{script_path}",
+            )
+            return
+        
         # Buscar pythonw.exe
         python_exe = Path(sys.executable)
         pythonw_exe = python_exe.with_name("pythonw.exe")
