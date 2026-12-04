@@ -56,8 +56,17 @@ python -m PyInstaller --noconfirm --onedir --windowed ^
   --collect-submodules apps.app_exiros ^
   --collect-submodules apps.app_suplos ^
   --collect-submodules apps.app_sidoc ^
+  --collect-submodules apps.app_riopaila ^
   --hidden-import actualizador_matriz ^
   --hidden-import actualizar_exe ^
+  --hidden-import selenium ^
+  --hidden-import selenium.webdriver ^
+  --hidden-import selenium.webdriver.chrome.service ^
+  --hidden-import selenium.webdriver.common.by ^
+  --hidden-import selenium.webdriver.support.ui ^
+  --hidden-import selenium.webdriver.support.expected_conditions ^
+  --hidden-import webdriver_manager ^
+  --hidden-import webdriver_manager.chrome ^
   --paths "%~dp0.." ^
   --distpath "%~dp0..\dist" ^
   --workpath "%~dp0..\build" ^
