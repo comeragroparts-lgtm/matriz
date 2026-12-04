@@ -51,12 +51,16 @@ python -m PyInstaller --noconfirm --onedir --windowed ^
   --add-data "%~dp0..\templates;templates" ^
   --add-data "%~dp0..\config;config" ^
   --add-data "%~dp0..\apps;apps" ^
-  --hidden-import interfaz_planos ^
-  --hidden-import interfaz_suplos ^
-  --hidden-import interfaz_sidoc ^
-  --hidden-import leer_planos ^
+  --add-data "%~dp0..\src;src" ^
+  --hidden-import apps.app_exiros.interfaz_planos ^
+  --hidden-import apps.app_suplos.interfaz_suplos ^
+  --hidden-import apps.app_sidoc.interfaz_sidoc ^
+  --hidden-import apps.app_exiros.leer_planos ^
+  --hidden-import apps.app_suplos.leer_suplos ^
+  --hidden-import apps.app_sidoc.leer_sidoc ^
   --hidden-import actualizador_matriz ^
   --hidden-import actualizar_exe ^
+  --paths "%~dp0.." ^
   --distpath "%~dp0..\dist" ^
   --workpath "%~dp0..\build" ^
   --specpath "%~dp0..\build" ^

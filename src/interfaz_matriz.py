@@ -259,10 +259,10 @@ def abrir_generador(gen, lbl_estado=None):
         except OSError as e:
             messagebox.showerror("Error", f"No se pudo abrir {gen['titulo']}:\n{e}")
     else:
-        python_sys = shutil.which("pythonw") or shutil.which("python")
         if EMPAQUETADO:
-            # Cuando está empaquetado, usar flags --exiros, --suplos, etc.
+            # Cuando está empaquetado, ejecutar el mismo .exe con flag
             comando = [sys.executable, f"--{programa}"]
+            workdir = Path(sys.executable).parent
         else:
             # En desarrollo, ejecutar el script Python directamente
             ejecutable = Path(sys.executable)
