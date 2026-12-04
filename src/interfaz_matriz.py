@@ -228,7 +228,8 @@ def abrir_generador(gen, lbl_estado=None):
     script_path = Path(gen["script"]) if es_externo else CARPETA / gen["script"]
     workdir = script_path.parent if es_externo else CARPETA
 
-    if not script_path.exists():
+    # Solo verificar existencia si NO está empaquetado y NO es externo
+    if not EMPAQUETADO and not es_externo and not script_path.exists():
         messagebox.showerror(
             "Archivo no encontrado",
             f"No se encontró el archivo del generador:\n{script_path}",
@@ -254,7 +255,7 @@ def abrir_generador(gen, lbl_estado=None):
                 creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
             )
             if lbl_estado is not None:
-                lbl_estado.configure(text=f"Ô£ö Generador {gen['titulo']} abierto")
+                lbl_estado.configure(text=f"✓ Generador {gen['titulo']} abierto")
         except OSError as e:
             messagebox.showerror("Error", f"No se pudo abrir {gen['titulo']}:\n{e}")
     else:
@@ -276,7 +277,7 @@ def abrir_generador(gen, lbl_estado=None):
                 creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
             )
             if lbl_estado is not None:
-                lbl_estado.configure(text=f"Ô£ö Generador {gen['titulo']} abierto")
+                lbl_estado.configure(text=f"✓ Generador {gen['titulo']} abierto")
         except OSError as e:
             messagebox.showerror("Error", f"No se pudo abrir {gen['titulo']}:\n{e}")
 
