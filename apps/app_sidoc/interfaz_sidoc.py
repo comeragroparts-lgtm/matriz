@@ -17,7 +17,7 @@ import leer_sidoc as sd
 from leer_planos import LOGS, configurar_debug, log_debug
 
 ICONO_APP = sd.BASE_DIR / "assets" / "icons" / "icono_sidoc.ico"
-CARPETA_SPLASH = sd.BASE_DIR / "assets" / "images" / "pantalla_carga"  # Pantalla genérica para SIDOC
+CARPETA_SPLASH = sd.BASE_DIR / "assets" / "images" / "pantalla_carga_sidoc"  # Pantalla específica para SIDOC
 CARPETA_AYUDA = sd.BASE_DIR / "assets" / "images" / "instructivo sidoc"
 DURACION_SPLASH_MS = 60000  # máximo 1 minuto; cualquier clic o tecla la cierra antes
 FUENTE = "Segoe UI"
