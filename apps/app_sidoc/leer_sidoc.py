@@ -17,7 +17,10 @@ from pathlib import Path
 import docx
 
 from leer_planos import TextoPegado, configurar_debug, corto, log_debug
-from leer_suplos import CAMPOS_FORMATO, NOMBRE_PLANTILLA, llenar_formato, limpiar, nombre_archivo
+from leer_suplos import CAMPOS_FORMATO, llenar_formato, limpiar, nombre_archivo
+
+# Plantilla específica de SIDOC
+NOMBRE_PLANTILLA = "Plantilla SIDOC"
 
 if getattr(sys, "frozen", False):
     # Si está empaquetado como exe: sys.executable está en dist/Lector de planos/_internal/Lector de planos.exe
