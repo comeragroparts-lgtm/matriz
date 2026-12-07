@@ -12,6 +12,7 @@ from datetime import datetime
 
 from models import CredencialesCRM, CredencialesRiopaila, OportunidadData, ResultadoOperacion
 from controller import CRMController, RiopailaController
+import ayuda_riopaila
 
 
 class CRMView:
@@ -96,6 +97,23 @@ class CRMView:
         tk.Label(frame_title, text="🔐 SIESA CRM INTEGRATION - VERSIÓN SEGURA",
                  font=("Segoe UI", 16, "bold"), bg="#2C3E50", fg="white"
                  ).pack(side="left", padx=15, pady=8)
+        
+        # Botón Ayuda
+        btn_ayuda = tk.Button(
+            frame_title,
+            text="? Modo Ayuda",
+            font=("Segoe UI", 10, "bold"),
+            bg="#3498DB",
+            fg="white",
+            activebackground="#2980B9",
+            activeforeground="white",
+            relief="flat",
+            cursor="hand2",
+            command=self.mostrar_ayuda,
+            padx=12,
+            pady=5
+        )
+        btn_ayuda.pack(side="right", padx=(10, 15), pady=8)
         
         # Reloj
         self.clock_label = tk.Label(frame_title, text="00:00:00",
@@ -559,6 +577,10 @@ class CRMView:
             time_str = f"{int(hours):02d}:{int(minutes):02d}:{int(seconds):02d}"
             self.clock_label.config(text=time_str)
             self.root.after(1000, self._update_clock)
+
+    def mostrar_ayuda(self):
+        """Muestra la ventana de ayuda modal."""
+        ayuda_riopaila.mostrar_ayuda(self.root)
 
 
 def main():
