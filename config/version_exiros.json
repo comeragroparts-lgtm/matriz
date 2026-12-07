@@ -1,11 +1,12 @@
 {
-  "version": "1.3.1",
+  "version": "1.3.2",
   "fecha": "2026-12-07",
   "modulo": "EXIROS",
   "cambios": [
-    "FIX CRÍTICO: Excel estándar desde templates/Plantilla EXIROS.xlsx",
-    "Crea automáticamente 'Copia de EXIROS (control).xlsx' al iniciar",
-    "No busca Excel viejo del usuario, usa plantilla limpia",
-    "Sistema estándar para todos los PC"
+    "FIX CRÍTICO: CARPETA en ejecutable empaquetado",
+    "Ahora detecta correctamente dist/Lector de planos/_internal/templates/",
+    "buscar_excel() funciona en ejecutable",
+    "Botón 'Actualizar Excel' se activa correctamente",
+    "Muestra nombre del Excel en interfaz"
   ]
 }
