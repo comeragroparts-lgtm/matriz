@@ -1,18 +1,18 @@
 {
-  "version": "1.9.7",
+  "version": "1.9.8",
   "fecha": "2026-12-07",
   "modulo": "Interfaz Matriz",
   "cambios": [
     "✅ EXIROS v1.3.2 - Excel estándar funcional",
-    "✅ SUPLOS - Detección plantillas en empaquetado corregida",
-    "✅ SIDOC - Detección plantillas en empaquetado corregida",
+    "✅ SUPLOS v1.0.2 - Pantalla carga + plantillas templates/",
+    "✅ SIDOC v1.1.2 - Mismo estilo SUPLOS + plantillas",
     "✅ MANUELITA v1.0.1 - Interfaz renovada funcional",
-    "✅ Consistencia CARPETA entre todas las apps"
+    "✅ Consistencia rutas assets/ entre todas las apps"
   ],
   "dependencias": {
     "exiros": "1.3.2",
-    "suplos": "1.0.1",
-    "sidoc": "1.1.1",
+    "suplos": "1.0.2",
+    "sidoc": "1.1.2",
     "riopaila": "1.0.0",
     "manuelita": "1.0.1"
   }
