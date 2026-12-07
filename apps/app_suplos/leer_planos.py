@@ -33,10 +33,17 @@ from openpyxl.utils import column_index_from_string, get_column_letter
 
 # Carpeta de trabajo (Excel, plantillas, SUPLOS...): la del .exe si está empaquetado, o la raíz del proyecto
 CARPETA = Path(sys.executable if getattr(sys, "frozen", False) else __file__).resolve().parent
-if getattr(sys, "frozen", False) and CARPETA.name.lower() == "dist" and (CARPETA.parent / "templates").exists():
-    CARPETA = CARPETA.parent
-elif not getattr(sys, "frozen", False) and CARPETA.name.upper() == "APP_EXIROS" and (CARPETA.parent.parent / "templates").exists():
-    CARPETA = CARPETA.parent.parent  # Subir de apps/app_exiros/ a raíz
+if getattr(sys, "frozen", False):
+    # Empaquetado: sys.executable está en dist/Lector de planos/_internal/Lector de planos.exe
+    # Subir hasta encontrar templates/
+    while CARPETA.name.lower() != "lector de planos" and CARPETA.parent != CARPETA:
+        CARPETA = CARPETA.parent
+    # Ahora CARPETA = dist/Lector de planos/
+    # Pero templates está en dist/Lector de planos/_internal/templates/
+    if (CARPETA / "_internal" / "templates").exists():
+        CARPETA = CARPETA / "_internal"
+elif CARPETA.name.upper() == "APP_SUPLOS" and (CARPETA.parent.parent / "templates").exists():
+    CARPETA = CARPETA.parent.parent  # Subir de apps/app_suplos/ a raíz
 RESPALDOS = CARPETA / "apps" / "app_exiros" / "respaldos"
 REPORTES = CARPETA / "apps" / "app_exiros" / "reportes"
 LOGS = CARPETA / "logs"

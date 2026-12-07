@@ -18,10 +18,14 @@ import docx
 from leer_planos import TextoPegado, configurar_debug, corto, log_debug
 
 if getattr(sys, "frozen", False):
-    # Si está empaquetado como exe
+    # Si está empaquetado como exe: sys.executable está en dist/Lector de planos/_internal/Lector de planos.exe
     CARPETA_BASE = Path(sys.executable).resolve().parent
-    if CARPETA_BASE.name == "dist":
+    # Subir hasta encontrar "Lector de planos"
+    while CARPETA_BASE.name.lower() != "lector de planos" and CARPETA_BASE.parent != CARPETA_BASE:
         CARPETA_BASE = CARPETA_BASE.parent
+    # templates/ está en _internal/
+    if (CARPETA_BASE / "_internal" / "templates").exists():
+        CARPETA_BASE = CARPETA_BASE / "_internal"
 else:
     # Si se ejecuta como script desde apps/app_suplos/
     CARPETA_BASE = Path(__file__).resolve().parent
