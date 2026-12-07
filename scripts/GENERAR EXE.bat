@@ -32,19 +32,13 @@ if not exist "src\interfaz_matriz.py" (
 )
 echo      ✅ Estructura correcta
 
-echo [3/5] Limpiando builds anteriores...
-if exist "dist\Lector de planos" (
-    rmdir /S /Q "dist\Lector de planos" 2>nul
-)
-if exist "build\Lector de planos" (
-    rmdir /S /Q "build\Lector de planos" 2>nul
-)
-echo      ✅ Limpieza completada
+echo [3/5] Preparando compilación...
+echo      ℹ️  PyInstaller limpiará automáticamente
 
 echo [4/5] Generando ejecutable (esto tarda 2-3 minutos)...
 echo.
 
-python -m PyInstaller --noconfirm --onedir --windowed ^
+python -m PyInstaller --clean --noconfirm --onedir --windowed ^
   --name "Lector de planos" ^
   --icon "%~dp0..\assets\images\dddddd.ico" ^
   --add-data "%~dp0..\assets;assets" ^
