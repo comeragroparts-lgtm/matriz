@@ -15,8 +15,8 @@ from PIL import Image, ImageTk
 import leer_suplos as s
 from leer_planos import LOGS, configurar_debug, log_debug
 
-ICONO_APP = s.CARPETA_BASE / "multimedia" / "icono_suplos.ico"
-CARPETA_SPLASH = s.CARPETA_BASE / "multimedia" / "pantalla_carga_suplos"
+ICONO_APP = s.CARPETA_BASE / "assets" / "icons" / "icono_suplos.ico"
+CARPETA_SPLASH = s.CARPETA_BASE / "assets" / "images" / "pantalla_carga_suplos"
 DURACION_SPLASH_MS = 60000  # máximo 1 minuto; cualquier clic o tecla la cierra antes
 FUENTE = "Segoe UI"
 

@@ -175,23 +175,30 @@ def buscar_firma():
 
 
 def buscar_plantilla():
-    carpetas = [CARPETA]
-    if CARPETA_BASE.name == "dist":
-        carpetas.append(CARPETA_BASE.parent / "SUPLOS")
-    for carpeta in carpetas:
-        plantillas = [p for p in carpeta.glob("*.docx")
-                      if p.name.startswith(NOMBRE_PLANTILLA) and not p.name.startswith("~$")]
-        if len(plantillas) == 1:
-            return plantillas[0]
-        if len(plantillas) > 1:
-            encontradas = ", ".join(p.name for p in plantillas)
-            raise ValueError(
-                f"Debe haber una sola plantilla '{NOMBRE_PLANTILLA}...docx' en {carpeta}.\n"
-                f"Encontradas: {encontradas}"
-            )
+    """Busca la plantilla en templates/ (empaquetado) o en CARPETA (desarrollo)."""
+    # Prioridad 1: templates/ (empaquetado y desarrollo)
+    plantilla_templates = CARPETA_BASE / "templates" / "Plantilla SUPLOS.docx"
+    if plantilla_templates.exists():
+        return plantilla_templates
+    
+    # Prioridad 2: CARPETA (apps/app_suplos/)
+    plantillas = [p for p in CARPETA.glob("*.docx")
+                  if p.name.startswith(NOMBRE_PLANTILLA) and not p.name.startswith("~$")]
+    if len(plantillas) == 1:
+        return plantillas[0]
+    if len(plantillas) > 1:
+        encontradas = ", ".join(p.name for p in plantillas)
+        raise ValueError(
+            f"Debe haber una sola plantilla '{NOMBRE_PLANTILLA}...docx' en {CARPETA}.\n"
+            f"Encontradas: {encontradas}"
+        )
+    
+    # No encontrada
     raise ValueError(
-        f"Debe haber una sola plantilla '{NOMBRE_PLANTILLA}...docx' en {CARPETA}.\n"
-        f"Encontradas: ninguna"
+        f"No se encontró la plantilla SUPLOS.\n"
+        f"Buscado en:\n"
+        f"  - {plantilla_templates}\n"
+        f"  - {CARPETA / (NOMBRE_PLANTILLA + '*.docx')}"
     )
 
 
