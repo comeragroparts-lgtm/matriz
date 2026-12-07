@@ -20,14 +20,20 @@ from leer_planos import TextoPegado, configurar_debug, corto, log_debug
 from leer_suplos import CAMPOS_FORMATO, NOMBRE_PLANTILLA, llenar_formato, limpiar, nombre_archivo
 
 if getattr(sys, "frozen", False):
-    # Si está empaquetado como exe
+    # Si está empaquetado como exe: sys.executable está en dist/Lector de planos/_internal/Lector de planos.exe
     BASE_DIR = Path(sys.executable).resolve().parent
-    if BASE_DIR.name == "dist":
+    # Subir hasta encontrar "Lector de planos"
+    while BASE_DIR.name.lower() != "lector de planos" and BASE_DIR.parent != BASE_DIR:
         BASE_DIR = BASE_DIR.parent
+    # templates/ está en _internal/
+    if (BASE_DIR / "_internal" / "templates").exists():
+        BASE_DIR = BASE_DIR / "_internal"
 else:
     # Si se ejecuta como script desde apps/app_sidoc/
     BASE_DIR = Path(__file__).resolve().parent
     # Verificar si estamos en apps/app_sidoc/, subir a raíz
+    if BASE_DIR.name == "app_sidoc" and BASE_DIR.parent.name == "apps":
+        BASE_DIR = BASE_DIR.parent.parent
     if BASE_DIR.name == "app_sidoc" and BASE_DIR.parent.name == "apps":
         BASE_DIR = BASE_DIR.parent.parent
 
@@ -39,18 +45,11 @@ HORA_POR_DEFECTO = "10:00:00 am"
 
 
 def asegurar_carpeta_sidoc():
-    """Crea la estructura de carpetas de SIDOC y copia la plantilla desde SUPLOS si aún no existe."""
+    """Crea la estructura de carpetas de SIDOC. La plantilla se busca en templates/ (compartida con SUPLOS)."""
     CARPETA.mkdir(parents=True, exist_ok=True)
     FORMATOS.mkdir(parents=True, exist_ok=True)
     REPORTES.mkdir(parents=True, exist_ok=True)
-    plantillas = [
-        p for p in CARPETA.glob("*.docx")
-        if p.name.startswith(NOMBRE_PLANTILLA) and not p.name.startswith("~$")
-    ]
-    if not plantillas:
-        origen = BASE_DIR / "apps" / "app_suplos" / "Formato comercial procesos de licitación.docx"
-        if origen.exists():
-            shutil.copy2(origen, CARPETA / origen.name)
+    # La plantilla ahora se busca en templates/ mediante buscar_plantilla() de leer_suplos
 
 
 def formatear_fecha_hora(fecha_texto: str) -> str:

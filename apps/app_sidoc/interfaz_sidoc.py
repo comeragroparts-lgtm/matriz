@@ -2,8 +2,10 @@
 import ctypes
 import logging
 import os
+import sys
 import tkinter as tk
 import traceback
+from ctypes import wintypes
 from datetime import datetime
 from pathlib import Path
 from tkinter import filedialog, messagebox, ttk
@@ -12,6 +14,20 @@ from PIL import Image, ImageTk
 
 import leer_sidoc as sd
 from leer_planos import LOGS, TextoPegado, configurar_debug, log_debug
+
+ICONO_APP = sd.BASE_DIR / "assets" / "icons" / "icono_sidoc.ico"
+CARPETA_SPLASH = sd.BASE_DIR / "assets" / "images" / "pantalla_carga"
+DURACION_SPLASH_MS = 60000  # máximo 1 minuto; cualquier clic o tecla la cierra antes
+FUENTE = "Segoe UI"
+
+# Identidad visual corporativa (Microsoft Fluent) - mismo estilo que SUPLOS
+COLOR_FONDO = "#F0F4F9"
+COLOR_TARJETA = "#FFFFFF"
+COLOR_BORDE = "#E2E8F0"
+COLOR_AZUL_MARINO = "#142C4C"
+COLOR_AZUL = "#244D82"
+COLOR_TEXTO = "#1E293B"
+COLOR_TEXTO_SEC = "#64748B"
 
 
 class HandlerTexto(logging.Handler):
@@ -26,6 +42,27 @@ class HandlerTexto(logging.Handler):
         if self.app.debug_visible.get():
             self.app.log(self.format(record))
 
+
+def poner_icono(ventana):
+    """Pone el icono propio de SIDOC en la ventana y en la barra de tareas."""
+    try:
+        ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("agroparts.planos.sidoc")
+    except (OSError, AttributeError):
+        pass
+    for icono in (
+        ICONO_APP,
+        sd.BASE_DIR.parent / "assets" / "icons" / "icono_sidoc.ico",
+    ):
+        if icono.exists():
+            try:
+                ventana.iconbitmap(default=str(icono))
+                im = Image.open(icono).resize((64, 64), Image.LANCZOS)
+                ventana._app_icon = ImageTk.PhotoImage(im)
+                ventana.iconphoto(True, ventana._app_icon)
+                return
+            except (OSError, tk.TclError):
+                pass
+
 COLUMNAS = [
     ("proceso", "No. proceso", 130),
     ("estado", "Estado", 110),
@@ -38,24 +75,9 @@ COLUMNAS = [
 
 class App(tk.Tk):
     def __init__(self):
-        try:
-            ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("agroparts.planos.sidoc")
-        except (OSError, AttributeError):
-            pass
         super().__init__()
+        poner_icono(self)
         self.title("SIDOC - Generador de Formatos Comerciales")
-        try:
-            ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("agroparts.planos.sidoc")
-        except (OSError, AttributeError):
-            pass
-        icono = sd.BASE_DIR / "multimedia" / "icono_sidoc.ico"
-        if icono.exists():
-            try:
-                self.iconbitmap(default=str(icono))
-                self._app_icon = ImageTk.PhotoImage(Image.open(icono).resize((64, 64), Image.LANCZOS))
-                self.iconphoto(True, self._app_icon)
-            except (OSError, tk.TclError):
-                pass
         self.geometry("1200x750")
         self.minsize(1000, 600)
         
