@@ -390,11 +390,11 @@ class App(tk.Tk):
         log_debug.info("=== Interfaz SIDOC iniciada ===")
 
         try:
-            self.set_plantilla(s.buscar_plantilla())
+            self.set_plantilla(sd.buscar_plantilla())
         except ValueError as e:
             log_debug.warning("No se encontró la plantilla automáticamente: %s", e)
             self.log(str(e))
-        planos = s.buscar_planos()
+        planos = sd.buscar_planos()
         if planos:
             self.agregar(planos)
 
@@ -421,13 +421,13 @@ class App(tk.Tk):
         self.refrescar_tabla()
 
     def elegir_plantilla(self):
-        ruta = filedialog.askopenfilename(title="Seleccione la plantilla del formato", initialdir=s.CARPETA,
+        ruta = filedialog.askopenfilename(title="Seleccione la plantilla del formato", initialdir=sd.CARPETA,
                                           filetypes=[("Word", "*.docx")])
         if ruta:
             self.set_plantilla(ruta)
 
     def cargar_planos(self):
-        rutas = filedialog.askopenfilenames(title="Seleccione el plano (Word)", initialdir=s.CARPETA,
+        rutas = filedialog.askopenfilenames(title="Seleccione el plano (Word)", initialdir=sd.CARPETA,
                                             filetypes=[("Word", "*.docx")])
         self.agregar(map(Path, rutas))
 
@@ -441,7 +441,7 @@ class App(tk.Tk):
         copia = LOGS / f"{datetime.now():%Y%m%d-%H%M%S} SIDOC {nombre}.txt"
         copia.write_text(texto, encoding="utf-8")
         log_debug.info("Cargar texto: '%s' (%d caracteres). Copia del texto: %s", nombre, len(texto), copia)
-        if self.agregar([s.TextoPegado(texto, nombre)]):
+        if self.agregar([sd.TextoPegado(texto, nombre)]):
             self.txt_pegado.delete("1.0", "end")
 
     def agregar(self, fuentes):
@@ -451,7 +451,7 @@ class App(tk.Tk):
                 continue
             log_debug.info("Leyendo '%s'", fuente.name)
             try:
-                procesos = s.leer_fuente(fuente)
+                procesos = sd.leer_fuente(fuente)
             except Exception as e:
                 log_debug.exception("Error leyendo '%s'", fuente.name)
                 messagebox.showerror("Error al leer", f"No se pudo leer '{fuente.name}':\n{e}\n\n"
@@ -477,7 +477,7 @@ class App(tk.Tk):
         nuevos = 0
         for plano in self.planos:
             for p in plano["procesos"]:
-                existe = (s.FORMATOS / s.nombre_archivo(p["proceso"])).exists()
+                existe = (sd.FORMATOS / sd.nombre_archivo(p["proceso"])).exists()
                 nuevos += not existe
                 self.tree.insert("", "end", tags=("existe",) if existe else (), values=(
                     p["proceso"], "Ya generado" if existe else "Nuevo", p["nombre"], p["cliente"],
@@ -489,7 +489,7 @@ class App(tk.Tk):
         self.log(f"--- {datetime.now():%m/%d/%Y %I:%M:%S %p} ---")
         try:
             log_debug.info("Generar formatos de %d fuente(s)", len(self.planos))
-            reporte, self.ultimo_reporte = s.procesar([p["ruta"] for p in self.planos], self.plantilla, log=self.log)
+            reporte, self.ultimo_reporte = sd.procesar([p["ruta"] for p in self.planos], self.plantilla, log=self.log)
             log_debug.info("Resultado: generados=%s, omitidos=%s", [g["archivo"] for g in reporte["generados"]],
                            reporte["omitidos"])
         except Exception as e:
@@ -505,16 +505,16 @@ class App(tk.Tk):
     def abrir_formato(self, _evento):
         sel = self.tree.selection()
         if sel:
-            archivo = s.FORMATOS / s.nombre_archivo(str(self.tree.item(sel[0])["values"][0]))
+            archivo = sd.FORMATOS / sd.nombre_archivo(str(self.tree.item(sel[0])["values"][0]))
             if archivo.exists():
                 os.startfile(archivo)
 
     def abrir_formatos(self):
-        s.FORMATOS.mkdir(parents=True, exist_ok=True)
-        os.startfile(s.FORMATOS)
+        sd.FORMATOS.mkdir(parents=True, exist_ok=True)
+        os.startfile(sd.FORMATOS)
 
     def abrir_reporte(self):
-        reporte = self.ultimo_reporte or max(s.REPORTES.glob("*.json"), default=None, key=os.path.getmtime)
+        reporte = self.ultimo_reporte or max(sd.REPORTES.glob("*.json"), default=None, key=os.path.getmtime)
         if reporte:
             os.startfile(reporte)
         else:
