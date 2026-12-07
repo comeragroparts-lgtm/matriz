@@ -221,14 +221,32 @@ def leer_fuente(fuente):
 
 
 def buscar_plantilla():
+    """Busca la plantilla en templates/ primero, luego en CARPETA."""
     asegurar_carpeta_sidoc()
+    
+    # 1. Buscar en templates/ (centralizado para ejecutable)
+    carpeta_templates = BASE_DIR / "templates"
+    if carpeta_templates.exists():
+        plantillas = [
+            p for p in carpeta_templates.glob("*.docx")
+            if p.name.startswith(NOMBRE_PLANTILLA) and not p.name.startswith("~$")
+        ]
+        if plantillas:
+            return plantillas[0]
+    
+    # 2. Buscar en CARPETA (carpeta app_sidoc/)
     plantillas = [
         p for p in CARPETA.glob("*.docx")
         if p.name.startswith(NOMBRE_PLANTILLA) and not p.name.startswith("~$")
     ]
-    if len(plantillas) != 1:
-        raise ValueError(f"Debe haber una sola plantilla '{NOMBRE_PLANTILLA}...docx' en {CARPETA}.")
-    return plantillas[0]
+    if len(plantillas) == 1:
+        return plantillas[0]
+    
+    raise ValueError(
+        f"No se encontró la plantilla '{NOMBRE_PLANTILLA}...docx' en:\n"
+        f"  - {carpeta_templates}\n"
+        f"  - {CARPETA}"
+    )
 
 
 def buscar_planos():
