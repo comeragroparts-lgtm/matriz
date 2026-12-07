@@ -1,0 +1,9 @@
+Carga de solicitudes de cotización – SIDOC
+Para realizar la carga de solicitudes de cotización de SIDOC, únicamente se debe copiar la información contenida en el correo electrónico recibido y pegarla en el software.
+
+Procedimiento:
+1. Abrir el correo electrónico correspondiente a la solicitud de cotización.
+2. Seleccionar y copiar todo el contenido del correo, incluyendo el número de solicitud, fecha límite, descripción de los ítems y cantidades.
+3. Pegar la información copiada en el campo de texto habilitado en el software.
+4. Hacer clic en el botón «Cargar texto pegado» para procesar la información.
+Importante: no es necesario transcribir manualmente la información ni generar un archivo Word. Basta con copiar y pegar el contenido del correo directamente en el software.
