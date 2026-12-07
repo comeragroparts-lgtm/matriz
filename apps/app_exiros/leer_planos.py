@@ -747,6 +747,35 @@ def procesar(words, excel, log=print, imagenes=()):
     return reporte, archivo_reporte
 
 
+def buscar_excel():
+    """Devuelve el Excel de trabajo estándar. Si no existe, lo crea desde templates/Plantilla EXIROS.xlsx."""
+    plantilla = CARPETA / "templates" / "Plantilla EXIROS.xlsx"
+    destino = CARPETA / "Copia de EXIROS (control).xlsx"
+    
+    # Si ya existe el Excel de trabajo, usarlo
+    if destino.exists():
+        try:
+            wb_test = openpyxl.load_workbook(destino, read_only=True)
+            if HOJA in wb_test.sheetnames:
+                wb_test.close()
+                log_debug.debug("Excel de trabajo encontrado: '%s'", destino.name)
+                return destino
+            wb_test.close()
+        except Exception as e:
+            log_debug.warning("Error al abrir '%s': %s", destino, e)
+    
+    # Si no existe o no tiene la hoja correcta, copiar desde plantilla
+    if not plantilla.exists():
+        raise ValueError(f"No se encontró la plantilla estándar: {plantilla}")
+    
+    try:
+        shutil.copy2(plantilla, destino)
+        log_debug.info("Excel de trabajo creado desde plantilla: '%s'", destino.name)
+        return destino
+    except (OSError, PermissionError) as e:
+        raise ValueError(f"No se pudo crear el Excel de trabajo: {e}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("words", nargs="*", help="Archivos .docx (por defecto todos los de la carpeta)")
