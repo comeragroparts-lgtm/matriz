@@ -12,11 +12,13 @@ from tkinter import filedialog, messagebox, ttk
 
 from PIL import Image, ImageTk
 
+import ayuda_suplos
 import leer_suplos as s
 from leer_planos import LOGS, configurar_debug, log_debug
 
 ICONO_APP = s.CARPETA_BASE / "assets" / "icons" / "icono_suplos.ico"
 CARPETA_SPLASH = s.CARPETA_BASE / "assets" / "images" / "pantalla_carga_suplos"
+CARPETA_AYUDA = s.CARPETA_BASE / "assets" / "images" / "instructivo suplos"
 DURACION_SPLASH_MS = 60000  # máximo 1 minuto; cualquier clic o tecla la cierra antes
 FUENTE = "Segoe UI"
 
@@ -211,6 +213,8 @@ class App(tk.Tk):
                    command=self.elegir_plantilla).pack(side="left", padx=4)
         ttk.Button(barra, text="Abrir carpeta de formatos", style="BotonSecundarioClaro.TButton",
                    command=self.abrir_formatos).pack(side="left", padx=4)
+        ttk.Button(barra, text="? Modo Ayuda", style="BotonSecundarioClaro.TButton",
+                   command=self.mostrar_ayuda).pack(side="right", padx=4)
 
         # Barra de acciones
         acciones = ttk.Frame(self, padding=(16, 12, 16, 4))
@@ -424,6 +428,10 @@ class App(tk.Tk):
             os.startfile(reporte)
         else:
             messagebox.showinfo("Sin reportes", "Todavía no hay reportes.")
+
+    def mostrar_ayuda(self):
+        """Muestra la ventana de ayuda modal."""
+        ayuda_suplos.mostrar_ayuda(self)
 
 
 if __name__ == "__main__":
