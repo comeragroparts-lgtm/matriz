@@ -2,7 +2,7 @@
 ; Generado con Inno Setup
 
 #define MyAppName "Sistema Matriz AGROPARTS"
-#define MyAppVersion "1.9.5"
+#define MyAppVersion "1.9.11"
 #define MyAppPublisher "AGROPARTS"
 #define MyAppURL "https://github.com/comeragroparts-lgtm/matriz"
 #define MyAppExeName "Lector de planos.exe"
@@ -63,6 +63,12 @@ Source: "..\templates\*.xlsx"; DestDir: "{app}\templates"; Flags: ignoreversion
 Source: "..\templates\*.docx"; DestDir: "{app}\templates"; Flags: ignoreversion
 Source: "..\templates\*.json"; DestDir: "{app}\templates"; Flags: ignoreversion
 
+; Recursos para sistema de ayuda (instructivos)
+Source: "..\assets\images\instructivo exiros\*"; DestDir: "{app}\assets\images\instructivo exiros"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "..\assets\images\instructivo suplos\*"; DestDir: "{app}\assets\images\instructivo suplos"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "..\assets\images\instructivo sidoc\*"; DestDir: "{app}\assets\images\instructivo sidoc"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "..\assets\images\instructivo riopaila\*"; DestDir: "{app}\assets\images\instructivo riopaila"; Flags: ignoreversion recursesubdirs createallsubdirs
+
 [Icons]
 ; Acceso directo en Menú Inicio
 Name: "{group}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"
@@ -104,7 +110,17 @@ begin
     begin
       MsgBox('ADVERTENCIA: Python no está instalado en este equipo.' + #13#10 + #13#10 +
              'Los módulos RIOPAILA y MANUELITA requieren Python para funcionar correctamente.' + #13#10 + #13#10 +
-             'Los módulos EXIROS, SUPLOS y SIDOC funcionarán sin problemas.', 
+             'Los módulos EXIROS, SUPLOS y SIDOC funcionarán sin problemas.' + #13#10 + #13#10 +
+             'NUEVO: Sistema de ayuda integrado disponible en SUPLOS y SIDOC con el botón "? Modo Ayuda".', 
+             mbInformation, MB_OK);
+    end
+    else
+    begin
+      MsgBox('Instalación completada exitosamente.' + #13#10 + #13#10 +
+             'NUEVO en v1.9.11:' + #13#10 +
+             '• Sistema de ayuda interactivo en SUPLOS (botón "? Modo Ayuda")' + #13#10 +
+             '• Pantallas de carga eliminadas para apertura más rápida' + #13#10 +
+             '• Mejoras en SIDOC y Manuelita', 
              mbInformation, MB_OK);
     end;
   end;
