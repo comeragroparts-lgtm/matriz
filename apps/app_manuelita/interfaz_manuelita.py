@@ -160,6 +160,7 @@ def abrir_interfaz():
     root = tk.Tk()
     root.title("Manuelita - Extractor Automatizado")
     root.geometry("800x650")
+    root.minsize(700, 600)  # Tamaño mínimo para que los botones siempre sean visibles
     root.configure(bg="#0F766E")  # Verde Manuelita
     
     # Variables
@@ -278,7 +279,7 @@ def abrir_interfaz():
                                 font=("Segoe UI", 9, "bold"), bg="white", fg="#0F766E")
     progress_percent.pack(anchor="e")
     
-    caja = scrolledtext.ScrolledText(log_frame, height=10, state="disabled",
+    caja = scrolledtext.ScrolledText(log_frame, height=8, state="disabled",
                                       bg="#F9FAFB", fg="#1F2937", 
                                       font=("Consolas", 9), relief="flat",
                                       wrap="word")
