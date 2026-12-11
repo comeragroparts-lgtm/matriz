@@ -118,8 +118,10 @@ begin
     begin
       MsgBox('Instalación completada exitosamente.' + #13#10 + #13#10 +
              'NUEVO en v1.9.11:' + #13#10 +
+             '• Carga automática de Excel y Plantillas al iniciar' + #13#10 +
              '• Sistema de ayuda interactivo en SUPLOS (botón "? Modo Ayuda")' + #13#10 +
              '• Pantallas de carga eliminadas para apertura más rápida' + #13#10 +
+             '• Botón "Configurar Excel..." para selección manual' + #13#10 +
              '• Mejoras en SIDOC y Manuelita', 
              mbInformation, MB_OK);
     end;
