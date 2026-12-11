@@ -186,6 +186,15 @@ class App(tk.Tk):
         self.plantilla = None
         self.ultimo_reporte = None
         self._crear_interfaz()
+        
+        # Buscar plantilla automáticamente al iniciar
+        try:
+            plantilla_encontrada = self._buscar_plantilla()
+            self.set_plantilla(plantilla_encontrada)
+            log_debug.info("Plantilla cargada automáticamente: %s", plantilla_encontrada.name)
+        except Exception as e:
+            log_debug.warning("No se pudo cargar plantilla automáticamente: %s", e)
+            self.lbl_plantilla.configure(text="⚠️ Plantilla no encontrada - Configurar")
 
     # ---------- Interfaz principal ----------
     def _crear_interfaz(self):
@@ -323,6 +332,28 @@ class App(tk.Tk):
         self.txt.see("end")
         self.txt.configure(state="disabled")
         self.update_idletasks()
+
+    def _buscar_plantilla(self):
+        """Busca la plantilla de SUPLOS. Si no existe, la copia desde templates."""
+        plantilla_templates = s.CARPETA / "templates" / "Plantilla SUPLOS.docx"
+        plantilla_trabajo = s.CARPETA / "Formato comercial.docx"
+        
+        # Si ya existe la plantilla de trabajo, usarla
+        if plantilla_trabajo.exists():
+            log_debug.debug("Plantilla de trabajo encontrada: '%s'", plantilla_trabajo.name)
+            return plantilla_trabajo
+        
+        # Si no existe, copiar desde templates
+        if not plantilla_templates.exists():
+            raise ValueError(f"No se encontró la plantilla en templates: {plantilla_templates}")
+        
+        try:
+            import shutil
+            shutil.copy2(plantilla_templates, plantilla_trabajo)
+            log_debug.info("Plantilla de trabajo creada desde templates: '%s'", plantilla_trabajo.name)
+            return plantilla_trabajo
+        except (OSError, PermissionError) as e:
+            raise ValueError(f"No se pudo crear la plantilla de trabajo: {e}")
 
     def set_plantilla(self, ruta):
         self.plantilla = Path(ruta)

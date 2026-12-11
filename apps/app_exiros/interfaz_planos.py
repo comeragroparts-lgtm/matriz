@@ -360,6 +360,15 @@ class App(tk.Tk):
         self.excel = None
         self.ultimo_reporte = None
         self._crear_interfaz()
+        
+        # Buscar Excel de trabajo al iniciar
+        try:
+            excel_encontrado = buscar_excel()
+            self.set_excel(excel_encontrado)
+            log_debug.info("Excel de trabajo cargado automáticamente: %s", excel_encontrado.name)
+        except Exception as e:
+            log_debug.warning("No se pudo cargar Excel automáticamente: %s", e)
+            self.lbl_excel.configure(text="⚠️ Excel no encontrado - Configurar manualmente")
 
     # ---------- Interfaz principal ----------
     def _crear_interfaz(self):
@@ -397,6 +406,8 @@ class App(tk.Tk):
         self.lbl_excel = tk.Label(barra, text="Estándar configurado", font=(FUENTE, 9), fg="#CBD5E1",
                                   bg=COLOR_AZUL_MARINO, anchor="w")
         self.lbl_excel.pack(side="left", padx=(12, 8), fill="x", expand=True)
+        ttk.Button(barra, text="Configurar Excel...", style="BotonSecundarioClaro.TButton",
+                   command=self.elegir_excel).pack(side="left", padx=4)
         ttk.Button(barra, text="Abrir Excel", style="BotonSecundarioClaro.TButton",
                    command=self.abrir_excel).pack(side="left", padx=4)
         self.btn_ayuda = tk.Button(
