@@ -2,7 +2,7 @@
 ; Generado con Inno Setup
 
 #define MyAppName "Sistema Matriz AGROPARTS"
-#define MyAppVersion "1.9.11"
+#define MyAppVersion "1.9.12"
 #define MyAppPublisher "AGROPARTS"
 #define MyAppURL "https://github.com/comeragroparts-lgtm/matriz"
 #define MyAppExeName "Lector de planos.exe"
@@ -69,6 +69,10 @@ Source: "..\assets\images\instructivo suplos\*"; DestDir: "{app}\assets\images\i
 Source: "..\assets\images\instructivo sidoc\*"; DestDir: "{app}\assets\images\instructivo sidoc"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "..\assets\images\instructivo riopaila\*"; DestDir: "{app}\assets\images\instructivo riopaila"; Flags: ignoreversion recursesubdirs createallsubdirs
 
+; Documentación
+Source: "..\INSTRUCCIONES_PLANTILLA_WORD.md"; DestDir: "{app}\docs"; Flags: ignoreversion
+Source: "..\README.md"; DestDir: "{app}\docs"; Flags: ignoreversion
+
 [Icons]
 ; Acceso directo en Menú Inicio
 Name: "{group}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"
@@ -117,12 +121,14 @@ begin
     else
     begin
       MsgBox('Instalación completada exitosamente.' + #13#10 + #13#10 +
-             'NUEVO en v1.9.11:' + #13#10 +
+             'NUEVO en v1.9.12:' + #13#10 +
+             '• Configuración de Plantilla Word en EXIROS' + #13#10 +
+             '• Nueva barra verde para personalizar plantilla de solicitudes' + #13#10 +
+             '• Botones: "Configurar Plantilla Word..." y "Abrir Plantilla"' + #13#10 +
+             '• Mejora en cierre de aplicación (se puede reabrir sin problemas)' + #13#10 +
              '• Carga automática de Excel y Plantillas al iniciar' + #13#10 +
-             '• Sistema de ayuda interactivo en SUPLOS (botón "? Modo Ayuda")' + #13#10 +
-             '• Pantallas de carga eliminadas para apertura más rápida' + #13#10 +
-             '• Botón "Configurar Excel..." para selección manual' + #13#10 +
-             '• Mejoras en SIDOC y Manuelita', 
+             '• Sistema de ayuda interactivo en SUPLOS' + #13#10#13#10 +
+             'Consulta INSTRUCCIONES_PLANTILLA_WORD.md en la carpeta docs para más información.', 
              mbInformation, MB_OK);
     end;
   end;
