@@ -804,6 +804,9 @@ class InterfazMatriz(tk.Tk):
         self.bind("<Right>", lambda _e: self._mover_ayuda(1) if self._ayuda_activa else None)
         self.bind("<Left>", lambda _e: self._mover_ayuda(-1) if self._ayuda_activa else None)
         
+        # Configurar manejador de cierre para limpieza adecuada
+        self.protocol("WM_DELETE_WINDOW", self._cerrar_aplicacion)
+        
         # Verificar actualizaciones automáticamente al iniciar (después de 5 segundos, en background)
         self.after(5000, self._verificar_actualizacion_automatica)
     
@@ -813,6 +816,34 @@ class InterfazMatriz(tk.Tk):
         self.deiconify()  # Mostrar ventana principal
         self.lift()
         self.focus_force()
+    
+    def _cerrar_aplicacion(self):
+        """Cierra la aplicación de manera limpia"""
+        try:
+            # Cancelar jobs pendientes
+            if self._resize_job is not None:
+                self.after_cancel(self._resize_job)
+            if self._ayuda_anim_job is not None:
+                self.after_cancel(self._ayuda_anim_job)
+            
+            # Limpiar recursos
+            self._imagenes.clear()
+            
+            # Cerrar ayuda si está activa
+            if self._ayuda_activa:
+                self.cerrar_ayuda()
+            
+            # Destruir ventana
+            self.quit()
+            self.destroy()
+        except Exception:
+            # Si hay algún error, forzar cierre
+            try:
+                self.destroy()
+            except:
+                pass
+            finally:
+                sys.exit(0)
 
     def _centrar_ventana(self, ancho, alto):
         self.update_idletasks()
@@ -1185,46 +1216,68 @@ class InterfazMatriz(tk.Tk):
 
 
 def main():
-    if "--exiros" in sys.argv:
-        # Agregar directorio al path
-        exiros_dir = str(CARPETA / "apps" / "app_exiros")
-        if exiros_dir not in sys.path:
-            sys.path.insert(0, exiros_dir)
-        
-        # Si está empaquetado, también intentar desde _internal
-        if EMPAQUETADO:
-            internal_exiros = str(CARPETA / "_internal" / "apps" / "app_exiros")
-            if internal_exiros not in sys.path:
-                sys.path.insert(0, internal_exiros)
-        
-        from interfaz_planos import App
-        App().mainloop()
-    elif "--suplos" in sys.argv:
-        suplos_dir = str(CARPETA / "apps" / "app_suplos")
-        if suplos_dir not in sys.path:
-            sys.path.insert(0, suplos_dir)
-        
-        if EMPAQUETADO:
-            internal_suplos = str(CARPETA / "_internal" / "apps" / "app_suplos")
-            if internal_suplos not in sys.path:
-                sys.path.insert(0, internal_suplos)
-        
-        from interfaz_suplos import App
-        App().mainloop()
-    elif "--sidoc" in sys.argv:
-        sidoc_dir = str(CARPETA / "apps" / "app_sidoc")
-        if sidoc_dir not in sys.path:
-            sys.path.insert(0, sidoc_dir)
-        
-        if EMPAQUETADO:
-            internal_sidoc = str(CARPETA / "_internal" / "apps" / "app_sidoc")
-            if internal_sidoc not in sys.path:
-                sys.path.insert(0, internal_sidoc)
-        
-        from interfaz_sidoc import App
-        App().mainloop()
-    else:
-        InterfazMatriz().mainloop()
+    try:
+        if "--exiros" in sys.argv:
+            # Agregar directorio al path
+            exiros_dir = str(CARPETA / "apps" / "app_exiros")
+            if exiros_dir not in sys.path:
+                sys.path.insert(0, exiros_dir)
+            
+            # Si está empaquetado, también intentar desde _internal
+            if EMPAQUETADO:
+                internal_exiros = str(CARPETA / "_internal" / "apps" / "app_exiros")
+                if internal_exiros not in sys.path:
+                    sys.path.insert(0, internal_exiros)
+            
+            from interfaz_planos import App
+            app = App()
+            app.mainloop()
+        elif "--suplos" in sys.argv:
+            suplos_dir = str(CARPETA / "apps" / "app_suplos")
+            if suplos_dir not in sys.path:
+                sys.path.insert(0, suplos_dir)
+            
+            if EMPAQUETADO:
+                internal_suplos = str(CARPETA / "_internal" / "apps" / "app_suplos")
+                if internal_suplos not in sys.path:
+                    sys.path.insert(0, internal_suplos)
+            
+            from interfaz_suplos import App
+            app = App()
+            app.mainloop()
+        elif "--sidoc" in sys.argv:
+            sidoc_dir = str(CARPETA / "apps" / "app_sidoc")
+            if sidoc_dir not in sys.path:
+                sys.path.insert(0, sidoc_dir)
+            
+            if EMPAQUETADO:
+                internal_sidoc = str(CARPETA / "_internal" / "apps" / "app_sidoc")
+                if internal_sidoc not in sys.path:
+                    sys.path.insert(0, internal_sidoc)
+            
+            from interfaz_sidoc import App
+            app = App()
+            app.mainloop()
+        else:
+            app = InterfazMatriz()
+            app.mainloop()
+    except KeyboardInterrupt:
+        # Manejar Ctrl+C limpiamente
+        pass
+    except Exception as e:
+        # En caso de error crítico, mostrar mensaje y salir
+        try:
+            messagebox.showerror("Error", f"Error al iniciar la aplicación:\n{str(e)}")
+        except:
+            pass
+    finally:
+        # Garantizar que Python salga completamente
+        try:
+            if 'app' in locals():
+                app.quit()
+        except:
+            pass
+        sys.exit(0)
 
 
 if __name__ == "__main__":

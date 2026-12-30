@@ -358,6 +358,7 @@ class App(tk.Tk):
         estilo_tema(self)
         self.planos = []
         self.excel = None
+        self.plantilla_word = None  # Plantilla de Word para solicitudes
         self.ultimo_reporte = None
         self._crear_interfaz()
         
@@ -369,6 +370,19 @@ class App(tk.Tk):
         except Exception as e:
             log_debug.warning("No se pudo cargar Excel automáticamente: %s", e)
             self.lbl_excel.configure(text="⚠️ Excel no encontrado - Configurar manualmente")
+        
+        # Cargar plantilla de Word al iniciar
+        try:
+            from leer_planos import PLANTILLA_SOLICITUD
+            if PLANTILLA_SOLICITUD.exists():
+                self.set_plantilla_word(PLANTILLA_SOLICITUD)
+                log_debug.info("Plantilla Word cargada automáticamente: %s", PLANTILLA_SOLICITUD.name)
+            else:
+                log_debug.warning("Plantilla Word no encontrada en: %s", PLANTILLA_SOLICITUD)
+                self.lbl_plantilla_word.configure(text="⚠️ Plantilla no encontrada - Configurar")
+        except Exception as e:
+            log_debug.warning("No se pudo cargar plantilla Word automáticamente: %s", e)
+            self.lbl_plantilla_word.configure(text="⚠️ Plantilla no encontrada - Configurar")
 
     # ---------- Interfaz principal ----------
     def _crear_interfaz(self):
@@ -416,6 +430,19 @@ class App(tk.Tk):
             cursor="hand2", padx=12, pady=6, command=self.alternar_ayuda,
         )
         self.btn_ayuda.pack(side="left", padx=(8, 0))
+
+        # Segunda barra: gestión de la plantilla de Word
+        barra_word = tk.Frame(self, bg="#047857", padx=16, pady=12)  # Verde similar al de la interfaz
+        barra_word.pack(fill="x")
+        tk.Label(barra_word, text="Plantilla Word", font=(FUENTE, 10, "bold"), fg="#FFFFFF",
+                 bg="#047857").pack(side="left")
+        self.lbl_plantilla_word = tk.Label(barra_word, text="Plantilla estándar", font=(FUENTE, 9), fg="#D1FAE5",
+                                           bg="#047857", anchor="w")
+        self.lbl_plantilla_word.pack(side="left", padx=(12, 8), fill="x", expand=True)
+        ttk.Button(barra_word, text="Configurar Plantilla Word...", style="BotonSecundarioClaro.TButton",
+                   command=self.elegir_plantilla_word).pack(side="left", padx=4)
+        ttk.Button(barra_word, text="Abrir Plantilla", style="BotonSecundarioClaro.TButton",
+                   command=self.abrir_plantilla_word).pack(side="left", padx=4)
 
         acciones = ttk.Frame(self, padding=(16, 12, 16, 4))
         acciones.pack(fill="x")
@@ -964,6 +991,45 @@ class App(tk.Tk):
     def abrir_excel(self):
         if self.excel:
             os.startfile(self.excel)
+    
+    def set_plantilla_word(self, ruta):
+        """Establece la plantilla de Word para las solicitudes."""
+        self.plantilla_word = Path(ruta)
+        self.lbl_plantilla_word.configure(text=f"{self.plantilla_word.name}")
+        # Actualizar la plantilla en el módulo leer_planos
+        import leer_planos
+        leer_planos.PLANTILLA_SOLICITUD = self.plantilla_word
+        log_debug.info("Plantilla Word configurada: %s", self.plantilla_word)
+    
+    def elegir_plantilla_word(self):
+        """Permite al usuario seleccionar una plantilla de Word personalizada."""
+        ruta = filedialog.askopenfilename(
+            title="Seleccione la plantilla de Word para solicitudes", 
+            initialdir=CARPETA / "templates" if (CARPETA / "templates").exists() else CARPETA,
+            filetypes=[("Word", "*.docx")]
+        )
+        if not ruta:
+            return
+        # Verificar que sea un archivo Word válido
+        try:
+            import docx
+            doc = docx.Document(ruta)
+            # Verificar que tenga contenido
+            if not doc.paragraphs:
+                messagebox.showerror("Plantilla no válida", "El archivo Word no tiene contenido.")
+                return
+            self.set_plantilla_word(ruta)
+            messagebox.showinfo("Plantilla configurada", f"La plantilla '{Path(ruta).name}' se usará para generar las solicitudes.")
+        except Exception as e:
+            messagebox.showerror("Error", f"No se pudo abrir el archivo como plantilla de Word:\n{e}")
+    
+    def abrir_plantilla_word(self):
+        """Abre la plantilla de Word actualmente configurada."""
+        if self.plantilla_word and self.plantilla_word.exists():
+            os.startfile(self.plantilla_word)
+        else:
+            messagebox.showwarning("Plantilla no configurada", 
+                                   "Configure primero la plantilla de Word o verifique que el archivo existe.")
 
     def abrir_reporte(self):
         reporte = self.ultimo_reporte or max(REPORTES.glob("*.json"), default=None, key=os.path.getmtime)
