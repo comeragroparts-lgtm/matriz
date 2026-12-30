@@ -597,35 +597,38 @@ def buscar_excel():
 
 
 def crear_word_solicitud(encabezado, reporte, log, imagenes=(), palabras_recibidas=None):
-    """Genera solicitudes/<No. licitación>.docx con el formato de la plantilla (si no existe ya).
-    Si ya existe y hay imágenes, se las agrega debajo de lo que ya tenga."""
+    """Genera solicitudes/<No. licitación>.docx con el formato de la plantilla.
+    SIEMPRE regenera el Word desde cero para evitar arrastrar imágenes de sesiones anteriores."""
     palabras_recibidas = set() if palabras_recibidas is None else palabras_recibidas
     destino = SOLICITUDES / f"{encabezado['licitacion']}.docx"
     reporte.setdefault("words_procesados", []).append(destino.name)
     palabras_recibidas.add(str(destino))
+    
     try:
-        if destino.exists():
-            if not imagenes:
-                log(f"  - Word '{destino.name}' ya existe, no se vuelve a generar ni actualizar")
-                return
-            nuevas = agregar_imagenes_word(destino, imagenes)
-            if nuevas:
-                reporte["imagenes"] += nuevas
-                log(f"  {nuevas} imagen(es) agregada(s) al Word existente: solicitudes\\{destino.name}")
-            else:
-                log(f"  - Word '{destino.name}' ya existe y ya tiene esas imágenes, no se cambia")
-                return
-        elif not PLANTILLA_SOLICITUD.exists():
+        # Verificar que existe la plantilla
+        if not PLANTILLA_SOLICITUD.exists():
             log(f"  - No se generó el Word: falta la plantilla '{PLANTILLA_SOLICITUD}'")
             return
-        else:
-            generar_word_solicitud(encabezado, destino, imagenes=imagenes)
-            reporte["imagenes"] += len(imagenes)
-            log(f"  Word generado: solicitudes\\{destino.name}"
-                + (f" (con {len(imagenes)} imagen(es))" if imagenes else ""))
+        
+        # Si el Word ya existe, eliminarlo para regenerarlo desde cero
+        if destino.exists():
+            try:
+                destino.unlink()
+                log(f"  - Word anterior '{destino.name}' eliminado para regeneración limpia")
+            except PermissionError:
+                log(f"  - No se pudo eliminar '{destino.name}': ciérrelo en Word primero")
+                return
+        
+        # Generar el Word desde cero con la plantilla
+        generar_word_solicitud(encabezado, destino, imagenes=imagenes)
+        reporte["imagenes"] += len(imagenes)
+        log(f"  Word generado: solicitudes\\{destino.name}"
+            + (f" (con {len(imagenes)} imagen(es))" if imagenes else ""))
+            
     except PermissionError:
         log(f"  - No se pudo guardar '{destino.name}': ciérrelo en Word")
         return
+    
     reporte["words_generados"].append(destino.name)
 
 
